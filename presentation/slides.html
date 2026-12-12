@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="ro"><head><meta charset="utf-8"><title>Hook Engine</title>
+<style>
+@page{size:1280px 720px;margin:0}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;color:#f4f1ea;background:#0e0d12}
+.s{width:1280px;height:720px;padding:70px 90px;page-break-after:always;position:relative;overflow:hidden;background:radial-gradient(1200px 600px at 90% 110%,#3a1d4a 0%,#0e0d12 60%)}
+.s:last-child{page-break-after:auto}
+.k{font-size:18px;letter-spacing:.18em;text-transform:uppercase;color:#ff5c8a;font-weight:700;margin-bottom:18px}
+h1{font-size:96px;margin:0 0 20px;line-height:1;letter-spacing:-.02em}
+h2{font-size:54px;margin:0 0 34px;letter-spacing:-.01em}
+p,li{font-size:28px;line-height:1.45;color:#d9d4ca}ul,ol{padding-left:34px;margin:0}li{margin-bottom:14px}
+b{color:#fff}.acc{color:#ff5c8a}.n{position:absolute;bottom:34px;right:90px;font-size:16px;color:#7a7484}
+table{border-collapse:collapse;width:100%;font-size:26px}td{padding:12px 16px;border-bottom:1px solid #2c2834}td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+tr.hi td{color:#fff;font-weight:800;background:#ff5c8a22}
+.big{display:flex;gap:40px;margin-top:10px}.big div{flex:1;background:#1a1720;border-radius:18px;padding:28px}
+.big .v{font-size:84px;font-weight:800;color:#ff5c8a;line-height:1}.big .l{font-size:22px;color:#b9b3c2;margin-top:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 40px}.grid div{font-size:24px;color:#d9d4ca}.grid code{color:#ff5c8a;font-size:24px;font-weight:700}
+pre{font-size:22px;background:#1a1720;padding:28px;border-radius:16px;color:#e8e3da;line-height:1.5}
+</style></head><body>
+<section class="s"><div class="k">Hackathon · 2026</div><h1>Hook Engine</h1><p style="font-size:36px;max-width:900px">Ce bucată de <b class="acc">15 secunde</b> dintr-o piesă devine sunetul ei de TikTok?</p><div class="n">1</div></section>
+<section class="s"><div class="k">Problema</div><h2>Hook-ul se alege după ureche</h2><ul><li>Labelurile aleg fragmentul pentru TikTok de obicei din <b>primul refren</b>.</li><li>Fereastra greșită de 15 s = piesa nu prinde, oricât buget pui în promovare.</li><li>Nimeni nu știe dinainte ce moment vor folosi fanii.</li></ul><div class="n">2</div></section>
+<section class="s"><div class="k">Soluția</div><h2>De la piesă la clipuri, automat</h2><ol><li><b>Ascultă piesa</b> — energie, voce, repetiție, structură.</li><li><b>Propune 3 candidați</b> de 15 s, ordonați de un model de ranking.</li><li><b>Explică</b> — heatmap pe toată piesa.</li><li><b>Face clipurile</b> — lyrics / POV / beat-cut, captions scrise de Claude.</li><li><b>Exportă pe piețe</b> — RO · PL · TR · BG, pachet Smart+.</li></ol><div class="n">3</div></section>
+<section class="s"><div class="k">Dovada</div><h2>Backtest pe 144 de piese pop Global Records</h2><div class="big"><div><div class="v">43%</div><div class="l">hook-ul corect pe locul 1</div></div><div><div class="v">70%</div><div class="l">hook-ul corect în top 3</div></div><div><div class="v">5×</div><div class="l">mai bine decât la întâmplare</div></div></div><p style="font-size:22px;margin-top:28px;color:#9a93a6">Etichetă reală: vârful de replay. Regula de selecție a pieselor declarată înainte de antrenare.</p><div class="n">4</div></section>
+<section class="s"><div class="k">Comparație</div><h2>Bate regula „primul refren”</h2><table><tr><td>Aleator</td><td>8.9 %</td></tr><tr><td>Heuristică simplă</td><td>16.0 %</td></tr><tr><td>Model fără poziția în piesă</td><td>18.1 %</td></tr><tr><td>„Primul refren” — ce se face azi</td><td>38.9 %</td></tr><tr class="hi"><td>Hook Engine — top 1</td><td>43.1 %</td></tr><tr class="hi"><td>Hook Engine — top 3</td><td>70.1 %</td></tr></table><div class="n">5</div></section>
+<section class="s"><div class="k">Demo</div><h2>Ce vede juriul</h2><div class="grid"><div><code>/song</code> — heatmap + 3 candidați, Space cântă hook-ul</div><div><code>/vote</code> — sala votează pe telefon (QR), apoi reveal</div><div><code>/backtest</code> — cifrele, piesă cu piesă</div><div><code>/clips</code> — clipuri generate + ce fac fanii</div><div><code>/markets</code> — analiză pe piețe</div><div><code>/report</code> — raport pe o pagină + export</div></div><p style="font-size:22px;margin-top:30px;color:#9a93a6">Merge și offline, din cache — etichetat clar.</p><div class="n">6</div></section>
+<section class="s"><div class="k">Arhitectură</div><h2>Cum e construit</h2><pre>audio ─► engine (Python)
+          ingest → features → candidați → ranker → heatmap
+            │
+            ▼
+       API (FastAPI) ─► frontend (Next.js) ─► clipuri (ffmpeg + Claude captions)
+                              │
+                              └─► vot live (SSE) · export Smart+ (zip)</pre><div class="n">7</div></section>
+<section class="s"><div class="k">Ce urmează</div><h2>Next steps</h2><ul><li>Mai multe piețe și mai multe etichete reale de replay.</li><li>Feedback loop: clipul care a performat → reantrenare.</li><li>Integrare în fluxul de campanii al labelului.</li></ul><p style="margin-top:50px;font-size:34px"><b>Mulțumim!</b> <span class="acc">github.com/sashaulmeanu/hook-engine</span></p><div class="n">8</div></section>
+</body></html>
