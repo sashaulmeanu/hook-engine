@@ -1,0 +1,33 @@
+{
+  "songId": "gr-carlas-dreams-pana-la-sange",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:26:50Z",
+  "items": [
+    {
+      "videoId": "xx1YPvSdcKM",
+      "title": "Carla's Dreams - Pana la sange (cover)",
+      "channel": "Andrew Gb",
+      "views": 491,
+      "duration": 90,
+      "url": "https://www.youtube.com/watch?v=xx1YPvSdcKM"
+    },
+    {
+      "videoId": "ZVKqX0QN-AE",
+      "title": "Carla's Dreams - Pana la sange - Ziua X",
+      "channel": "The Global Traveler and Dedicații Românești",
+      "views": 162,
+      "duration": 66,
+      "url": "https://www.youtube.com/watch?v=ZVKqX0QN-AE"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 491
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "songId": "monkeys-spinning-monkeys",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T14:09:10Z",
+  "items": [
+    {
+      "videoId": "2g7nVcjrK4s",
+      "title": "Monkeys Spinning Monkeys/Kevin MacLeod [Music Box]",
+      "channel": "R3 Music Box",
+      "views": 8611,
+      "duration": 74,
+      "url": "https://www.youtube.com/watch?v=2g7nVcjrK4s"
+    },
+    {
+      "videoId": "zr2plbdnPbI",
+      "title": "Kevin MacLeod - Monkeys Spinning Monkeys if it was by CHOPIN",
+      "channel": "ThatClassicalComposer",
+      "views": 919,
+      "duration": 87,
+      "url": "https://www.youtube.com/watch?v=zr2plbdnPbI"
+    },
+    {
+      "videoId": "hupn1iuDZjM",
+      "title": "Monkey Reacts to \"Monkeys Spinning Monkeys\" by Kevin MacLeod",
+      "channel": "Andrew Lin",
+      "views": 541,
+      "duration": 24,
+      "url": "https://www.youtube.com/watch?v=hupn1iuDZjM"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "live / reaction",
+        "views": 541
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

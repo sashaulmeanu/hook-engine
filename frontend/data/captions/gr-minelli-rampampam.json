@@ -1,0 +1,28 @@
+{
+  "songId": "gr-minelli-rampampam",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Rampampam, refrenul care nu te lasă",
+      "pov": "POV: inima bate rampampam",
+      "beat": "Rampampam, toată lumea pe ritm"
+    },
+    "pl": {
+      "lyrics": "Rampampam, refren, który nie puszcza",
+      "pov": "POV: serce bije rampampam",
+      "beat": "Rampampam, wszyscy w rytm"
+    },
+    "tr": {
+      "lyrics": "Rampampam, seni bırakmayan nakarat",
+      "pov": "POV: kalbin rampampam atıyor",
+      "beat": "Rampampam, herkes ritme"
+    },
+    "bg": {
+      "lyrics": "Рампампам, припевът, който не пуска",
+      "pov": "POV: сърцето бие рампампам",
+      "beat": "Рампампам, всички в ритъм"
+    }
+  }
+}

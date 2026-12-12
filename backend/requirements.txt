@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+librosa
+numpy
+scipy
+pandas
+pyarrow
+lightgbm
+scikit-learn
+yt-dlp
+pydub
+pydantic
+python-multipart

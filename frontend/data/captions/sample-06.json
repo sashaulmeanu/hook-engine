@@ -1,0 +1,28 @@
+{
+  "songId": "sample-06",
+  "source": "sample",
+  "model": null,
+  "generatedAt": "2026-12-12T10:27:27.346Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Piesa pe care o trimiți cuiva drag",
+      "pov": "POV: trimiți piesa fără niciun mesaj",
+      "beat": "Trimite piesa asta"
+    },
+    "pl": {
+      "lyrics": "Piosenka, którą wysyłasz komuś bliskiemu",
+      "pov": "POV: wysyłasz tę piosenkę bez słowa",
+      "beat": "Wyślij to komuś bliskiemu"
+    },
+    "tr": {
+      "lyrics": "Sevdiğin birine gönderdiğin o şarkı",
+      "pov": "POV: bu şarkıyı tek kelime etmeden gönderiyorsun",
+      "beat": "Bunu ona gönder"
+    },
+    "bg": {
+      "lyrics": "Песента, която пращаш на някого специален",
+      "pov": "POV: пращаш тази песен без нито дума",
+      "beat": "Прати я на някого"
+    }
+  }
+}

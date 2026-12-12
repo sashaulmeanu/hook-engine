@@ -1,0 +1,38 @@
+{
+  "songId": "thatched-villagers",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T14:10:50Z",
+  "items": [
+    {
+      "videoId": "OX5w_uvJ91c",
+      "title": "Thatched Villagers – Kevin MacLeod (No Copyright Music)",
+      "channel": "Audio Library",
+      "views": 291274,
+      "duration": 49,
+      "url": "https://www.youtube.com/watch?v=OX5w_uvJ91c"
+    },
+    {
+      "videoId": "MxXDVJc724c",
+      "title": "Baltic Levity - Thatched Villagers - Kevin MacLeod",
+      "channel": "Telifsiz Müzik",
+      "views": 250,
+      "duration": 49,
+      "url": "https://www.youtube.com/watch?v=MxXDVJc724c"
+    },
+    {
+      "videoId": "wC5kCfQaBKY",
+      "title": "Baltic Levity - Thatched Villagers - Kevin MacLeod | Children's | Bright | Free Music #SeeMusic",
+      "channel": "See Music",
+      "views": 159,
+      "duration": 50,
+      "url": "https://www.youtube.com/watch?v=wC5kCfQaBKY"
+    }
+  ],
+  "summary": {
+    "formats": [],
+    "suggestedTemplate": "lyrics",
+    "hashtags": [
+      "#seemusic"
+    ]
+  }
+}

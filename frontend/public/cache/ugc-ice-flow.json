@@ -1,0 +1,28 @@
+{
+  "songId": "ice-flow",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T14:06:43Z",
+  "items": [
+    {
+      "videoId": "-mSPEB-4VBc",
+      "title": "intro Ice Flow - Kevin MacLeod (No Copyright Music)",
+      "channel": "Raskha | Tech Tips, AI & Science",
+      "views": 644,
+      "duration": 15,
+      "url": "https://www.youtube.com/watch?v=-mSPEB-4VBc"
+    },
+    {
+      "videoId": "zNP25YmgnwA",
+      "title": "Introduction - Kenji X  (Ice Flow-Kevin MacLeod)",
+      "channel": "Kenji X",
+      "views": 168,
+      "duration": 16,
+      "url": "https://www.youtube.com/watch?v=zNP25YmgnwA"
+    }
+  ],
+  "summary": {
+    "formats": [],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

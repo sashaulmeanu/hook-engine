@@ -1,0 +1,57 @@
+{
+  "songId": "barroom-ballet",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T14:03:45Z",
+  "items": [
+    {
+      "videoId": "nmJ-Ww84RAE",
+      "title": "Kevin MacLeod ~ Barroom Ballet",
+      "channel": "EricArchive",
+      "views": 316685,
+      "duration": 57,
+      "url": "https://www.youtube.com/watch?v=nmJ-Ww84RAE"
+    },
+    {
+      "videoId": "9xvr0plF9Js",
+      "title": "Barroom Ballet - Silent Film Light by Kevin MacLeod",
+      "channel": "LIMO Recording Studio",
+      "views": 63848,
+      "duration": 57,
+      "url": "https://www.youtube.com/watch?v=9xvr0plF9Js"
+    },
+    {
+      "videoId": "OfgY1DAcdQM",
+      "title": "Synthesia - Kevin MacLeod - Barroom Ballet (\"H - водород...\") + GP5 Notes",
+      "channel": "GansIlia",
+      "views": 22966,
+      "duration": 40,
+      "url": "https://www.youtube.com/watch?v=OfgY1DAcdQM"
+    },
+    {
+      "videoId": "vqbHYXJyYHU",
+      "title": "Barroom Ballet - Silent Film Light by Kevin MacLeod | Happy Music For Kids [ NCS 4U ]",
+      "channel": "NCS 4U",
+      "views": 2268,
+      "duration": 57,
+      "url": "https://www.youtube.com/watch?v=vqbHYXJyYHU"
+    },
+    {
+      "videoId": "0kKNMtjrutw",
+      "title": "Barroom Ballet Sheet Music Free, Kevin Macleod Synthesia Piano",
+      "channel": "Guitar Sheet Music",
+      "views": 2143,
+      "duration": 17,
+      "url": "https://www.youtube.com/watch?v=0kKNMtjrutw"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 2143
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

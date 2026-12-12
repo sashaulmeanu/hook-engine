@@ -1,0 +1,25 @@
+{
+  "songId": "gr-antonia-iubirea-mea",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:16:34Z",
+  "items": [
+    {
+      "videoId": "haYpWIeb5U4",
+      "title": "Iubirea mea ( cover ) Negativ - Antonia",
+      "channel": "negative muzicale Catalin Sirbu",
+      "views": 356,
+      "duration": 73,
+      "url": "https://www.youtube.com/watch?v=haYpWIeb5U4"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 356
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "songId": "cipher",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T14:04:54Z",
+  "items": [
+    {
+      "videoId": "Gm4udnp7PTY",
+      "title": "Cipher - Kevin Macleod (animated)",
+      "channel": "All Stacked Up",
+      "views": 11136,
+      "duration": 13,
+      "url": "https://www.youtube.com/watch?v=Gm4udnp7PTY"
+    },
+    {
+      "videoId": "ehMtvs4Bb1w",
+      "title": "Peter Griffin dancing to Kevin MacLeod ~ Cipher",
+      "channel": "monkle",
+      "views": 2069,
+      "duration": 24,
+      "url": "https://www.youtube.com/watch?v=ehMtvs4Bb1w"
+    },
+    {
+      "videoId": "TuqLGKIkiJI",
+      "title": "pop cat x kevin macleod ~ cipher edit",
+      "channel": "accosted by pop cat",
+      "views": 1435,
+      "duration": 35,
+      "url": "https://www.youtube.com/watch?v=TuqLGKIkiJI"
+    },
+    {
+      "videoId": "EtTuUc0ciwQ",
+      "title": "Cover Melody Cipher Kevin Macleod Have a Good Day",
+      "channel": "Audaylon",
+      "views": 302,
+      "duration": 53,
+      "url": "https://www.youtube.com/watch?v=EtTuUc0ciwQ"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "lip-sync / edit",
+        "views": 1435
+      },
+      {
+        "format": "cover",
+        "views": 302
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

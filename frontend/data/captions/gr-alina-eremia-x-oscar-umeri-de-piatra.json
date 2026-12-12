@@ -1,0 +1,28 @@
+{
+  "songId": "gr-alina-eremia-x-oscar-umeri-de-piatra",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul pentru cine duce totul singur",
+      "pov": "POV: ești umărul tuturor",
+      "beat": "Ridică umerii și dă play"
+    },
+    "pl": {
+      "lyrics": "Refren dla tych, co dźwigają wszystko",
+      "pov": "POV: jesteś oparciem dla wszystkich",
+      "beat": "Wyprostuj się i włącz to"
+    },
+    "tr": {
+      "lyrics": "Her şeyi tek başına taşıyanlara",
+      "pov": "POV: herkesin dayandığı omuz sensin",
+      "beat": "Omuzlarını dik tut, oynat"
+    },
+    "bg": {
+      "lyrics": "Припев за тези, които носят всичко",
+      "pov": "POV: ти си рамото на всички",
+      "beat": "Изправи рамене и пусни"
+    }
+  }
+}

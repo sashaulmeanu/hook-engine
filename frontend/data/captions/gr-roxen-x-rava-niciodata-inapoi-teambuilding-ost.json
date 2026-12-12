@@ -1,0 +1,28 @@
+{
+  "songId": "gr-roxen-x-rava-niciodata-inapoi-teambuilding-ost",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul care nu se mai întoarce",
+      "pov": "POV: pleci și nu privești înapoi",
+      "beat": "Niciodată înapoi, doar înainte"
+    },
+    "pl": {
+      "lyrics": "Refren bez drogi powrotnej",
+      "pov": "POV: odchodzisz i się nie oglądasz",
+      "beat": "Nigdy wstecz, tylko naprzód"
+    },
+    "tr": {
+      "lyrics": "Geri dönüşü olmayan nakarat",
+      "pov": "POV: gidiyorsun ve arkana bakmıyorsun",
+      "beat": "Asla geri, sadece ileri"
+    },
+    "bg": {
+      "lyrics": "Припев без връщане назад",
+      "pov": "POV: тръгваш и не поглеждаш назад",
+      "beat": "Никога назад, само напред"
+    }
+  }
+}

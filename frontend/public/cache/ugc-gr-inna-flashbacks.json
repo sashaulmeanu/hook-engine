@@ -1,0 +1,33 @@
+{
+  "songId": "gr-inna-flashbacks",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T15:09:32Z",
+  "items": [
+    {
+      "videoId": "SzaHnBhXQxk",
+      "title": "INNA - Flashbacks | Domia Pop Dance Choreography",
+      "channel": "Domia Pop",
+      "views": 4424,
+      "duration": 68,
+      "url": "https://www.youtube.com/watch?v=SzaHnBhXQxk"
+    },
+    {
+      "videoId": "fAZn_Mv1rv4",
+      "title": "Inna - Flashbacks. Zumba Fitness в Алуште! ZIN Анастасия Белякевич!",
+      "channel": "Настя Белая",
+      "views": 1422,
+      "duration": 39,
+      "url": "https://www.youtube.com/watch?v=fAZn_Mv1rv4"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "dance",
+        "views": 5846
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

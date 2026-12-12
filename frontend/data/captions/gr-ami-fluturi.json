@@ -1,0 +1,28 @@
+{
+  "songId": "gr-ami-fluturi",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul care îți dă fluturi",
+      "pov": "POV: primul fior de dragoste",
+      "beat": "Fluturi în stomac, ritm în picioare"
+    },
+    "pl": {
+      "lyrics": "Refren, od którego masz motyle",
+      "pov": "POV: pierwsze motyle w brzuchu",
+      "beat": "Motyle w brzuchu, rytm w nogach"
+    },
+    "tr": {
+      "lyrics": "İçinde kelebekler uçuran nakarat",
+      "pov": "POV: ilk aşk heyecanı",
+      "beat": "Karnında kelebekler, ayağında ritim"
+    },
+    "bg": {
+      "lyrics": "Припевът, който ти дава пеперуди",
+      "pov": "POV: първите пеперуди в стомаха",
+      "beat": "Пеперуди в стомаха, ритъм в краката"
+    }
+  }
+}

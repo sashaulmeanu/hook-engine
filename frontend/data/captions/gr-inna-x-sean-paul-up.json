@@ -1,0 +1,28 @@
+{
+  "songId": "gr-inna-x-sean-paul-up",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul care te ridică instant",
+      "pov": "POV: petrecerea abia începe",
+      "beat": "Up, sus mâinile, acum"
+    },
+    "pl": {
+      "lyrics": "Refren, który od razu podnosi",
+      "pov": "POV: impreza dopiero się zaczyna",
+      "beat": "Ręce w górę, teraz"
+    },
+    "tr": {
+      "lyrics": "Seni anında havaya kaldıran nakarat",
+      "pov": "POV: parti daha yeni başlıyor",
+      "beat": "Eller havaya, şimdi"
+    },
+    "bg": {
+      "lyrics": "Припевът, който те вдига веднага",
+      "pov": "POV: купонът тепърва започва",
+      "beat": "Ръцете горе, сега"
+    }
+  }
+}

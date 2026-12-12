@@ -1,0 +1,14 @@
+{
+  "sample": false,
+  "generatedBy": "scripts/warm-cache.ts",
+  "imported": {
+    "dharia-sugar-brownies": {
+      "file": "Dharia - Sugar & Brownies (Official Video) [Ultra Music] 4.mp3",
+      "estimator": "local-heuristic-v1",
+      "importedAt": "2026-12-12T12:49:41.830Z"
+    }
+  },
+  "list": "all",
+  "pulledFrom": "http://localhost:8000",
+  "pulledAt": "2026-12-12T17:34:40.029Z"
+}

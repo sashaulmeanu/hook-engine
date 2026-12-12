@@ -1,0 +1,20 @@
+{
+  "songId": "hidden-agenda",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T14:06:07Z",
+  "items": [
+    {
+      "videoId": "tngCPFMWPAI",
+      "title": "I made \"Kevin MacLeod - Hidden Agenda\" by \"Google Chrome Music Lab\"",
+      "channel": "IamPapyrusMan",
+      "views": 297,
+      "duration": 20,
+      "url": "https://www.youtube.com/watch?v=tngCPFMWPAI"
+    }
+  ],
+  "summary": {
+    "formats": [],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

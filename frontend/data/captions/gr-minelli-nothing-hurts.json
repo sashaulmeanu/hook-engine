@@ -1,0 +1,28 @@
+{
+  "songId": "gr-minelli-nothing-hurts",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul de după vindecare",
+      "pov": "POV: în sfârșit nu te mai doare",
+      "beat": "Nimic nu doare când dansezi"
+    },
+    "pl": {
+      "lyrics": "Refren na czas po wyleczeniu",
+      "pov": "POV: w końcu już nie boli",
+      "beat": "Nic nie boli, gdy tańczysz"
+    },
+    "tr": {
+      "lyrics": "İyileştikten sonraki nakarat",
+      "pov": "POV: sonunda artık acımıyor",
+      "beat": "Dans ederken hiçbir şey acıtmaz"
+    },
+    "bg": {
+      "lyrics": "Припевът след излекуването",
+      "pov": "POV: най-накрая вече не боли",
+      "beat": "Нищо не боли, когато танцуваш"
+    }
+  }
+}

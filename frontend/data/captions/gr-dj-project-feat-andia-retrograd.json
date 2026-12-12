@@ -1,0 +1,28 @@
+{
+  "songId": "gr-dj-project-feat-andia-retrograd",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul pentru Mercur retrograd",
+      "pov": "POV: dai vina pe planete",
+      "beat": "Retrograd, dar ritmul merge înainte"
+    },
+    "pl": {
+      "lyrics": "Refren na retrogradację Merkurego",
+      "pov": "POV: zwalasz wszystko na planety",
+      "beat": "Retrogradacja, a rytm idzie naprzód"
+    },
+    "tr": {
+      "lyrics": "Merkür retrosu için nakarat",
+      "pov": "POV: suçu gezegenlere atıyorsun",
+      "beat": "Retro ama ritim ileri gidiyor"
+    },
+    "bg": {
+      "lyrics": "Припев за ретрограден Меркурий",
+      "pov": "POV: обвиняваш планетите",
+      "beat": "Ретрограден, но ритъмът върви напред"
+    }
+  }
+}

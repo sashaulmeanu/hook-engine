@@ -1,0 +1,57 @@
+{
+  "songId": "gr-carlas-dreams-acele",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:25:51Z",
+  "items": [
+    {
+      "videoId": "oplOuAY3tso",
+      "title": "Carla's Dreams - Acele (Cosmin Mihalache Piano Cover)",
+      "channel": "Cosmin Mihalache",
+      "views": 11698,
+      "duration": 61,
+      "url": "https://www.youtube.com/watch?v=oplOuAY3tso"
+    },
+    {
+      "videoId": "dxM7UigRiEg",
+      "title": "Intro chitara Acele   Carla's Dreams +tab",
+      "channel": "pauletta07",
+      "views": 4230,
+      "duration": 29,
+      "url": "https://www.youtube.com/watch?v=dxM7UigRiEg"
+    },
+    {
+      "videoId": "Ayx2W8k_sbI",
+      "title": "Acele by Carla's Dreams in Moscow",
+      "channel": "Marin",
+      "views": 2356,
+      "duration": 51,
+      "url": "https://www.youtube.com/watch?v=Ayx2W8k_sbI"
+    },
+    {
+      "videoId": "q9lubuzRIUw",
+      "title": "Carla's Dreams-Acele (cover )",
+      "channel": "Andrei Cristian",
+      "views": 1654,
+      "duration": 42,
+      "url": "https://www.youtube.com/watch?v=q9lubuzRIUw"
+    },
+    {
+      "videoId": "o3gMblaAgKM",
+      "title": "Carla's Dreams - Acele, Brasov",
+      "channel": "alexandraropotică",
+      "views": 167,
+      "duration": 79,
+      "url": "https://www.youtube.com/watch?v=o3gMblaAgKM"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 13352
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

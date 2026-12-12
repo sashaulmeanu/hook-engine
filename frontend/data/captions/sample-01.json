@@ -1,0 +1,28 @@
+{
+  "songId": "sample-01",
+  "source": "sample",
+  "model": null,
+  "generatedAt": "2026-12-12T10:28:12.587Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Vara asta are un singur refren",
+      "pov": "POV: e prima zi de vacanță",
+      "beat": "Vara începe acum"
+    },
+    "pl": {
+      "lyrics": "To lato ma tylko jeden refren",
+      "pov": "POV: pierwszy dzień wakacji nad morzem",
+      "beat": "Lato zaczyna się teraz"
+    },
+    "tr": {
+      "lyrics": "Bu yazın tek bir nakaratı var",
+      "pov": "POV: tatilin ilk günü, deniz kenarı",
+      "beat": "Yaz şimdi başlıyor"
+    },
+    "bg": {
+      "lyrics": "Това лято има само един припев",
+      "pov": "POV: първият ден от ваканцията",
+      "beat": "Лятото започва сега"
+    }
+  }
+}

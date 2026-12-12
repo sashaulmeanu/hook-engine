@@ -1,0 +1,28 @@
+{
+  "songId": "gr-olivia-addams-never-say-never",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul pentru a doua șansă",
+      "pov": "POV: ai zis niciodată, dar uite",
+      "beat": "Never say never, dă-i play"
+    },
+    "pl": {
+      "lyrics": "Refren o drugiej szansie",
+      "pov": "POV: mówiłaś nigdy, a jednak",
+      "beat": "Nigdy nie mów nigdy, włącz to"
+    },
+    "tr": {
+      "lyrics": "İkinci şans için nakarat",
+      "pov": "POV: asla demiştin ama bak",
+      "beat": "Asla deme, oynat"
+    },
+    "bg": {
+      "lyrics": "Припев за втори шанс",
+      "pov": "POV: каза никога, но ето",
+      "beat": "Никога не казвай никога, пусни я"
+    }
+  }
+}

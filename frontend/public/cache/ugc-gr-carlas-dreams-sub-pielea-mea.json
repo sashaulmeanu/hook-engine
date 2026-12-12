@@ -1,0 +1,51 @@
+{
+  "songId": "gr-carlas-dreams-sub-pielea-mea",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T14:02:04Z",
+  "items": [
+    {
+      "videoId": "IGPwCf2KYJQ",
+      "title": "Dance2sense: Teaser - Carla's Dreams - Sub Pielea Mea Heroina - Nazar Klypych",
+      "channel": "Dance2sense",
+      "views": 8414,
+      "duration": 83,
+      "url": "https://www.youtube.com/watch?v=IGPwCf2KYJQ"
+    },
+    {
+      "videoId": "WqomtQK4-_U",
+      "title": "Carla's Dreams – Sub Pielea Mea",
+      "channel": "SunEmotion dance studio",
+      "views": 3629,
+      "duration": 69,
+      "url": "https://www.youtube.com/watch?v=WqomtQK4-_U"
+    },
+    {
+      "videoId": "zM4dOfAkBmY",
+      "title": "Carla's Dreams - Sub Pielea Mea _ #eroina",
+      "channel": "Viki Win",
+      "views": 2108,
+      "duration": 54,
+      "url": "https://www.youtube.com/watch?v=zM4dOfAkBmY"
+    },
+    {
+      "videoId": "DaCQ_4i00RM",
+      "title": "Carla’s Dreams - Sub Pielea Mea /Ayia Napa '16 [CHOREOGRAPHY - Katrina Jocus]",
+      "channel": "Katrina Jocus",
+      "views": 1538,
+      "duration": 66,
+      "url": "https://www.youtube.com/watch?v=DaCQ_4i00RM"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "dance",
+        "views": 9952
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": [
+      "#eroina"
+    ]
+  }
+}

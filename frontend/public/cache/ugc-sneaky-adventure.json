@@ -1,0 +1,52 @@
+{
+  "songId": "sneaky-adventure",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T14:10:19Z",
+  "items": [
+    {
+      "videoId": "hRRHk93lSa8",
+      "title": "Kevin MacLeod ~ Sneaky Adventure",
+      "channel": "EricArchive",
+      "views": 5066039,
+      "duration": 74,
+      "url": "https://www.youtube.com/watch?v=hRRHk93lSa8"
+    },
+    {
+      "videoId": "a3A90Oc1Rrc",
+      "title": "Sneaky Adventure – Kevin MacLeod (No Copyright Music)",
+      "channel": "Audio Library",
+      "views": 1363119,
+      "duration": 74,
+      "url": "https://www.youtube.com/watch?v=a3A90Oc1Rrc"
+    },
+    {
+      "videoId": "VU9HRlOnkJs",
+      "title": "Kevin MacLeod - Sneaky Adventure",
+      "channel": "Manuel Campillo",
+      "views": 4771,
+      "duration": 74,
+      "url": "https://www.youtube.com/watch?v=VU9HRlOnkJs"
+    },
+    {
+      "videoId": "_uL5lE4Nvns",
+      "title": "Sneaky Adventure (Kevin MacLeod) - Background Music | ProSounds",
+      "channel": "ProSounds",
+      "views": 2107,
+      "duration": 73,
+      "url": "https://www.youtube.com/watch?v=_uL5lE4Nvns"
+    },
+    {
+      "videoId": "qM73ATWK0OA",
+      "title": "Sneaky Adventure ~ Kevin Macleod (Mr. Incredible becoming uncanny song)",
+      "channel": "Mr Lampada",
+      "views": 1924,
+      "duration": 75,
+      "url": "https://www.youtube.com/watch?v=qM73ATWK0OA"
+    }
+  ],
+  "summary": {
+    "formats": [],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

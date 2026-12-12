@@ -1,0 +1,33 @@
+{
+  "songId": "sneaky-snitch",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T14:10:31Z",
+  "items": [
+    {
+      "videoId": "Vd9bDtR1YWc",
+      "title": "Kevin MacLeod - Sneaky Snitch (cover)",
+      "channel": "KSENIIA KAS",
+      "views": 30106,
+      "duration": 47,
+      "url": "https://www.youtube.com/watch?v=Vd9bDtR1YWc"
+    },
+    {
+      "videoId": "m1FI1XiwG8o",
+      "title": "Sneaky Snitch-Kevin Macleod Cover",
+      "channel": "Ray_Ray003",
+      "views": 2157,
+      "duration": 23,
+      "url": "https://www.youtube.com/watch?v=m1FI1XiwG8o"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 32263
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

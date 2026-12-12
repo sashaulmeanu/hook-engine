@@ -1,0 +1,28 @@
+{
+  "songId": "sample-02",
+  "source": "sample",
+  "model": null,
+  "generatedAt": "2026-12-12T10:24:04.445Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Nopțile de vară sună exact așa",
+      "pov": "POV: plimbare pe faleză la miezul nopții",
+      "beat": "Noaptea abia începe"
+    },
+    "pl": {
+      "lyrics": "Letnie noce brzmią właśnie tak",
+      "pov": "POV: spacer brzegiem morza o północy",
+      "beat": "Noc dopiero się zaczyna"
+    },
+    "tr": {
+      "lyrics": "Yaz geceleri tam olarak böyle",
+      "pov": "POV: gece yarısı sahilde yürüyüş",
+      "beat": "Gece daha yeni başlıyor"
+    },
+    "bg": {
+      "lyrics": "Летните нощи звучат точно така",
+      "pov": "POV: разходка по плажа в полунощ",
+      "beat": "Нощта тепърва започва"
+    }
+  }
+}

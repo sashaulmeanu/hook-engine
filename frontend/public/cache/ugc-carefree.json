@@ -1,0 +1,49 @@
+{
+  "songId": "carefree",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T14:04:31Z",
+  "items": [
+    {
+      "videoId": "wWtQdGpYSao",
+      "title": "Kevin MacLeod ~ Carefree (Alternative Mix)",
+      "channel": "EricArchive2",
+      "views": 39850,
+      "duration": 68,
+      "url": "https://www.youtube.com/watch?v=wWtQdGpYSao"
+    },
+    {
+      "videoId": "jMfDqO9lGZg",
+      "title": "carefree - kevin macleod (FULL SONG)",
+      "channel": "MyNameFishy",
+      "views": 7851,
+      "duration": 6,
+      "url": "https://www.youtube.com/watch?v=jMfDqO9lGZg"
+    },
+    {
+      "videoId": "JwDAquLl34A",
+      "title": "Kevin Macleod - Carefree (Epic Guitar Cover) *GONE RIGHT*",
+      "channel": "elempiar",
+      "views": 1315,
+      "duration": 48,
+      "url": "https://www.youtube.com/watch?v=JwDAquLl34A"
+    },
+    {
+      "videoId": "SDjwY7nobsY",
+      "title": "Carefree (Unreleased demo version) ~ Kevin MacLeod",
+      "channel": "Mehrio",
+      "views": 647,
+      "duration": 24,
+      "url": "https://www.youtube.com/watch?v=SDjwY7nobsY"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 1315
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

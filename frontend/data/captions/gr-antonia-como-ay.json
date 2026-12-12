@@ -1,0 +1,28 @@
+{
+  "songId": "gr-antonia-como-ay",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul ăsta sună a vacanță",
+      "pov": "POV: vară, mare și Antonia",
+      "beat": "Como ay, mișcă din șolduri"
+    },
+    "pl": {
+      "lyrics": "Ten refren brzmi jak wakacje",
+      "pov": "POV: lato, morze i Antonia",
+      "beat": "Rusz biodrami do tego rytmu"
+    },
+    "tr": {
+      "lyrics": "Bu nakarat tatil gibi",
+      "pov": "POV: yaz, deniz ve Antonia",
+      "beat": "Kalçalarını bu ritme bırak"
+    },
+    "bg": {
+      "lyrics": "Този припев звучи като ваканция",
+      "pov": "POV: лято, море и Антония",
+      "beat": "Раздвижи бедрата в ритъма"
+    }
+  }
+}

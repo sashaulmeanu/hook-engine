@@ -1,0 +1,25 @@
+{
+  "songId": "gr-carlas-dreams-unde",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:27:49Z",
+  "items": [
+    {
+      "videoId": "6yrBEEtwCZM",
+      "title": "Carla's Dreams - Unde  Live",
+      "channel": "Andra Vilea",
+      "views": 109,
+      "duration": 61,
+      "url": "https://www.youtube.com/watch?v=6yrBEEtwCZM"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "live / reaction",
+        "views": 109
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

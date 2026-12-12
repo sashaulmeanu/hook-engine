@@ -1,0 +1,28 @@
+{
+  "songId": "call-to-adventure",
+  "source": "sample",
+  "model": null,
+  "generatedAt": "2026-12-12T15:50:29.691Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul ăsta nu-ți mai iese din cap",
+      "pov": "POV: ți-ai găsit melodia verii",
+      "beat": "Dă-i play și dansează"
+    },
+    "pl": {
+      "lyrics": "Ten refren zostanie z tobą na długo",
+      "pov": "POV: znalazłeś piosenkę na całe lato",
+      "beat": "Włącz głośniej i tańcz"
+    },
+    "tr": {
+      "lyrics": "Bu nakarat aklından hiç çıkmayacak",
+      "pov": "POV: yazın şarkısını ilk sen buldun",
+      "beat": "Sesi aç, pisti dağıt"
+    },
+    "bg": {
+      "lyrics": "Този припев няма да те пусне",
+      "pov": "POV: намери песента на лятото",
+      "beat": "Усили я и танцувай"
+    }
+  }
+}

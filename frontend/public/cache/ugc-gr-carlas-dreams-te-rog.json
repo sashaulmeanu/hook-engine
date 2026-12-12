@@ -1,0 +1,33 @@
+{
+  "songId": "gr-carlas-dreams-te-rog",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:27:29Z",
+  "items": [
+    {
+      "videoId": "ib7Euqv9O-k",
+      "title": "Rington: Carla's Dreams - Te rog",
+      "channel": "Music & Movies",
+      "views": 721,
+      "duration": 31,
+      "url": "https://www.youtube.com/watch?v=ib7Euqv9O-k"
+    },
+    {
+      "videoId": "BmRbs7k33Rc",
+      "title": "Te rog-Carla's Dreams(cover chitara)❤",
+      "channel": "Luisa Maria",
+      "views": 629,
+      "duration": 61,
+      "url": "https://www.youtube.com/watch?v=BmRbs7k33Rc"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 629
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

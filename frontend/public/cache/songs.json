@@ -1,0 +1,1780 @@
+[
+  {
+    "id": "gr-ami-ador-ador",
+    "title": "Ador, Ador",
+    "artist": "AMI",
+    "duration": 150.14,
+    "hit": true
+  },
+  {
+    "id": "gr-ami-doar-un-om-pe-acest-pamant",
+    "title": "Doar un om pe acest Pamant",
+    "artist": "AMI",
+    "duration": 220.938,
+    "hit": null
+  },
+  {
+    "id": "gr-ami-dulce-simfonie",
+    "title": "Dulce Simfonie",
+    "artist": "AMI",
+    "duration": 174.324,
+    "hit": true
+  },
+  {
+    "id": "gr-ami-fluturi",
+    "title": "Fluturi",
+    "artist": "AMI",
+    "duration": 182.114,
+    "hit": true
+  },
+  {
+    "id": "gr-ami-interstelar",
+    "title": "INTERSTELAR",
+    "artist": "AMI",
+    "duration": 175.137,
+    "hit": true
+  },
+  {
+    "id": "gr-ami-nostalgia",
+    "title": "Nostalgia",
+    "artist": "AMI",
+    "duration": 194.665,
+    "hit": false
+  },
+  {
+    "id": "gr-ami-nostalgia-de-craciun",
+    "title": "Nostalgia de Craciun",
+    "artist": "AMI",
+    "duration": 192.772,
+    "hit": false
+  },
+  {
+    "id": "gr-ami-sa-danseze-fetele",
+    "title": "Sa Danseze Fetele",
+    "artist": "AMI",
+    "duration": 207.494,
+    "hit": false
+  },
+  {
+    "id": "gr-ami-feat-tata-vlad-enigma",
+    "title": "Enigma",
+    "artist": "AMI feat. Tata Vlad",
+    "duration": 173.419,
+    "hit": false
+  },
+  {
+    "id": "gr-antonia-amya",
+    "title": "Amya",
+    "artist": "ANTONIA",
+    "duration": 230.005,
+    "hit": null
+  },
+  {
+    "id": "gr-antonia-como-ay",
+    "title": "Como Ay",
+    "artist": "ANTONIA",
+    "duration": 187.755,
+    "hit": false
+  },
+  {
+    "id": "gr-antonia-dream-about-my-face",
+    "title": "Dream About My Face",
+    "artist": "ANTONIA",
+    "duration": 235.195,
+    "hit": true
+  },
+  {
+    "id": "gr-antonia-hotel-lounge",
+    "title": "Hotel Lounge",
+    "artist": "ANTONIA",
+    "duration": 171.264,
+    "hit": false
+  },
+  {
+    "id": "gr-antonia-i-think-i-love-him",
+    "title": "I Think I Love Him",
+    "artist": "ANTONIA",
+    "duration": 186.619,
+    "hit": false
+  },
+  {
+    "id": "gr-antonia-iubirea-mea",
+    "title": "Iubirea Mea",
+    "artist": "ANTONIA",
+    "duration": 206.251,
+    "hit": true
+  },
+  {
+    "id": "gr-antonia-no-hate",
+    "title": "NO HATE",
+    "artist": "ANTONIA",
+    "duration": 162.029,
+    "hit": false
+  },
+  {
+    "id": "gr-antonia-ploi-de-tequila",
+    "title": "Ploi de Tequila",
+    "artist": "ANTONIA",
+    "duration": 146.646,
+    "hit": null
+  },
+  {
+    "id": "gr-antonia-rebound",
+    "title": "Rebound",
+    "artist": "ANTONIA",
+    "duration": 168.02,
+    "hit": false
+  },
+  {
+    "id": "gr-antonia-tango",
+    "title": "Tango",
+    "artist": "ANTONIA",
+    "duration": 211.905,
+    "hit": null
+  },
+  {
+    "id": "gr-antonia-touch-me",
+    "title": "Touch Me",
+    "artist": "ANTONIA",
+    "duration": 190.218,
+    "hit": false
+  },
+  {
+    "id": "gr-antonia-feat-erik-frank-matame",
+    "title": "Matame",
+    "artist": "ANTONIA feat. Erik Frank",
+    "duration": 175.311,
+    "hit": false
+  },
+  {
+    "id": "gr-antonia-x-oscar-nu-mai-am-pentru-tine",
+    "title": "Nu mai am pentru tine",
+    "artist": "ANTONIA x OSCAR",
+    "duration": 165.86,
+    "hit": false
+  },
+  {
+    "id": "gr-alex-velea-x-antonia-ne-certam-sa-ne-impacam",
+    "title": "Ne certam sa ne impacam",
+    "artist": "Alex Velea x Antonia",
+    "duration": 158.453,
+    "hit": false
+  },
+  {
+    "id": "gr-alina-tu-esti-vara-mea",
+    "title": "Tu Esti Vara Mea",
+    "artist": "Alina",
+    "duration": 186.038,
+    "hit": false
+  },
+  {
+    "id": "gr-alina-eremia-69",
+    "title": "69",
+    "artist": "Alina Eremia",
+    "duration": 180.187,
+    "hit": false
+  },
+  {
+    "id": "gr-alina-eremia-a-fost-mai-simplu-sa-pleci",
+    "title": "A fost mai simplu sa pleci",
+    "artist": "Alina Eremia",
+    "duration": 160.009,
+    "hit": null
+  },
+  {
+    "id": "gr-alina-eremia-a-fost-o-nebunie",
+    "title": "A Fost O Nebunie",
+    "artist": "Alina Eremia",
+    "duration": 207.125,
+    "hit": true
+  },
+  {
+    "id": "gr-alina-eremia-as-da",
+    "title": "AS DA",
+    "artist": "Alina Eremia",
+    "duration": 196.627,
+    "hit": true
+  },
+  {
+    "id": "gr-alina-eremia-cand-luminile-se-sting",
+    "title": "Cand Luminile Se Sting",
+    "artist": "Alina Eremia",
+    "duration": 239.967,
+    "hit": false
+  },
+  {
+    "id": "gr-alina-eremia-de-ce-ne-indragostim",
+    "title": "De Ce Ne Indragostim",
+    "artist": "Alina Eremia",
+    "duration": 196.371,
+    "hit": null
+  },
+  {
+    "id": "gr-alina-eremia-de-sticla",
+    "title": "De Sticla",
+    "artist": "Alina Eremia",
+    "duration": 196.928,
+    "hit": null
+  },
+  {
+    "id": "gr-alina-eremia-noapte-alb",
+    "title": "Noapte Albă",
+    "artist": "Alina Eremia",
+    "duration": 136.905,
+    "hit": true
+  },
+  {
+    "id": "gr-alina-eremia-nu-te-mai-a-tept",
+    "title": "Nu te mai aștept",
+    "artist": "Alina Eremia",
+    "duration": 182.567,
+    "hit": true
+  },
+  {
+    "id": "gr-alina-eremia-poarta-ma",
+    "title": "Poarta-ma",
+    "artist": "Alina Eremia",
+    "duration": 224.56,
+    "hit": true
+  },
+  {
+    "id": "gr-alina-eremia-pune-m-la-loc",
+    "title": "Pune-mă la loc",
+    "artist": "Alina Eremia",
+    "duration": 182.532,
+    "hit": true
+  },
+  {
+    "id": "gr-alina-eremia-tatuaj",
+    "title": "Tatuaj",
+    "artist": "Alina Eremia",
+    "duration": 205.172,
+    "hit": false
+  },
+  {
+    "id": "gr-alina-eremia-vorbe-pe-dos",
+    "title": "Vorbe Pe Dos",
+    "artist": "Alina Eremia",
+    "duration": 236.913,
+    "hit": true
+  },
+  {
+    "id": "gr-alina-eremia-feat-grasu-xxl-imi-dai-curaj",
+    "title": "Imi Dai Curaj",
+    "artist": "Alina Eremia feat. Grasu XXL",
+    "duration": 260.249,
+    "hit": false
+  },
+  {
+    "id": "gr-alina-eremia-feat-vunk-imbracati-sau-goi",
+    "title": "Imbracati sau Goi",
+    "artist": "Alina Eremia feat. Vunk",
+    "duration": 173.128,
+    "hit": false
+  },
+  {
+    "id": "gr-alina-eremia-x-noua-unspe-ceva-gen",
+    "title": "CEVA GEN",
+    "artist": "Alina Eremia x NOUA UNSPE",
+    "duration": 171.944,
+    "hit": null
+  },
+  {
+    "id": "gr-alina-eremia-x-oscar-umeri-de-piatra",
+    "title": "Umeri de piatra",
+    "artist": "Alina Eremia x Oscar",
+    "duration": 206.658,
+    "hit": false
+  },
+  {
+    "id": "gr-alina-eremia-mark-stam-doar-noi",
+    "title": "Doar Noi",
+    "artist": "Alina Eremia, Mark Stam",
+    "duration": 258.856,
+    "hit": null
+  },
+  {
+    "id": "gr-antonia-jameia",
+    "title": "Jameia",
+    "artist": "Antonia",
+    "duration": 237.552,
+    "hit": false
+  },
+  {
+    "id": "gr-antonia-marionette",
+    "title": "Marionette",
+    "artist": "Antonia",
+    "duration": 208.55,
+    "hit": null
+  },
+  {
+    "id": "gr-carlas-dreams-acele",
+    "title": "Acele",
+    "artist": "Carla's Dreams",
+    "duration": 206.205,
+    "hit": false
+  },
+  {
+    "id": "gr-carlas-dreams-anti-csd",
+    "title": "Anti CSD",
+    "artist": "Carla's Dreams",
+    "duration": 213.763,
+    "hit": null
+  },
+  {
+    "id": "gr-carlas-dreams-imperfect",
+    "title": "Imperfect",
+    "artist": "Carla's Dreams",
+    "duration": 211.127,
+    "hit": true
+  },
+  {
+    "id": "gr-carlas-dreams-lacrimi-si-pumni-in-pereti",
+    "title": "Lacrimi si Pumni in Pereti",
+    "artist": "Carla's Dreams",
+    "duration": 237.931,
+    "hit": false
+  },
+  {
+    "id": "gr-carlas-dreams-ne-bucuram-in-ciuda-lor",
+    "title": "Ne Bucuram In Ciuda Lor",
+    "artist": "Carla's Dreams",
+    "duration": 199.668,
+    "hit": true
+  },
+  {
+    "id": "gr-carlas-dreams-pana-la-sange",
+    "title": "Pana La Sange",
+    "artist": "Carla's Dreams",
+    "duration": 238.55,
+    "hit": true
+  },
+  {
+    "id": "gr-carlas-dreams-secrete",
+    "title": "Secrete",
+    "artist": "Carla's Dreams",
+    "duration": 221.588,
+    "hit": false
+  },
+  {
+    "id": "gr-carlas-dreams-sub-pielea-mea",
+    "title": "Sub Pielea Mea",
+    "artist": "Carla's Dreams",
+    "duration": 225.045,
+    "hit": false
+  },
+  {
+    "id": "gr-carlas-dreams-te-rog",
+    "title": "Te Rog",
+    "artist": "Carla's Dreams",
+    "duration": 233.929,
+    "hit": false
+  },
+  {
+    "id": "gr-carlas-dreams-unde",
+    "title": "Unde",
+    "artist": "Carla's Dreams",
+    "duration": 232.939,
+    "hit": true
+  },
+  {
+    "id": "gr-carlas-dreams-feat-inna-p-o-h-u-i",
+    "title": "P.O.H.U.I.",
+    "artist": "Carla's Dreams feat. INNA",
+    "duration": 241.929,
+    "hit": false
+  },
+  {
+    "id": "gr-carlas-dreams-x-blacklist-baila-conmigo",
+    "title": "Baila Conmigo",
+    "artist": "Carla's Dreams x Blacklist",
+    "duration": 203.047,
+    "hit": false
+  },
+  {
+    "id": "gr-carlas-dreams-x-emaa-n-aud",
+    "title": "N-aud",
+    "artist": "Carla's Dreams x EMAA",
+    "duration": 215.249,
+    "hit": null
+  },
+  {
+    "id": "gr-carla-s-dreams-karma",
+    "title": "Karma",
+    "artist": "Carla’s Dreams",
+    "duration": 217.344,
+    "hit": false
+  },
+  {
+    "id": "gr-carla-s-dreams-luna",
+    "title": "Luna",
+    "artist": "Carla’s Dreams",
+    "duration": 229.696,
+    "hit": null
+  },
+  {
+    "id": "gr-dj-project-feat-ami-4-camere",
+    "title": "4 Camere",
+    "artist": "DJ PROJECT feat. AMI",
+    "duration": 185.922,
+    "hit": true
+  },
+  {
+    "id": "gr-dj-project-feat-andia-retrograd",
+    "title": "Retrograd",
+    "artist": "DJ PROJECT feat. Andia",
+    "duration": 222.016,
+    "hit": true
+  },
+  {
+    "id": "gr-dj-project-esti-tot-ce-am",
+    "title": "Esti Tot Ce Am",
+    "artist": "DJ Project",
+    "duration": 214.343,
+    "hit": false
+  },
+  {
+    "id": "gr-dj-project-inca-o-noapte",
+    "title": "Inca O Noapte",
+    "artist": "DJ Project",
+    "duration": 213.809,
+    "hit": true
+  },
+  {
+    "id": "gr-dj-project-lumea-ta",
+    "title": "Lumea Ta",
+    "artist": "DJ Project",
+    "duration": 205.369,
+    "hit": true
+  },
+  {
+    "id": "gr-dj-project-privirea-ta",
+    "title": "Privirea Ta",
+    "artist": "DJ Project",
+    "duration": 220.578,
+    "hit": false
+  },
+  {
+    "id": "gr-dj-project-soapte",
+    "title": "Soapte",
+    "artist": "DJ Project",
+    "duration": 278.187,
+    "hit": true
+  },
+  {
+    "id": "gr-dj-project-feat-emaasunt-la-timpul-lor",
+    "title": "La Timpul Lor",
+    "artist": "DJ Project feat.  _@emaasunt_",
+    "duration": 207.61,
+    "hit": true
+  },
+  {
+    "id": "gr-dj-project-feat-andia-slabiciuni",
+    "title": "Slabiciuni",
+    "artist": "DJ Project feat. Andia",
+    "duration": 220.288,
+    "hit": null
+  },
+  {
+    "id": "gr-dj-project-feat-elena-duminica",
+    "title": "Duminica",
+    "artist": "DJ Project feat. Elena",
+    "duration": 193.666,
+    "hit": true
+  },
+  {
+    "id": "gr-dj-project-x-holymollymusic-fulgul",
+    "title": "Fulgul",
+    "artist": "DJ Project x  _@HolyMollyMusic_",
+    "duration": 190.973,
+    "hit": false
+  },
+  {
+    "id": "gr-dj-project-x-jo-ultimul-sarut",
+    "title": "Ultimul Sarut",
+    "artist": "DJ Project x JO",
+    "duration": 172.524,
+    "hit": true
+  },
+  {
+    "id": "gr-dj-project-x-roxen-parte-din-tine",
+    "title": "Parte Din Tine",
+    "artist": "DJ Project x Roxen",
+    "duration": 191.762,
+    "hit": false
+  },
+  {
+    "id": "gr-emaa-cum-ma-ai-tu",
+    "title": "Cum ma ai tu",
+    "artist": "EMAA",
+    "duration": 181.011,
+    "hit": null
+  },
+  {
+    "id": "gr-emaa-inim-mpiedicat",
+    "title": "Inimă împiedicată",
+    "artist": "EMAA",
+    "duration": 176.379,
+    "hit": false
+  },
+  {
+    "id": "gr-emaa-n-fiecare-sear",
+    "title": "În fiecare seară",
+    "artist": "EMAA",
+    "duration": 223.422,
+    "hit": null
+  },
+  {
+    "id": "gr-emaa-noaptea",
+    "title": "Noaptea",
+    "artist": "EMAA",
+    "duration": 175.264,
+    "hit": true
+  },
+  {
+    "id": "gr-emaa-ultima-data",
+    "title": "Ultima Data",
+    "artist": "EMAA",
+    "duration": 215.888,
+    "hit": null
+  },
+  {
+    "id": "gr-emaa-zburatorul",
+    "title": "Zburatorul",
+    "artist": "EMAA",
+    "duration": 201.771,
+    "hit": null
+  },
+  {
+    "id": "gr-emaa-x-adi-istrate-c-nd-timpul-face-pa-i",
+    "title": "Când timpul face pași",
+    "artist": "EMAA x Adi Istrate",
+    "duration": 178.561,
+    "hit": false
+  },
+  {
+    "id": "gr-erika-isac-4-str-zi",
+    "title": "4 străzi",
+    "artist": "Erika Isac",
+    "duration": 187.06,
+    "hit": null
+  },
+  {
+    "id": "gr-erika-isac-adolescenta",
+    "title": "Adolescenta",
+    "artist": "Erika Isac",
+    "duration": 209.746,
+    "hit": false
+  },
+  {
+    "id": "gr-erika-isac-alint-m",
+    "title": "Alintă-mă",
+    "artist": "Erika Isac",
+    "duration": 133.468,
+    "hit": null
+  },
+  {
+    "id": "gr-erika-isac-blestem",
+    "title": "Blestem",
+    "artist": "Erika Isac",
+    "duration": 162.099,
+    "hit": false
+  },
+  {
+    "id": "gr-erika-isac-boo-hoo",
+    "title": "Boo Hoo",
+    "artist": "Erika Isac",
+    "duration": 108.973,
+    "hit": null
+  },
+  {
+    "id": "gr-erika-isac-femei",
+    "title": "Femei",
+    "artist": "Erika Isac",
+    "duration": 141.804,
+    "hit": null
+  },
+  {
+    "id": "gr-erika-isac-femei-in-parlament",
+    "title": "Femei in Parlament",
+    "artist": "Erika Isac",
+    "duration": 170.411,
+    "hit": false
+  },
+  {
+    "id": "gr-erika-isac-macarena",
+    "title": "Macarena",
+    "artist": "Erika Isac",
+    "duration": 156.851,
+    "hit": false
+  },
+  {
+    "id": "gr-erika-isac-push-it",
+    "title": "Push It",
+    "artist": "Erika Isac",
+    "duration": 151.533,
+    "hit": false
+  },
+  {
+    "id": "gr-erika-isac-tupeista",
+    "title": "Tupeista",
+    "artist": "Erika Isac",
+    "duration": 122.773,
+    "hit": null
+  },
+  {
+    "id": "gr-erika-isac-yo",
+    "title": "YO",
+    "artist": "Erika Isac",
+    "duration": 159.173,
+    "hit": false
+  },
+  {
+    "id": "gr-erika-isac-x-bruja-dale",
+    "title": "Dale",
+    "artist": "Erika Isac x Bruja",
+    "duration": 138.368,
+    "hit": false
+  },
+  {
+    "id": "gr-gran-error-mezzanine",
+    "title": "Mezzanine",
+    "artist": "Gran Error",
+    "duration": 164.095,
+    "hit": false
+  },
+  {
+    "id": "gr-gran-error-pa-mi",
+    "title": "Pa Mi",
+    "artist": "Gran Error",
+    "duration": 167.23,
+    "hit": false
+  },
+  {
+    "id": "gr-gran-error-shukar",
+    "title": "Shukar",
+    "artist": "Gran Error",
+    "duration": 159.057,
+    "hit": false
+  },
+  {
+    "id": "gr-gran-error-slow-dance",
+    "title": "Slow Dance",
+    "artist": "Gran Error",
+    "duration": 180.011,
+    "hit": true
+  },
+  {
+    "id": "gr-gran-error-x-antonia-levitate",
+    "title": "Levitate",
+    "artist": "Gran Error x ANTONIA",
+    "duration": 134.374,
+    "hit": true
+  },
+  {
+    "id": "gr-gran-error-x-alfie-arcuri-buona-sera",
+    "title": "Buona Sera",
+    "artist": "Gran Error x Alfie Arcuri",
+    "duration": 135.512,
+    "hit": false
+  },
+  {
+    "id": "gr-gran-error-x-elvana-gjata-besame-en-rio",
+    "title": "Besame En Rio",
+    "artist": "Gran Error x Elvana Gjata",
+    "duration": 174.289,
+    "hit": false
+  },
+  {
+    "id": "gr-gran-error-x-elvana-gjata-x-antonia-clap-clap",
+    "title": "CLAP CLAP",
+    "artist": "Gran Error x Elvana Gjata x Antonia",
+    "duration": 145.427,
+    "hit": false
+  },
+  {
+    "id": "gr-gran-error-x-minelli-chop-chop",
+    "title": "Chop Chop",
+    "artist": "Gran Error x Minelli",
+    "duration": 149.653,
+    "hit": true
+  },
+  {
+    "id": "gr-gran-error-x-sickotoy-feel-it-in-your-body",
+    "title": "Feel It in Your Body",
+    "artist": "Gran Error x Sickotoy",
+    "duration": 149.049,
+    "hit": null
+  },
+  {
+    "id": "gr-gran-error-x-the-mot-ns-unde-mi-am-dorit",
+    "title": "Unde mi-am dorit",
+    "artist": "Gran Error x The Motáns",
+    "duration": 224.63,
+    "hit": null
+  },
+  {
+    "id": "gr-gran-error-x-wrs-i-like-it",
+    "title": "I Like It",
+    "artist": "Gran Error x wrs",
+    "duration": 191.46,
+    "hit": true
+  },
+  {
+    "id": "gr-inna-10-minutes",
+    "title": "10 Minutes",
+    "artist": "INNA",
+    "duration": 211.65,
+    "hit": true
+  },
+  {
+    "id": "gr-inna-caliente",
+    "title": "Caliente",
+    "artist": "INNA",
+    "duration": 208.724,
+    "hit": null
+  },
+  {
+    "id": "gr-inna-deja-vu",
+    "title": "Deja Vu",
+    "artist": "INNA",
+    "duration": 257.405,
+    "hit": null
+  },
+  {
+    "id": "gr-inna-flashbacks",
+    "title": "Flashbacks",
+    "artist": "INNA",
+    "duration": 177.728,
+    "hit": true
+  },
+  {
+    "id": "gr-inna-july",
+    "title": "July",
+    "artist": "INNA",
+    "duration": 239.421,
+    "hit": false
+  },
+  {
+    "id": "gr-inna-nirvana",
+    "title": "Nirvana",
+    "artist": "INNA",
+    "duration": 194.091,
+    "hit": null
+  },
+  {
+    "id": "gr-inna-ra",
+    "title": "RA",
+    "artist": "INNA",
+    "duration": 190.798,
+    "hit": true
+  },
+  {
+    "id": "gr-inna-wow",
+    "title": "WOW",
+    "artist": "INNA",
+    "duration": 292.502,
+    "hit": false
+  },
+  {
+    "id": "gr-inna-yalla",
+    "title": "Yalla",
+    "artist": "INNA",
+    "duration": 196.452,
+    "hit": true
+  },
+  {
+    "id": "gr-inna-feat-play-win-inndia",
+    "title": "INNdiA",
+    "artist": "INNA feat. Play & Win",
+    "duration": 217.966,
+    "hit": true
+  },
+  {
+    "id": "gr-inna-x-sean-paul-up",
+    "title": "Up",
+    "artist": "INNA x Sean Paul",
+    "duration": 149.525,
+    "hit": true
+  },
+  {
+    "id": "gr-inna-x-florianrus-7-dias",
+    "title": "7 Dias",
+    "artist": "INNA x florianrus",
+    "duration": 162.215,
+    "hit": true
+  },
+  {
+    "id": "gr-irina-rimes-beau",
+    "title": "Beau",
+    "artist": "Irina Rimes",
+    "duration": 226.752,
+    "hit": true
+  },
+  {
+    "id": "gr-irina-rimes-bolnavi-amandoi",
+    "title": "Bolnavi Amandoi",
+    "artist": "Irina Rimes",
+    "duration": 224.256,
+    "hit": null
+  },
+  {
+    "id": "gr-irina-rimes-ce-s-a-intamplat-cu-noi",
+    "title": "Ce S-a Intamplat Cu Noi",
+    "artist": "Irina Rimes",
+    "duration": 212.567,
+    "hit": null
+  },
+  {
+    "id": "gr-irina-rimes-cel-mai-bun-prieten",
+    "title": "Cel Mai Bun Prieten",
+    "artist": "Irina Rimes",
+    "duration": 177.877,
+    "hit": true
+  },
+  {
+    "id": "gr-irina-rimes-cosmos",
+    "title": "Cosmos",
+    "artist": "Irina Rimes",
+    "duration": 237.056,
+    "hit": null
+  },
+  {
+    "id": "gr-irina-rimes-gelos",
+    "title": "Gelos",
+    "artist": "Irina Rimes",
+    "duration": 218.848,
+    "hit": true
+  },
+  {
+    "id": "gr-irina-rimes-iubirea-noastra-muta",
+    "title": "Iubirea Noastra Muta",
+    "artist": "Irina Rimes",
+    "duration": 225.048,
+    "hit": false
+  },
+  {
+    "id": "gr-irina-rimes-n-avem-timp",
+    "title": "N-avem timp",
+    "artist": "Irina Rimes",
+    "duration": 186.133,
+    "hit": null
+  },
+  {
+    "id": "gr-irina-rimes-neiubita-ta",
+    "title": "Neiubita ta",
+    "artist": "Irina Rimes",
+    "duration": 189.127,
+    "hit": true
+  },
+  {
+    "id": "gr-irina-rimes-picatura-chinezeasca",
+    "title": "Picatura chinezeasca",
+    "artist": "Irina Rimes",
+    "duration": 299.375,
+    "hit": null
+  },
+  {
+    "id": "gr-irina-rimes-s-nu-ui-i-c-t-te-am-iubit",
+    "title": "Să nu uiți cât te-am iubit",
+    "artist": "Irina Rimes",
+    "duration": 195.721,
+    "hit": true
+  },
+  {
+    "id": "gr-irina-rimes-visele",
+    "title": "Visele",
+    "artist": "Irina Rimes",
+    "duration": 199.018,
+    "hit": false
+  },
+  {
+    "id": "gr-irina-rimes-feat-killa-fonic-bandana",
+    "title": "Bandana",
+    "artist": "Irina Rimes feat. Killa Fonic",
+    "duration": 214.933,
+    "hit": false
+  },
+  {
+    "id": "jw-coffee",
+    "title": "Coffee",
+    "artist": "Josh Woodward",
+    "duration": 174.483,
+    "hit": null
+  },
+  {
+    "id": "jw-home-improvement",
+    "title": "Home Improvement",
+    "artist": "Josh Woodward",
+    "duration": 244.2,
+    "hit": null
+  },
+  {
+    "id": "jw-ill-be-right-behind-you-josephine",
+    "title": "I'll Be Right Behind You, Josephine",
+    "artist": "Josh Woodward",
+    "duration": 257.657,
+    "hit": null
+  },
+  {
+    "id": "jw-learn-to-fly",
+    "title": "Learn to Fly",
+    "artist": "Josh Woodward",
+    "duration": 206.493,
+    "hit": null
+  },
+  {
+    "id": "jw-let-it-in",
+    "title": "Let It In",
+    "artist": "Josh Woodward",
+    "duration": 241.64,
+    "hit": null
+  },
+  {
+    "id": "km-loutro",
+    "title": "L'Outro",
+    "artist": "Kellee Maize",
+    "duration": 216.32,
+    "hit": null
+  },
+  {
+    "id": "amazing-plan",
+    "title": "Amazing Plan",
+    "artist": "Kevin MacLeod",
+    "duration": 87.04,
+    "hit": null
+  },
+  {
+    "id": "barroom-ballet",
+    "title": "Barroom Ballet",
+    "artist": "Kevin MacLeod",
+    "duration": 56.592,
+    "hit": null
+  },
+  {
+    "id": "blippy-trance",
+    "title": "Blippy Trance",
+    "artist": "Kevin MacLeod",
+    "duration": 120.008,
+    "hit": null
+  },
+  {
+    "id": "bossa-antigua",
+    "title": "Bossa Antigua",
+    "artist": "Kevin MacLeod",
+    "duration": 283.35,
+    "hit": null
+  },
+  {
+    "id": "call-to-adventure",
+    "title": "Call to Adventure",
+    "artist": "Kevin MacLeod",
+    "duration": 247.249,
+    "hit": null
+  },
+  {
+    "id": "carefree",
+    "title": "Carefree",
+    "artist": "Kevin MacLeod",
+    "duration": 205.14,
+    "hit": null
+  },
+  {
+    "id": "cheery-monday",
+    "title": "Cheery Monday",
+    "artist": "Kevin MacLeod",
+    "duration": 80.222,
+    "hit": null
+  },
+  {
+    "id": "cipher",
+    "title": "Cipher",
+    "artist": "Kevin MacLeod",
+    "duration": 231.262,
+    "hit": null
+  },
+  {
+    "id": "cool-vibes",
+    "title": "Cool Vibes",
+    "artist": "Kevin MacLeod",
+    "duration": 218.384,
+    "hit": null
+  },
+  {
+    "id": "digital-lemonade",
+    "title": "Digital Lemonade",
+    "artist": "Kevin MacLeod",
+    "duration": 180.062,
+    "hit": null
+  },
+  {
+    "id": "fig-leaf-rag",
+    "title": "Fig Leaf Rag",
+    "artist": "Kevin MacLeod",
+    "duration": 208.992,
+    "hit": null
+  },
+  {
+    "id": "fluffing-a-duck",
+    "title": "Fluffing a Duck",
+    "artist": "Kevin MacLeod",
+    "duration": 67.368,
+    "hit": null
+  },
+  {
+    "id": "george-street-shuffle",
+    "title": "George Street Shuffle",
+    "artist": "Kevin MacLeod",
+    "duration": 268.304,
+    "hit": null
+  },
+  {
+    "id": "happy-bee",
+    "title": "Happy Bee",
+    "artist": "Kevin MacLeod",
+    "duration": 302.002,
+    "hit": null
+  },
+  {
+    "id": "hidden-agenda",
+    "title": "Hidden Agenda",
+    "artist": "Kevin MacLeod",
+    "duration": 135.048,
+    "hit": null
+  },
+  {
+    "id": "hitman",
+    "title": "Hitman",
+    "artist": "Kevin MacLeod",
+    "duration": 200.829,
+    "hit": null
+  },
+  {
+    "id": "hyperfun",
+    "title": "Hyperfun",
+    "artist": "Kevin MacLeod",
+    "duration": 233.326,
+    "hit": null
+  },
+  {
+    "id": "ice-flow",
+    "title": "Ice Flow",
+    "artist": "Kevin MacLeod",
+    "duration": 142.344,
+    "hit": null
+  },
+  {
+    "id": "investigations",
+    "title": "Investigations",
+    "artist": "Kevin MacLeod",
+    "duration": 93.544,
+    "hit": null
+  },
+  {
+    "id": "itty-bitty-8-bit",
+    "title": "Itty Bitty 8 Bit",
+    "artist": "Kevin MacLeod",
+    "duration": 193.824,
+    "hit": null
+  },
+  {
+    "id": "jaunty-gumption",
+    "title": "Jaunty Gumption",
+    "artist": "Kevin MacLeod",
+    "duration": 118.413,
+    "hit": null
+  },
+  {
+    "id": "killing-time",
+    "title": "Killing Time",
+    "artist": "Kevin MacLeod",
+    "duration": 204.069,
+    "hit": null
+  },
+  {
+    "id": "life-of-riley",
+    "title": "Life of Riley",
+    "artist": "Kevin MacLeod",
+    "duration": 235.363,
+    "hit": null
+  },
+  {
+    "id": "local-forecast-elevator",
+    "title": "Local Forecast - Elevator",
+    "artist": "Kevin MacLeod",
+    "duration": 189.205,
+    "hit": null
+  },
+  {
+    "id": "marty-gots-a-plan",
+    "title": "Marty Gots a Plan",
+    "artist": "Kevin MacLeod",
+    "duration": 168.072,
+    "hit": null
+  },
+  {
+    "id": "merry-go",
+    "title": "Merry Go",
+    "artist": "Kevin MacLeod",
+    "duration": 120.424,
+    "hit": null
+  },
+  {
+    "id": "monkeys-spinning-monkeys",
+    "title": "Monkeys Spinning Monkeys",
+    "artist": "Kevin MacLeod",
+    "duration": 125.074,
+    "hit": null
+  },
+  {
+    "id": "ouroboros",
+    "title": "Ouroboros",
+    "artist": "Kevin MacLeod",
+    "duration": 161.567,
+    "hit": null
+  },
+  {
+    "id": "pixelland",
+    "title": "Pixelland",
+    "artist": "Kevin MacLeod",
+    "duration": 233.796,
+    "hit": null
+  },
+  {
+    "id": "quirky-dog",
+    "title": "Quirky Dog",
+    "artist": "Kevin MacLeod",
+    "duration": 148.532,
+    "hit": null
+  },
+  {
+    "id": "run-amok",
+    "title": "Run Amok",
+    "artist": "Kevin MacLeod",
+    "duration": 107.102,
+    "hit": null
+  },
+  {
+    "id": "sincerely",
+    "title": "Sincerely",
+    "artist": "Kevin MacLeod",
+    "duration": 375.484,
+    "hit": null
+  },
+  {
+    "id": "sneaky-adventure",
+    "title": "Sneaky Adventure",
+    "artist": "Kevin MacLeod",
+    "duration": 73.404,
+    "hit": null
+  },
+  {
+    "id": "sneaky-snitch",
+    "title": "Sneaky Snitch",
+    "artist": "Kevin MacLeod",
+    "duration": 136.62,
+    "hit": null
+  },
+  {
+    "id": "spazzmatica-polka",
+    "title": "Spazzmatica Polka",
+    "artist": "Kevin MacLeod",
+    "duration": 96.048,
+    "hit": null
+  },
+  {
+    "id": "thatched-villagers",
+    "title": "Thatched Villagers",
+    "artist": "Kevin MacLeod",
+    "duration": 245.16,
+    "hit": null
+  },
+  {
+    "id": "the-builder",
+    "title": "The Builder",
+    "artist": "Kevin MacLeod",
+    "duration": 117.629,
+    "hit": null
+  },
+  {
+    "id": "volatile-reaction",
+    "title": "Volatile Reaction",
+    "artist": "Kevin MacLeod",
+    "duration": 165.355,
+    "hit": null
+  },
+  {
+    "id": "wallpaper",
+    "title": "Wallpaper",
+    "artist": "Kevin MacLeod",
+    "duration": 220.056,
+    "hit": null
+  },
+  {
+    "id": "wholesome",
+    "title": "Wholesome",
+    "artist": "Kevin MacLeod",
+    "duration": 363.807,
+    "hit": null
+  },
+  {
+    "id": "gr-manuel-riva-x-olivia-addams-lalele",
+    "title": "Lalele",
+    "artist": "Manuel Riva x Olivia Addams",
+    "duration": 200.934,
+    "hit": false
+  },
+  {
+    "id": "gr-minelli-bug-a-boo",
+    "title": "Bug a Boo",
+    "artist": "Minelli",
+    "duration": 204.812,
+    "hit": false
+  },
+  {
+    "id": "gr-minelli-full-option",
+    "title": "Full Option",
+    "artist": "Minelli",
+    "duration": 166.742,
+    "hit": true
+  },
+  {
+    "id": "gr-minelli-mariola",
+    "title": "Mariola",
+    "artist": "Minelli",
+    "duration": 185.969,
+    "hit": null
+  },
+  {
+    "id": "gr-minelli-memories",
+    "title": "Memories",
+    "artist": "Minelli",
+    "duration": 149.049,
+    "hit": true
+  },
+  {
+    "id": "gr-minelli-miss-you-more",
+    "title": "Miss You More",
+    "artist": "Minelli",
+    "duration": 203.685,
+    "hit": false
+  },
+  {
+    "id": "gr-minelli-mmm",
+    "title": "MMM",
+    "artist": "Minelli",
+    "duration": 188.221,
+    "hit": null
+  },
+  {
+    "id": "gr-minelli-nothing-hurts",
+    "title": "Nothing Hurts",
+    "artist": "Minelli",
+    "duration": 158.36,
+    "hit": true
+  },
+  {
+    "id": "gr-minelli-peligrosa",
+    "title": "Peligrosa",
+    "artist": "Minelli",
+    "duration": 143.999,
+    "hit": true
+  },
+  {
+    "id": "gr-minelli-rampampam",
+    "title": "Rampampam",
+    "artist": "Minelli",
+    "duration": 200.213,
+    "hit": null
+  },
+  {
+    "id": "gr-minelli-x-busta-rhymes-azucar",
+    "title": "Azucar",
+    "artist": "Minelli x Busta Rhymes",
+    "duration": 140.69,
+    "hit": false
+  },
+  {
+    "id": "gr-minelli-x-inna-discoteka",
+    "title": "Discoteka",
+    "artist": "Minelli x INNA",
+    "duration": 171.735,
+    "hit": false
+  },
+  {
+    "id": "gr-minelli-x-r3hab-deep-sea",
+    "title": "Deep Sea",
+    "artist": "Minelli x R3HAB",
+    "duration": 156.851,
+    "hit": false
+  },
+  {
+    "id": "gr-nicole-cherry-cine-sunt-eu",
+    "title": "Cine sunt eu",
+    "artist": "Nicole Cherry",
+    "duration": 189.777,
+    "hit": null
+  },
+  {
+    "id": "gr-nicole-cherry-infinit",
+    "title": "Infinit",
+    "artist": "Nicole Cherry",
+    "duration": 199.181,
+    "hit": false
+  },
+  {
+    "id": "gr-nicole-cherry-mujer-latina",
+    "title": "Mujer Latina",
+    "artist": "Nicole Cherry",
+    "duration": 187.896,
+    "hit": true
+  },
+  {
+    "id": "gr-nicole-cherry-my-love",
+    "title": "MY LOVE",
+    "artist": "Nicole Cherry",
+    "duration": 163.805,
+    "hit": true
+  },
+  {
+    "id": "gr-nicole-cherry-numai-una",
+    "title": "Numai una",
+    "artist": "Nicole Cherry",
+    "duration": 168.811,
+    "hit": null
+  },
+  {
+    "id": "gr-nicole-cherry-pic-de-dragoste",
+    "title": "Pic de Dragoste",
+    "artist": "Nicole Cherry",
+    "duration": 164.095,
+    "hit": false
+  },
+  {
+    "id": "gr-nicole-cherry-scrie-mi-pe-suflet",
+    "title": "Scrie-mi pe suflet",
+    "artist": "Nicole Cherry",
+    "duration": 201.856,
+    "hit": null
+  },
+  {
+    "id": "gr-nicole-cherry-feat-grasu-xxl-habar-n-ai-tu",
+    "title": "Habar n-ai tu",
+    "artist": "Nicole Cherry feat. Grasu XXL",
+    "duration": 174.057,
+    "hit": false
+  },
+  {
+    "id": "gr-nicole-cherry-x-iamtatavlad-nu-mai-consum",
+    "title": "Nu mai consum",
+    "artist": "Nicole Cherry x  _@IAmTataVlad_",
+    "duration": 210.257,
+    "hit": true
+  },
+  {
+    "id": "gr-nicole-cherry-x-rava4226-lini-te",
+    "title": "Liniște",
+    "artist": "Nicole Cherry x  _@RAVA4226_",
+    "duration": 189.568,
+    "hit": false
+  },
+  {
+    "id": "gr-olivia-addams-beautiful",
+    "title": "Beautiful",
+    "artist": "Olivia Addams",
+    "duration": 195.349,
+    "hit": false
+  },
+  {
+    "id": "gr-olivia-addams-cancan-business",
+    "title": "Cancan & Business",
+    "artist": "Olivia Addams",
+    "duration": 146.704,
+    "hit": null
+  },
+  {
+    "id": "gr-olivia-addams-dor",
+    "title": "Dor",
+    "artist": "Olivia Addams",
+    "duration": 168.786,
+    "hit": false
+  },
+  {
+    "id": "gr-olivia-addams-dumb",
+    "title": "Dumb",
+    "artist": "Olivia Addams",
+    "duration": 169.018,
+    "hit": true
+  },
+  {
+    "id": "gr-olivia-addams-feelings-back",
+    "title": "Feelings Back",
+    "artist": "Olivia Addams",
+    "duration": 134.989,
+    "hit": true
+  },
+  {
+    "id": "gr-olivia-addams-gura-lumii",
+    "title": "Gura Lumii",
+    "artist": "Olivia Addams",
+    "duration": 145.009,
+    "hit": null
+  },
+  {
+    "id": "gr-olivia-addams-im-lost",
+    "title": "I'm Lost",
+    "artist": "Olivia Addams",
+    "duration": 172.362,
+    "hit": null
+  },
+  {
+    "id": "gr-olivia-addams-never-say-never",
+    "title": "Never Say Never",
+    "artist": "Olivia Addams",
+    "duration": 202.083,
+    "hit": true
+  },
+  {
+    "id": "gr-olivia-addams-x-marko-glass-x-bvcovia-sa-nu-ma-poti-uita",
+    "title": "Sa nu ma poti uita",
+    "artist": "Olivia Addams x Marko Glass x Bvcovia",
+    "duration": 203.059,
+    "hit": false
+  },
+  {
+    "id": "gr-olivia-addams-liviu-teodorescu-arunc-cu-florile",
+    "title": "Arunc cu florile",
+    "artist": "Olivia Addams, Liviu Teodorescu",
+    "duration": 154.854,
+    "hit": false
+  },
+  {
+    "id": "gr-pax-paradise-auxiliary-feat-roxen-over-and-over",
+    "title": "Over and Over",
+    "artist": "PAX (Paradise Auxiliary) feat. Roxen",
+    "duration": 192.235,
+    "hit": false
+  },
+  {
+    "id": "gr-roxen-amnesia",
+    "title": "Amnesia",
+    "artist": "Roxen",
+    "duration": 191.727,
+    "hit": true
+  },
+  {
+    "id": "gr-roxen-ce-ti-canta-dragostea",
+    "title": "Ce-ti Canta Dragostea",
+    "artist": "Roxen",
+    "duration": 192.341,
+    "hit": null
+  },
+  {
+    "id": "gr-roxen-escape",
+    "title": "Escape",
+    "artist": "Roxen",
+    "duration": 173.221,
+    "hit": false
+  },
+  {
+    "id": "gr-roxen-favourite-type",
+    "title": "Favourite Type",
+    "artist": "Roxen",
+    "duration": 166.046,
+    "hit": null
+  },
+  {
+    "id": "gr-roxen-fool",
+    "title": "Fool",
+    "artist": "Roxen",
+    "duration": 167.253,
+    "hit": false
+  },
+  {
+    "id": "gr-roxen-printre-stele",
+    "title": "Printre Stele",
+    "artist": "Roxen",
+    "duration": 187.617,
+    "hit": null
+  },
+  {
+    "id": "gr-roxen-s-rut-m",
+    "title": "Sărută-mă",
+    "artist": "Roxen",
+    "duration": 143.406,
+    "hit": false
+  },
+  {
+    "id": "gr-roxen-spune-mi",
+    "title": "Spune-mi",
+    "artist": "Roxen",
+    "duration": 202.283,
+    "hit": false
+  },
+  {
+    "id": "gr-roxen-x-alexander-rybak-wonderland",
+    "title": "Wonderland",
+    "artist": "Roxen x Alexander Rybak",
+    "duration": 169.297,
+    "hit": false
+  },
+  {
+    "id": "gr-roxen-x-dmnds-x-strange-fruits-music-money-money",
+    "title": "Money Money",
+    "artist": "Roxen x DMNDS x Strange Fruits Music",
+    "duration": 149.885,
+    "hit": true
+  },
+  {
+    "id": "gr-roxen-x-rava-niciodata-inapoi-teambuilding-ost",
+    "title": "Niciodata inapoi TEAMBUILDING OST",
+    "artist": "Roxen x RAVA",
+    "duration": 218.883,
+    "hit": false
+  },
+  {
+    "id": "gr-the-motans-a-mea",
+    "title": "A mea",
+    "artist": "The Motans",
+    "duration": 192.424,
+    "hit": false
+  },
+  {
+    "id": "gr-the-motans-august",
+    "title": "August",
+    "artist": "The Motans",
+    "duration": 251.519,
+    "hit": null
+  },
+  {
+    "id": "gr-the-motans-bine-indispus",
+    "title": "Bine Indispus",
+    "artist": "The Motans",
+    "duration": 270.559,
+    "hit": true
+  },
+  {
+    "id": "gr-the-motans-friend-zone",
+    "title": "Friend Zone",
+    "artist": "The Motans",
+    "duration": 220.195,
+    "hit": false
+  },
+  {
+    "id": "gr-the-motans-inainte-sa-ne-fi-nascut",
+    "title": "Inainte Sa Ne Fi Nascut",
+    "artist": "The Motans",
+    "duration": 254.421,
+    "hit": false
+  },
+  {
+    "id": "gr-the-motans-la-nesf-r-it",
+    "title": "La Nesfârșit",
+    "artist": "The Motans",
+    "duration": 197.509,
+    "hit": null
+  },
+  {
+    "id": "gr-the-motans-povestea-unui-naufragiat",
+    "title": "Povestea Unui Naufragiat",
+    "artist": "The Motans",
+    "duration": 204.15,
+    "hit": true
+  },
+  {
+    "id": "gr-the-motans-viitorul-sun-bine",
+    "title": "Viitorul sună bine",
+    "artist": "The Motans",
+    "duration": 210.001,
+    "hit": true
+  },
+  {
+    "id": "gr-the-motans-keed-lilith",
+    "title": "Lilith",
+    "artist": "The Motans & Keed",
+    "duration": 213.229,
+    "hit": false
+  },
+  {
+    "id": "gr-the-motans-feat-irina-rimes-poem",
+    "title": "POEM",
+    "artist": "The Motans feat. Irina Rimes",
+    "duration": 253.227,
+    "hit": null
+  },
+  {
+    "id": "gr-ursaru-boca",
+    "title": "Boca 💋",
+    "artist": "Ursaru",
+    "duration": 124.97,
+    "hit": null
+  },
+  {
+    "id": "gr-ursaru-ce-motor",
+    "title": "Ce Motor",
+    "artist": "Ursaru",
+    "duration": 125.968,
+    "hit": null
+  },
+  {
+    "id": "gr-ursaru-hai-tu-maria",
+    "title": "Hai tu Maria 🇧🇷",
+    "artist": "Ursaru",
+    "duration": 139.564,
+    "hit": null
+  },
+  {
+    "id": "gr-ursaru-los-diamantes",
+    "title": "Los Diamantes",
+    "artist": "Ursaru",
+    "duration": 320.621,
+    "hit": false
+  },
+  {
+    "id": "gr-ursaru-nebun-de-legat",
+    "title": "Nebun de legat",
+    "artist": "Ursaru",
+    "duration": 128.453,
+    "hit": null
+  },
+  {
+    "id": "gr-ursaru-ponte-pa-mi",
+    "title": "Ponte Pa Mi",
+    "artist": "Ursaru",
+    "duration": 125.701,
+    "hit": null
+  },
+  {
+    "id": "gr-ursaru-pun-mana-pe-ea",
+    "title": "Pun mana pe ea",
+    "artist": "Ursaru",
+    "duration": 136.975,
+    "hit": false
+  },
+  {
+    "id": "gr-ursaru-x-badd-g-nu-m-las-n-pace",
+    "title": "Nu mă lasă în pace",
+    "artist": "Ursaru x Badd G",
+    "duration": 130.728,
+    "hit": true
+  },
+  {
+    "id": "gr-ursaru-x-cristina-pucean-rakata",
+    "title": "RAKATA",
+    "artist": "Ursaru x Cristina Pucean",
+    "duration": 143.732,
+    "hit": null
+  },
+  {
+    "id": "gr-ursaru-x-gya-ciumi-ciumi",
+    "title": "Ciumi Ciumi",
+    "artist": "Ursaru x GYA",
+    "duration": 151.371,
+    "hit": null
+  },
+  {
+    "id": "gr-ursaru-x-tzanca-uraganu-eu-plec-cu-ea",
+    "title": "Eu plec cu ea",
+    "artist": "Ursaru x Tzanca Uraganu",
+    "duration": 158.453,
+    "hit": false
+  },
+  {
+    "id": "gr-florianrus-cu-dorul-meu-de-tine",
+    "title": "Cu dorul meu de tine",
+    "artist": "florianrus",
+    "duration": 227.3,
+    "hit": true
+  },
+  {
+    "id": "gr-florianrus-doar-o-stare",
+    "title": "Doar o stare",
+    "artist": "florianrus",
+    "duration": 179.142,
+    "hit": null
+  },
+  {
+    "id": "gr-florianrus-fa-ma-fa-ma",
+    "title": "Fa-ma, fa-ma",
+    "artist": "florianrus",
+    "duration": 151.092,
+    "hit": false
+  },
+  {
+    "id": "gr-florianrus-incet",
+    "title": "Incet",
+    "artist": "florianrus",
+    "duration": 171.499,
+    "hit": true
+  },
+  {
+    "id": "gr-florianrus-n-am-mai-iubit-asa-pe-nimeni",
+    "title": "N-am mai iubit asa pe nimeni",
+    "artist": "florianrus",
+    "duration": 157.733,
+    "hit": null
+  },
+  {
+    "id": "gr-florianrus-pana-atunci",
+    "title": "Pana atunci",
+    "artist": "florianrus",
+    "duration": 189.103,
+    "hit": true
+  },
+  {
+    "id": "gr-florianrus-partea-mea-de-vin",
+    "title": "Partea mea de vină",
+    "artist": "florianrus",
+    "duration": 174.161,
+    "hit": null
+  },
+  {
+    "id": "gr-florianrus-pur-fic-iune",
+    "title": "Pură ficțiune",
+    "artist": "florianrus",
+    "duration": 185.28,
+    "hit": null
+  },
+  {
+    "id": "gr-florianrus-ultima-decizie",
+    "title": "Ultima decizie",
+    "artist": "florianrus",
+    "duration": 165.93,
+    "hit": null
+  },
+  {
+    "id": "gr-florianrus-x-holy-molly-at-tea-inimi",
+    "title": "Atâtea inimi",
+    "artist": "florianrus x Holy Molly",
+    "duration": 153.507,
+    "hit": true
+  },
+  {
+    "id": "gr-florianrus-x-inna-7-zile",
+    "title": "7 Zile",
+    "artist": "florianrus x INNA",
+    "duration": 159.614,
+    "hit": null
+  },
+  {
+    "id": "gr-florianrus-x-jo-dac-m-ai-iubit-c-ndva",
+    "title": "Dacă m-ai iubit cândva",
+    "artist": "florianrus x JO",
+    "duration": 190.571,
+    "hit": null
+  },
+  {
+    "id": "gr-florianrus-mira-strazile-din-bucuresti",
+    "title": "Strazile din Bucuresti",
+    "artist": "florianrus, MIRA",
+    "duration": 192.366,
+    "hit": null
+  },
+  {
+    "id": "dharia-sugar-brownies",
+    "title": "Sugar & Brownies",
+    "artist": "Dharia",
+    "duration": 198.48,
+    "hit": null
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "songId": "gr-minelli-memories",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T15:10:17Z",
+  "items": [
+    {
+      "videoId": "gspBAc28Bww",
+      "title": "Michael Minelli Cover: Memories We’ll Never Make | Minute-Long",
+      "channel": "Juliana Gimigliano",
+      "views": 508,
+      "duration": 59,
+      "url": "https://www.youtube.com/watch?v=gspBAc28Bww"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 508
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

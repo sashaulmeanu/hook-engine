@@ -1,0 +1,28 @@
+{
+  "songId": "gr-alina-eremia-nu-te-mai-a-tept",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul pentru cine nu mai așteaptă",
+      "pov": "POV: ai închis capitolul",
+      "beat": "Nu mai aștepta, dansează"
+    },
+    "pl": {
+      "lyrics": "Refren dla tych, co już nie czekają",
+      "pov": "POV: zamknęłaś ten rozdział",
+      "beat": "Nie czekaj dłużej, tańcz"
+    },
+    "tr": {
+      "lyrics": "Artık beklemeyenlerin nakaratı",
+      "pov": "POV: o sayfayı kapattın",
+      "beat": "Bekleme artık, dans et"
+    },
+    "bg": {
+      "lyrics": "Припев за тези, които не чакат",
+      "pov": "POV: затвори тази глава",
+      "beat": "Не чакай повече, танцувай"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "songId": "gr-olivia-addams-dumb",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul pentru greșelile din dragoste",
+      "pov": "POV: știai că e o prostie",
+      "beat": "Fă-te că nu știi și dansează"
+    },
+    "pl": {
+      "lyrics": "Refren dla miłosnych głupstw",
+      "pov": "POV: wiedziałaś, że to głupie",
+      "beat": "Udawaj, że nie wiesz, i tańcz"
+    },
+    "tr": {
+      "lyrics": "Aşk aptallıkları için nakarat",
+      "pov": "POV: aptalca olduğunu biliyordun",
+      "beat": "Bilmiyormuş gibi yap ve dans et"
+    },
+    "bg": {
+      "lyrics": "Припев за глупостите в любовта",
+      "pov": "POV: знаеше, че е глупаво",
+      "beat": "Прави се, че не знаеш, и танцувай"
+    }
+  }
+}

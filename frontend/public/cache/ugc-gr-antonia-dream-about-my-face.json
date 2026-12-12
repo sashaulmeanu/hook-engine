@@ -1,0 +1,28 @@
+{
+  "songId": "gr-antonia-dream-about-my-face",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:15:57Z",
+  "items": [
+    {
+      "videoId": "f3k-yg6mO8o",
+      "title": "Dream about my face - Antonia",
+      "channel": "High_soul 1998",
+      "views": 256,
+      "duration": 16,
+      "url": "https://www.youtube.com/watch?v=f3k-yg6mO8o"
+    },
+    {
+      "videoId": "zVSQ5YEVTzo",
+      "title": "Antonia - Dream About My Face (Teaser Video)",
+      "channel": "RotonMusic TV",
+      "views": 143,
+      "duration": 15,
+      "url": "https://www.youtube.com/watch?v=zVSQ5YEVTzo"
+    }
+  ],
+  "summary": {
+    "formats": [],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "songId": "gr-inna-yalla",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul pe care îl dansează toți",
+      "pov": "POV: tot clubul strigă yalla",
+      "beat": "Yalla, toată lumea pe ring"
+    },
+    "pl": {
+      "lyrics": "Refren, który tańczą wszyscy",
+      "pov": "POV: cały klub krzyczy yalla",
+      "beat": "Yalla, wszyscy na parkiet"
+    },
+    "tr": {
+      "lyrics": "Herkesin dans ettiği nakarat",
+      "pov": "POV: bütün kulüp yalla diye bağırıyor",
+      "beat": "Yalla, herkes piste"
+    },
+    "bg": {
+      "lyrics": "Припевът, на който танцуват всички",
+      "pov": "POV: целият клуб вика яла",
+      "beat": "Яла, всички на дансинга"
+    }
+  }
+}

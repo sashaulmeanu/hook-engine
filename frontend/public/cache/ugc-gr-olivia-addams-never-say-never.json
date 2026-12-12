@@ -1,0 +1,20 @@
+{
+  "songId": "gr-olivia-addams-never-say-never",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T15:10:50Z",
+  "items": [
+    {
+      "videoId": "6i1H6Fo3AkY",
+      "title": "[FANMADE] Olivia Addams - Never Say Never (VIVA Polska - Powerlista)",
+      "channel": "Jakub Przybyszewski (FANMADES) (Nowy)",
+      "views": 225,
+      "duration": 78,
+      "url": "https://www.youtube.com/watch?v=6i1H6Fo3AkY"
+    }
+  ],
+  "summary": {
+    "formats": [],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "songId": "gr-irina-rimes-visele",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul pentru visele tale",
+      "pov": "POV: îți imaginezi viitorul",
+      "beat": "Visează cu ochii deschiși"
+    },
+    "pl": {
+      "lyrics": "Refren dla twoich marzeń",
+      "pov": "POV: wyobrażasz sobie przyszłość",
+      "beat": "Marz z otwartymi oczami"
+    },
+    "tr": {
+      "lyrics": "Hayallerin için bir nakarat",
+      "pov": "POV: geleceğini hayal ediyorsun",
+      "beat": "Gözlerin açık hayal kur"
+    },
+    "bg": {
+      "lyrics": "Припев за твоите мечти",
+      "pov": "POV: представяш си бъдещето",
+      "beat": "Мечтай с отворени очи"
+    }
+  }
+}

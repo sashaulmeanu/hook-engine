@@ -1,0 +1,37 @@
+{
+  "songId": "gr-dj-project-feat-andia-retrograd",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T15:09:05Z",
+  "items": [
+    {
+      "videoId": "o4I2-CD3f1A",
+      "title": "DJ PROJECT feat. Andia - Retrograd (cover by Georgiana)",
+      "channel": "Georgiana Scheuleac",
+      "views": 4183,
+      "duration": 87,
+      "url": "https://www.youtube.com/watch?v=o4I2-CD3f1A"
+    },
+    {
+      "videoId": "_UiZ_j3Rb8g",
+      "title": "DJ Project feat. Andia - Retrograd (TIKTOK VERSION)",
+      "channel": "Music Snacks",
+      "views": 640,
+      "duration": 49,
+      "url": "https://www.youtube.com/watch?v=_UiZ_j3Rb8g"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 4183
+      },
+      {
+        "format": "challenge",
+        "views": 640
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

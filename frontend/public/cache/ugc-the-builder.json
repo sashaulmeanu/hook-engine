@@ -1,0 +1,20 @@
+{
+  "songId": "the-builder",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T14:11:04Z",
+  "items": [
+    {
+      "videoId": "k1QRlnlKuAw",
+      "title": "Kevin MacLeod ~ The Builder",
+      "channel": "EricArchive2",
+      "views": 66413,
+      "duration": 74,
+      "url": "https://www.youtube.com/watch?v=k1QRlnlKuAw"
+    }
+  ],
+  "summary": {
+    "formats": [],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

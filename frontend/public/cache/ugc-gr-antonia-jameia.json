@@ -1,0 +1,57 @@
+{
+  "songId": "gr-antonia-jameia",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:25:24Z",
+  "items": [
+    {
+      "videoId": "J7MWfMkDFS0",
+      "title": "Renata Kemesiute & LuXurious (choreography by Antonia - Jameia)",
+      "channel": "Renata Kemešiūtė",
+      "views": 592,
+      "duration": 32,
+      "url": "https://www.youtube.com/watch?v=J7MWfMkDFS0"
+    },
+    {
+      "videoId": "_UA_7BsY68Q",
+      "title": "Antonia - Jameia (Live) 14.02.2013",
+      "channel": "clujnapocamedia",
+      "views": 381,
+      "duration": 35,
+      "url": "https://www.youtube.com/watch?v=_UA_7BsY68Q"
+    },
+    {
+      "videoId": "tFytJ-wirqU",
+      "title": "antonia antonia jameia cover by (SAIDY)",
+      "channel": "saisi start",
+      "views": 298,
+      "duration": 29,
+      "url": "https://www.youtube.com/watch?v=tFytJ-wirqU"
+    },
+    {
+      "videoId": "Q1U2XAwAs7I",
+      "title": "Antonia - JAMEIA",
+      "channel": "Ioana Ioa",
+      "views": 160,
+      "duration": 16,
+      "url": "https://www.youtube.com/watch?v=Q1U2XAwAs7I"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "dance",
+        "views": 592
+      },
+      {
+        "format": "live / reaction",
+        "views": 381
+      },
+      {
+        "format": "cover",
+        "views": 298
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

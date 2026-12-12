@@ -1,0 +1,33 @@
+{
+  "songId": "gr-alina-eremia-de-sticla",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:23:17Z",
+  "items": [
+    {
+      "videoId": "V3lCe1x13fk",
+      "title": "Alina Eremia - De Sticla (Cover by Georgiana)",
+      "channel": "Georgiana Scheuleac",
+      "views": 3462,
+      "duration": 63,
+      "url": "https://www.youtube.com/watch?v=V3lCe1x13fk"
+    },
+    {
+      "videoId": "dmrvzcCnu_E",
+      "title": "ALINA EREMIA - DE STICLA (cover by XANDRA)",
+      "channel": "- XANDRA",
+      "views": 1267,
+      "duration": 80,
+      "url": "https://www.youtube.com/watch?v=dmrvzcCnu_E"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 4729
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "songId": "gr-dj-project-x-holymollymusic-fulgul",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:31:49Z",
+  "items": [
+    {
+      "videoId": "aVK3Jvpxcp0",
+      "title": "DJ PROJECT x Holy Molly - Fulgul (TIKTOK VERSION)",
+      "channel": "Music Snacks",
+      "views": 407,
+      "duration": 56,
+      "url": "https://www.youtube.com/watch?v=aVK3Jvpxcp0"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "challenge",
+        "views": 407
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

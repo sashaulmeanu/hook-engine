@@ -1,0 +1,33 @@
+{
+  "songId": "gr-antonia-tango",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:18:08Z",
+  "items": [
+    {
+      "videoId": "cx5fdxvWRAQ",
+      "title": "Zumba | ZJ Mauricio | Tango |Antonia",
+      "channel": "Hemaadancer",
+      "views": 8102,
+      "duration": 58,
+      "url": "https://www.youtube.com/watch?v=cx5fdxvWRAQ"
+    },
+    {
+      "videoId": "XQk-17dzMig",
+      "title": "Antonia - Tango | 💃🏻 |  YOM CHOREOGRAPHY",
+      "channel": "YOM",
+      "views": 710,
+      "duration": 87,
+      "url": "https://www.youtube.com/watch?v=XQk-17dzMig"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "dance",
+        "views": 8812
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

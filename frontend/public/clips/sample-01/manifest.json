@@ -1,0 +1,111 @@
+{
+  "songId": "sample-01",
+  "title": "Inimă de vară",
+  "artist": "Ștefania Țene",
+  "window": {
+    "start": 42,
+    "end": 57
+  },
+  "sampleData": true,
+  "captionSource": "sample",
+  "captionModel": null,
+  "generatedAt": "2026-12-12T10:28:57.276Z",
+  "clips": [
+    {
+      "template": "lyrics",
+      "lang": "ro",
+      "country": "RO",
+      "file": "/clips/sample-01/lyrics-ro.mp4",
+      "poster": "/clips/sample-01/lyrics-ro.jpg",
+      "caption": "Vara asta are un singur refren"
+    },
+    {
+      "template": "lyrics",
+      "lang": "pl",
+      "country": "PL",
+      "file": "/clips/sample-01/lyrics-pl.mp4",
+      "poster": "/clips/sample-01/lyrics-pl.jpg",
+      "caption": "To lato ma tylko jeden refren"
+    },
+    {
+      "template": "lyrics",
+      "lang": "tr",
+      "country": "TR",
+      "file": "/clips/sample-01/lyrics-tr.mp4",
+      "poster": "/clips/sample-01/lyrics-tr.jpg",
+      "caption": "Bu yazın tek bir nakaratı var"
+    },
+    {
+      "template": "lyrics",
+      "lang": "bg",
+      "country": "BG",
+      "file": "/clips/sample-01/lyrics-bg.mp4",
+      "poster": "/clips/sample-01/lyrics-bg.jpg",
+      "caption": "Това лято има само един припев"
+    },
+    {
+      "template": "pov",
+      "lang": "ro",
+      "country": "RO",
+      "file": "/clips/sample-01/pov-ro.mp4",
+      "poster": "/clips/sample-01/pov-ro.jpg",
+      "caption": "POV: e prima zi de vacanță"
+    },
+    {
+      "template": "pov",
+      "lang": "pl",
+      "country": "PL",
+      "file": "/clips/sample-01/pov-pl.mp4",
+      "poster": "/clips/sample-01/pov-pl.jpg",
+      "caption": "POV: pierwszy dzień wakacji nad morzem"
+    },
+    {
+      "template": "pov",
+      "lang": "tr",
+      "country": "TR",
+      "file": "/clips/sample-01/pov-tr.mp4",
+      "poster": "/clips/sample-01/pov-tr.jpg",
+      "caption": "POV: tatilin ilk günü, deniz kenarı"
+    },
+    {
+      "template": "pov",
+      "lang": "bg",
+      "country": "BG",
+      "file": "/clips/sample-01/pov-bg.mp4",
+      "poster": "/clips/sample-01/pov-bg.jpg",
+      "caption": "POV: първият ден от ваканцията"
+    },
+    {
+      "template": "beat",
+      "lang": "ro",
+      "country": "RO",
+      "file": "/clips/sample-01/beat-ro.mp4",
+      "poster": "/clips/sample-01/beat-ro.jpg",
+      "caption": "Vara începe acum"
+    },
+    {
+      "template": "beat",
+      "lang": "pl",
+      "country": "PL",
+      "file": "/clips/sample-01/beat-pl.mp4",
+      "poster": "/clips/sample-01/beat-pl.jpg",
+      "caption": "Lato zaczyna się teraz"
+    },
+    {
+      "template": "beat",
+      "lang": "tr",
+      "country": "TR",
+      "file": "/clips/sample-01/beat-tr.mp4",
+      "poster": "/clips/sample-01/beat-tr.jpg",
+      "caption": "Yaz şimdi başlıyor"
+    },
+    {
+      "template": "beat",
+      "lang": "bg",
+      "country": "BG",
+      "file": "/clips/sample-01/beat-bg.mp4",
+      "poster": "/clips/sample-01/beat-bg.jpg",
+      "caption": "Лятото започва сега"
+    }
+  ]
+}

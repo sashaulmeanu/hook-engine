@@ -1,0 +1,33 @@
+{
+  "songId": "gr-carlas-dreams-lacrimi-si-pumni-in-pereti",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:26:20Z",
+  "items": [
+    {
+      "videoId": "JgOo4zEaP20",
+      "title": "Carla's Dreams - Lacrimi si Pumni in Pereti (TIKTOK VERSION)",
+      "channel": "Music Snacks",
+      "views": 1793,
+      "duration": 63,
+      "url": "https://www.youtube.com/watch?v=JgOo4zEaP20"
+    },
+    {
+      "videoId": "sqzUQIFGs7c",
+      "title": "Carla's Dreams ~lacrimi si pumni in pereti ~GLMV. descriere urgent! 💞💞🖤🖤💗",
+      "channel": "fata cu dulciuri",
+      "views": 263,
+      "duration": 56,
+      "url": "https://www.youtube.com/watch?v=sqzUQIFGs7c"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "challenge",
+        "views": 1793
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

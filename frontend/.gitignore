@@ -1,0 +1,24 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+.env*.local
+.DS_Store
+.clip-tmp
+
+# Rendered clips are big (≈2 MB each). Only the first song is committed; render the rest with: npm run clips -- <id>
+public/clips/*
+!public/clips/index.json
+!public/clips/sample-01/
+
+# rendered jury videos (npm run mockup)
+out/
+
+# Global Records audio is used with permission, never committed
+public/cache/audio/gr-*
+public/cache/audio/dharia-*
+
+# Post packages contain Global Records audio: never committed
+exports/
+.next-check

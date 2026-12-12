@@ -1,0 +1,20 @@
+{
+  "songId": "gr-ami-dulce-simfonie",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:13:00Z",
+  "items": [
+    {
+      "videoId": "IzZYKhkWtnQ",
+      "title": "AMI - Dulce Simfonie | Romania 🇷🇴 | Entery | HMF 01",
+      "channel": "Harmony Melody Fest",
+      "views": 160,
+      "duration": 31,
+      "url": "https://www.youtube.com/watch?v=IzZYKhkWtnQ"
+    }
+  ],
+  "summary": {
+    "formats": [],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

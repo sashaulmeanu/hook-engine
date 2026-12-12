@@ -1,0 +1,28 @@
+{
+  "songId": "gr-emaa-noaptea",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul care te ține treaz noaptea",
+      "pov": "POV: e trei dimineața și te gândești",
+      "beat": "Noaptea e a noastră, dă volumul"
+    },
+    "pl": {
+      "lyrics": "Refren, który nie daje zasnąć",
+      "pov": "POV: trzecia w nocy i myślisz",
+      "beat": "Noc jest nasza, podgłośnij"
+    },
+    "tr": {
+      "lyrics": "Seni gece uyutmayan nakarat",
+      "pov": "POV: saat üç ve düşünüyorsun",
+      "beat": "Gece bizim, sesi aç"
+    },
+    "bg": {
+      "lyrics": "Припевът, който не те оставя да спиш",
+      "pov": "POV: три сутринта и мислиш",
+      "beat": "Нощта е наша, усили"
+    }
+  }
+}

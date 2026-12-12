@@ -1,0 +1,28 @@
+{
+  "songId": "gr-inna-flashbacks",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul care îți aduce flashbackuri",
+      "pov": "POV: îți amintești vara aia",
+      "beat": "Flashback pe ringul de dans"
+    },
+    "pl": {
+      "lyrics": "Refren, który przywołuje wspomnienia",
+      "pov": "POV: przypominasz sobie tamto lato",
+      "beat": "Flashback na parkiecie"
+    },
+    "tr": {
+      "lyrics": "Sana flashback yaşatan nakarat",
+      "pov": "POV: o yazı hatırlıyorsun",
+      "beat": "Pistte bir flashback"
+    },
+    "bg": {
+      "lyrics": "Припевът, който връща спомени",
+      "pov": "POV: спомняш си онова лято",
+      "beat": "Флашбек на дансинга"
+    }
+  }
+}

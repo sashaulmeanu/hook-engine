@@ -1,0 +1,28 @@
+{
+  "songId": "gr-dj-project-privirea-ta",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul pentru o singură privire",
+      "pov": "POV: v-ați privit și gata",
+      "beat": "Privește-mă și dă-i play"
+    },
+    "pl": {
+      "lyrics": "Refren dla jednego spojrzenia",
+      "pov": "POV: jedno spojrzenie i po tobie",
+      "beat": "Spójrz na mnie i włącz to"
+    },
+    "tr": {
+      "lyrics": "Tek bir bakışın nakaratı",
+      "pov": "POV: göz göze geldiniz, bitti",
+      "beat": "Bana bak ve oynat"
+    },
+    "bg": {
+      "lyrics": "Припев за един-единствен поглед",
+      "pov": "POV: погледнахте се и край",
+      "beat": "Погледни ме и я пусни"
+    }
+  }
+}

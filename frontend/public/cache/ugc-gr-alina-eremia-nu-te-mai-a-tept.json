@@ -1,0 +1,33 @@
+{
+  "songId": "gr-alina-eremia-nu-te-mai-a-tept",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T15:08:22Z",
+  "items": [
+    {
+      "videoId": "ITWSDWODZtQ",
+      "title": "Bachata Lady Style (Alina Eremia - Nu te mai aștept)",
+      "channel": "Olga Tkachenko | Bachata Art",
+      "views": 2172,
+      "duration": 65,
+      "url": "https://www.youtube.com/watch?v=ITWSDWODZtQ"
+    },
+    {
+      "videoId": "XKFpAJxoIqc",
+      "title": "Alina Eremia - Nu te mai aștept | Cover by Delyz",
+      "channel": "DELYZ",
+      "views": 703,
+      "duration": 67,
+      "url": "https://www.youtube.com/watch?v=XKFpAJxoIqc"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 703
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

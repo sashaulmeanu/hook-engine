@@ -1,0 +1,45 @@
+{
+  "songId": "fluffing-a-duck",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T14:05:36Z",
+  "items": [
+    {
+      "videoId": "Sbdutn8Q1T0",
+      "title": "Kevin MacLeod ~ Fluffing a Duck",
+      "channel": "EricArchive",
+      "views": 11753773,
+      "duration": 68,
+      "url": "https://www.youtube.com/watch?v=Sbdutn8Q1T0"
+    },
+    {
+      "videoId": "yQjAF3frudY",
+      "title": "Fluffing a Duck – Kevin MacLeod (No Copyright Music)",
+      "channel": "Audio Library",
+      "views": 1238458,
+      "duration": 68,
+      "url": "https://www.youtube.com/watch?v=yQjAF3frudY"
+    },
+    {
+      "videoId": "ocwnRmcPOn4",
+      "title": "[Kevin MacLeod - Fluffing a Duck] Piano Tutorial",
+      "channel": "Malawiman",
+      "views": 214845,
+      "duration": 69,
+      "url": "https://www.youtube.com/watch?v=ocwnRmcPOn4"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "dance",
+        "views": 214845
+      },
+      {
+        "format": "cover",
+        "views": 214845
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

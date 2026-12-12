@@ -1,0 +1,41 @@
+{
+  "songId": "gr-carlas-dreams-x-emaa-n-aud",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:28:44Z",
+  "items": [
+    {
+      "videoId": "9a6XrL4Fgdw",
+      "title": "Carla’s Dreams x EMAA - N-aud | Teaser",
+      "channel": "Global Records",
+      "views": 58268,
+      "duration": 13,
+      "url": "https://www.youtube.com/watch?v=9a6XrL4Fgdw"
+    },
+    {
+      "videoId": "vKkUnUy_mm8",
+      "title": "Carla's Dreams x EMAA - N-aud | Coregrafie Dansul Mirilor",
+      "channel": "Ikim Dance Romania",
+      "views": 464,
+      "duration": 67,
+      "url": "https://www.youtube.com/watch?v=vKkUnUy_mm8"
+    },
+    {
+      "videoId": "jFGLI3HyIdo",
+      "title": "Carla's Dreams - n-aud (săracul de el.. nu aude) MEME",
+      "channel": "Nebuni De legat",
+      "views": 184,
+      "duration": 15,
+      "url": "https://www.youtube.com/watch?v=jFGLI3HyIdo"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "dance",
+        "views": 464
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

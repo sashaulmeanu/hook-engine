@@ -1,0 +1,28 @@
+{
+  "songId": "sample-05",
+  "source": "sample",
+  "model": null,
+  "generatedAt": "2026-12-12T10:26:39.321Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Dimineața mai poate să aștepte puțin",
+      "pov": "POV: DJ-ul pune piesa ta preferată",
+      "beat": "Dansează până dimineață"
+    },
+    "pl": {
+      "lyrics": "Poranek może jeszcze chwilę poczekać",
+      "pov": "POV: DJ puszcza twój ulubiony kawałek",
+      "beat": "Tańcz aż do rana"
+    },
+    "tr": {
+      "lyrics": "Sabah biraz daha bekleyebilir",
+      "pov": "POV: DJ en sevdiğin şarkıyı çalıyor",
+      "beat": "Sabaha kadar dans"
+    },
+    "bg": {
+      "lyrics": "Сутринта може да почака още малко",
+      "pov": "POV: диджеят пуска любимата ти песен",
+      "beat": "Танцувай до сутринта"
+    }
+  }
+}

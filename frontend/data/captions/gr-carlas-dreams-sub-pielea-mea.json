@@ -1,0 +1,28 @@
+{
+  "songId": "gr-carlas-dreams-sub-pielea-mea",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul care îți intră sub piele",
+      "pov": "POV: nu ți-l mai scoți din minte",
+      "beat": "Sub piele, pe ritm"
+    },
+    "pl": {
+      "lyrics": "Refren, który wchodzi pod skórę",
+      "pov": "POV: nie możesz o nim zapomnieć",
+      "beat": "Pod skórą, w rytmie"
+    },
+    "tr": {
+      "lyrics": "Tenine işleyen nakarat",
+      "pov": "POV: onu aklından çıkaramıyorsun",
+      "beat": "Tenin altında, ritimde"
+    },
+    "bg": {
+      "lyrics": "Припевът, който влиза под кожата",
+      "pov": "POV: не можеш да го забравиш",
+      "beat": "Под кожата, в ритъма"
+    }
+  }
+}

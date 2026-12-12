@@ -1,0 +1,28 @@
+{
+  "songId": "sample-03",
+  "source": "sample",
+  "model": null,
+  "generatedAt": "2026-12-12T10:25:04.651Z",
+  "captions": {
+    "ro": {
+      "lyrics": "La miezul nopții totul pare posibil",
+      "pov": "POV: ultimul tren spre casă, căștile pe urechi",
+      "beat": "Miezul nopții, volum maxim"
+    },
+    "pl": {
+      "lyrics": "O północy wszystko wydaje się możliwe",
+      "pov": "POV: ostatni autobus, słuchawki w uszach",
+      "beat": "Północ, głośniej, mocniej"
+    },
+    "tr": {
+      "lyrics": "Gece yarısı her şey mümkün gibi",
+      "pov": "POV: eve son otobüs, kulaklıklar takılı",
+      "beat": "Gece yarısı, sesi aç"
+    },
+    "bg": {
+      "lyrics": "В полунощ всичко изглежда възможно",
+      "pov": "POV: последният автобус към вкъщи",
+      "beat": "Полунощ, по-силно, още"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "songId": "gr-emaa-n-fiecare-sear",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:33:03Z",
+  "items": [
+    {
+      "videoId": "J2A1P4oX5BU",
+      "title": "EMAA - În fiecare seară (TIKTOK VERSION)",
+      "channel": "Music Snacks",
+      "views": 934,
+      "duration": 65,
+      "url": "https://www.youtube.com/watch?v=J2A1P4oX5BU"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "challenge",
+        "views": 934
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

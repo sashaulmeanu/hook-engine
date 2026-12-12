@@ -1,0 +1,1161 @@
+{
+  "n": 144,
+  "top1": 0.4306,
+  "top3": 0.7014,
+  "baselineRandom": 0.0886,
+  "baselineHeuristic": 0.1597,
+  "songs": [
+    {
+      "id": "gr-alex-velea-x-antonia-ne-certam-sa-ne-impacam",
+      "title": "Ne certam sa ne impacam",
+      "predStart": 41.45,
+      "trueStart": 59.5,
+      "hit": false,
+      "distanceSec": 18.05
+    },
+    {
+      "id": "gr-alina-eremia-69",
+      "title": "69",
+      "predStart": 43.77,
+      "trueStart": 36,
+      "hit": false,
+      "distanceSec": 7.77
+    },
+    {
+      "id": "gr-alina-eremia-a-fost-o-nebunie",
+      "title": "A Fost O Nebunie",
+      "predStart": 43.58,
+      "trueStart": 41,
+      "hit": true,
+      "distanceSec": 2.58
+    },
+    {
+      "id": "gr-alina-eremia-as-da",
+      "title": "AS DA",
+      "predStart": 34.58,
+      "trueStart": 33.5,
+      "hit": true,
+      "distanceSec": 1.08
+    },
+    {
+      "id": "gr-alina-eremia-cand-luminile-se-sting",
+      "title": "Cand Luminile Se Sting",
+      "predStart": 50.41,
+      "trueStart": 93.5,
+      "hit": false,
+      "distanceSec": 43.09
+    },
+    {
+      "id": "gr-alina-eremia-feat-grasu-xxl-imi-dai-curaj",
+      "title": "Imi Dai Curaj",
+      "predStart": 65.04,
+      "trueStart": 100,
+      "hit": false,
+      "distanceSec": 34.96
+    },
+    {
+      "id": "gr-alina-eremia-feat-vunk-imbracati-sau-goi",
+      "title": "Imbracati sau Goi",
+      "predStart": 119.47,
+      "trueStart": 84,
+      "hit": false,
+      "distanceSec": 35.47
+    },
+    {
+      "id": "gr-alina-eremia-noapte-alb",
+      "title": "Noapte Albă",
+      "predStart": 25.17,
+      "trueStart": 22,
+      "hit": true,
+      "distanceSec": 3.17
+    },
+    {
+      "id": "gr-alina-eremia-nu-te-mai-a-tept",
+      "title": "Nu te mai aștept",
+      "predStart": 38.92,
+      "trueStart": 38.5,
+      "hit": true,
+      "distanceSec": 0.42
+    },
+    {
+      "id": "gr-alina-eremia-poarta-ma",
+      "title": "Poarta-ma",
+      "predStart": 49.2,
+      "trueStart": 49.5,
+      "hit": true,
+      "distanceSec": 0.3
+    },
+    {
+      "id": "gr-alina-eremia-pune-m-la-loc",
+      "title": "Pune-mă la loc",
+      "predStart": 34.78,
+      "trueStart": 30.5,
+      "hit": true,
+      "distanceSec": 4.28
+    },
+    {
+      "id": "gr-alina-eremia-tatuaj",
+      "title": "Tatuaj",
+      "predStart": 41.38,
+      "trueStart": 57,
+      "hit": false,
+      "distanceSec": 15.62
+    },
+    {
+      "id": "gr-alina-eremia-vorbe-pe-dos",
+      "title": "Vorbe Pe Dos",
+      "predStart": 55.24,
+      "trueStart": 53.5,
+      "hit": true,
+      "distanceSec": 1.74
+    },
+    {
+      "id": "gr-alina-eremia-x-oscar-umeri-de-piatra",
+      "title": "Umeri de piatra",
+      "predStart": 50.69,
+      "trueStart": 70,
+      "hit": false,
+      "distanceSec": 19.31
+    },
+    {
+      "id": "gr-alina-tu-esti-vara-mea",
+      "title": "Tu Esti Vara Mea",
+      "predStart": 33.04,
+      "trueStart": 24.5,
+      "hit": false,
+      "distanceSec": 8.54
+    },
+    {
+      "id": "gr-ami-ador-ador",
+      "title": "Ador, Ador",
+      "predStart": 37.5,
+      "trueStart": 33,
+      "hit": true,
+      "distanceSec": 4.5
+    },
+    {
+      "id": "gr-ami-dulce-simfonie",
+      "title": "Dulce Simfonie",
+      "predStart": 39.73,
+      "trueStart": 39,
+      "hit": true,
+      "distanceSec": 0.73
+    },
+    {
+      "id": "gr-ami-feat-tata-vlad-enigma",
+      "title": "Enigma",
+      "predStart": 46.6,
+      "trueStart": 62.5,
+      "hit": false,
+      "distanceSec": 15.9
+    },
+    {
+      "id": "gr-ami-fluturi",
+      "title": "Fluturi",
+      "predStart": 34.02,
+      "trueStart": 34.5,
+      "hit": true,
+      "distanceSec": 0.48
+    },
+    {
+      "id": "gr-ami-interstelar",
+      "title": "INTERSTELAR",
+      "predStart": 43.21,
+      "trueStart": 43,
+      "hit": true,
+      "distanceSec": 0.21
+    },
+    {
+      "id": "gr-ami-nostalgia",
+      "title": "Nostalgia",
+      "predStart": 43.38,
+      "trueStart": 82,
+      "hit": false,
+      "distanceSec": 38.62
+    },
+    {
+      "id": "gr-ami-nostalgia-de-craciun",
+      "title": "Nostalgia de Craciun",
+      "predStart": 44.3,
+      "trueStart": 83.5,
+      "hit": false,
+      "distanceSec": 39.2
+    },
+    {
+      "id": "gr-ami-sa-danseze-fetele",
+      "title": "Sa Danseze Fetele",
+      "predStart": 48.16,
+      "trueStart": 110,
+      "hit": false,
+      "distanceSec": 61.84
+    },
+    {
+      "id": "gr-antonia-como-ay",
+      "title": "Como Ay",
+      "predStart": 31.37,
+      "trueStart": 126,
+      "hit": false,
+      "distanceSec": 94.63
+    },
+    {
+      "id": "gr-antonia-dream-about-my-face",
+      "title": "Dream About My Face",
+      "predStart": 58.91,
+      "trueStart": 53.5,
+      "hit": true,
+      "distanceSec": 5.41
+    },
+    {
+      "id": "gr-antonia-feat-erik-frank-matame",
+      "title": "Matame",
+      "predStart": 26.75,
+      "trueStart": 37,
+      "hit": false,
+      "distanceSec": 10.25
+    },
+    {
+      "id": "gr-antonia-hotel-lounge",
+      "title": "Hotel Lounge",
+      "predStart": 33.02,
+      "trueStart": 54,
+      "hit": false,
+      "distanceSec": 20.98
+    },
+    {
+      "id": "gr-antonia-i-think-i-love-him",
+      "title": "I Think I Love Him",
+      "predStart": 33.27,
+      "trueStart": 50.5,
+      "hit": false,
+      "distanceSec": 17.23
+    },
+    {
+      "id": "gr-antonia-iubirea-mea",
+      "title": "Iubirea Mea",
+      "predStart": 40.98,
+      "trueStart": 41.5,
+      "hit": true,
+      "distanceSec": 0.52
+    },
+    {
+      "id": "gr-antonia-jameia",
+      "title": "Jameia",
+      "predStart": 56.35,
+      "trueStart": 183.5,
+      "hit": false,
+      "distanceSec": 127.15
+    },
+    {
+      "id": "gr-antonia-no-hate",
+      "title": "NO HATE",
+      "predStart": 53.92,
+      "trueStart": 43.5,
+      "hit": false,
+      "distanceSec": 10.42
+    },
+    {
+      "id": "gr-antonia-rebound",
+      "title": "Rebound",
+      "predStart": 26.68,
+      "trueStart": 74,
+      "hit": false,
+      "distanceSec": 47.32
+    },
+    {
+      "id": "gr-antonia-touch-me",
+      "title": "Touch Me",
+      "predStart": 47.6,
+      "trueStart": 38.5,
+      "hit": false,
+      "distanceSec": 9.1
+    },
+    {
+      "id": "gr-antonia-x-oscar-nu-mai-am-pentru-tine",
+      "title": "Nu mai am pentru tine",
+      "predStart": 52.31,
+      "trueStart": 86.5,
+      "hit": false,
+      "distanceSec": 34.19
+    },
+    {
+      "id": "gr-carla-s-dreams-karma",
+      "title": "Karma",
+      "predStart": 50.36,
+      "trueStart": 61,
+      "hit": false,
+      "distanceSec": 10.64
+    },
+    {
+      "id": "gr-carlas-dreams-acele",
+      "title": "Acele",
+      "predStart": 87.1,
+      "trueStart": 43,
+      "hit": false,
+      "distanceSec": 44.1
+    },
+    {
+      "id": "gr-carlas-dreams-feat-inna-p-o-h-u-i",
+      "title": "P.O.H.U.I.",
+      "predStart": 59.35,
+      "trueStart": 106,
+      "hit": false,
+      "distanceSec": 46.65
+    },
+    {
+      "id": "gr-carlas-dreams-imperfect",
+      "title": "Imperfect",
+      "predStart": 52.55,
+      "trueStart": 55,
+      "hit": true,
+      "distanceSec": 2.45
+    },
+    {
+      "id": "gr-carlas-dreams-lacrimi-si-pumni-in-pereti",
+      "title": "Lacrimi si Pumni in Pereti",
+      "predStart": 58.7,
+      "trueStart": 44.5,
+      "hit": false,
+      "distanceSec": 14.2
+    },
+    {
+      "id": "gr-carlas-dreams-ne-bucuram-in-ciuda-lor",
+      "title": "Ne Bucuram In Ciuda Lor",
+      "predStart": 141.5,
+      "trueStart": 136,
+      "hit": true,
+      "distanceSec": 5.5
+    },
+    {
+      "id": "gr-carlas-dreams-pana-la-sange",
+      "title": "Pana La Sange",
+      "predStart": 51.9,
+      "trueStart": 52,
+      "hit": true,
+      "distanceSec": 0.1
+    },
+    {
+      "id": "gr-carlas-dreams-secrete",
+      "title": "Secrete",
+      "predStart": 43.61,
+      "trueStart": 53.5,
+      "hit": false,
+      "distanceSec": 9.89
+    },
+    {
+      "id": "gr-carlas-dreams-sub-pielea-mea",
+      "title": "Sub Pielea Mea",
+      "predStart": 62.53,
+      "trueStart": 97,
+      "hit": false,
+      "distanceSec": 34.47
+    },
+    {
+      "id": "gr-carlas-dreams-te-rog",
+      "title": "Te Rog",
+      "predStart": 55.43,
+      "trueStart": 172,
+      "hit": false,
+      "distanceSec": 116.57
+    },
+    {
+      "id": "gr-carlas-dreams-unde",
+      "title": "Unde",
+      "predStart": 50.43,
+      "trueStart": 48,
+      "hit": true,
+      "distanceSec": 2.43
+    },
+    {
+      "id": "gr-carlas-dreams-x-blacklist-baila-conmigo",
+      "title": "Baila Conmigo",
+      "predStart": 39.15,
+      "trueStart": 53,
+      "hit": false,
+      "distanceSec": 13.85
+    },
+    {
+      "id": "gr-dj-project-esti-tot-ce-am",
+      "title": "Esti Tot Ce Am",
+      "predStart": 37.94,
+      "trueStart": 159,
+      "hit": false,
+      "distanceSec": 121.06
+    },
+    {
+      "id": "gr-dj-project-feat-ami-4-camere",
+      "title": "4 Camere",
+      "predStart": 40.98,
+      "trueStart": 48,
+      "hit": true,
+      "distanceSec": 7.02
+    },
+    {
+      "id": "gr-dj-project-feat-andia-retrograd",
+      "title": "Retrograd",
+      "predStart": 45.51,
+      "trueStart": 49,
+      "hit": true,
+      "distanceSec": 3.49
+    },
+    {
+      "id": "gr-dj-project-feat-elena-duminica",
+      "title": "Duminica",
+      "predStart": 39.91,
+      "trueStart": 39,
+      "hit": true,
+      "distanceSec": 0.91
+    },
+    {
+      "id": "gr-dj-project-feat-emaasunt-la-timpul-lor",
+      "title": "La Timpul Lor",
+      "predStart": 50.53,
+      "trueStart": 50,
+      "hit": true,
+      "distanceSec": 0.53
+    },
+    {
+      "id": "gr-dj-project-inca-o-noapte",
+      "title": "Inca O Noapte",
+      "predStart": 47.6,
+      "trueStart": 49,
+      "hit": true,
+      "distanceSec": 1.4
+    },
+    {
+      "id": "gr-dj-project-lumea-ta",
+      "title": "Lumea Ta",
+      "predStart": 48,
+      "trueStart": 43.5,
+      "hit": true,
+      "distanceSec": 4.5
+    },
+    {
+      "id": "gr-dj-project-privirea-ta",
+      "title": "Privirea Ta",
+      "predStart": 70.75,
+      "trueStart": 88.5,
+      "hit": false,
+      "distanceSec": 17.75
+    },
+    {
+      "id": "gr-dj-project-soapte",
+      "title": "Soapte",
+      "predStart": 71.49,
+      "trueStart": 66,
+      "hit": true,
+      "distanceSec": 5.49
+    },
+    {
+      "id": "gr-dj-project-x-holymollymusic-fulgul",
+      "title": "Fulgul",
+      "predStart": 43.58,
+      "trueStart": 63.5,
+      "hit": false,
+      "distanceSec": 19.92
+    },
+    {
+      "id": "gr-dj-project-x-jo-ultimul-sarut",
+      "title": "Ultimul Sarut",
+      "predStart": 45.21,
+      "trueStart": 45.5,
+      "hit": true,
+      "distanceSec": 0.29
+    },
+    {
+      "id": "gr-dj-project-x-roxen-parte-din-tine",
+      "title": "Parte Din Tine",
+      "predStart": 75.09,
+      "trueStart": 40.5,
+      "hit": false,
+      "distanceSec": 34.59
+    },
+    {
+      "id": "gr-emaa-inim-mpiedicat",
+      "title": "Inimă împiedicată",
+      "predStart": 40.26,
+      "trueStart": 77,
+      "hit": false,
+      "distanceSec": 36.74
+    },
+    {
+      "id": "gr-emaa-noaptea",
+      "title": "Noaptea",
+      "predStart": 39.38,
+      "trueStart": 43,
+      "hit": true,
+      "distanceSec": 3.62
+    },
+    {
+      "id": "gr-emaa-x-adi-istrate-c-nd-timpul-face-pa-i",
+      "title": "Când timpul face pași",
+      "predStart": 51.5,
+      "trueStart": 116.5,
+      "hit": false,
+      "distanceSec": 65
+    },
+    {
+      "id": "gr-erika-isac-adolescenta",
+      "title": "Adolescenta",
+      "predStart": 50.23,
+      "trueStart": 94.5,
+      "hit": false,
+      "distanceSec": 44.27
+    },
+    {
+      "id": "gr-erika-isac-blestem",
+      "title": "Blestem",
+      "predStart": 40.61,
+      "trueStart": 75,
+      "hit": false,
+      "distanceSec": 34.39
+    },
+    {
+      "id": "gr-erika-isac-femei-in-parlament",
+      "title": "Femei in Parlament",
+      "predStart": 46.28,
+      "trueStart": 36,
+      "hit": false,
+      "distanceSec": 10.28
+    },
+    {
+      "id": "gr-erika-isac-macarena",
+      "title": "Macarena",
+      "predStart": 51.55,
+      "trueStart": 32,
+      "hit": false,
+      "distanceSec": 19.55
+    },
+    {
+      "id": "gr-erika-isac-push-it",
+      "title": "Push It",
+      "predStart": 23.5,
+      "trueStart": 44,
+      "hit": false,
+      "distanceSec": 20.5
+    },
+    {
+      "id": "gr-erika-isac-x-bruja-dale",
+      "title": "Dale",
+      "predStart": 37.9,
+      "trueStart": 66.5,
+      "hit": false,
+      "distanceSec": 28.6
+    },
+    {
+      "id": "gr-erika-isac-yo",
+      "title": "YO",
+      "predStart": 28.14,
+      "trueStart": 70,
+      "hit": false,
+      "distanceSec": 41.86
+    },
+    {
+      "id": "gr-florianrus-cu-dorul-meu-de-tine",
+      "title": "Cu dorul meu de tine",
+      "predStart": 46.72,
+      "trueStart": 46.5,
+      "hit": true,
+      "distanceSec": 0.22
+    },
+    {
+      "id": "gr-florianrus-fa-ma-fa-ma",
+      "title": "Fa-ma, fa-ma",
+      "predStart": 35.32,
+      "trueStart": 46,
+      "hit": false,
+      "distanceSec": 10.68
+    },
+    {
+      "id": "gr-florianrus-incet",
+      "title": "Incet",
+      "predStart": 39.24,
+      "trueStart": 38.5,
+      "hit": true,
+      "distanceSec": 0.74
+    },
+    {
+      "id": "gr-florianrus-pana-atunci",
+      "title": "Pana atunci",
+      "predStart": 45.14,
+      "trueStart": 40,
+      "hit": true,
+      "distanceSec": 5.14
+    },
+    {
+      "id": "gr-florianrus-x-holy-molly-at-tea-inimi",
+      "title": "Atâtea inimi",
+      "predStart": 34.25,
+      "trueStart": 32.5,
+      "hit": true,
+      "distanceSec": 1.75
+    },
+    {
+      "id": "gr-gran-error-mezzanine",
+      "title": "Mezzanine",
+      "predStart": 30.6,
+      "trueStart": 72.5,
+      "hit": false,
+      "distanceSec": 41.9
+    },
+    {
+      "id": "gr-gran-error-pa-mi",
+      "title": "Pa Mi",
+      "predStart": 34.67,
+      "trueStart": 116,
+      "hit": false,
+      "distanceSec": 81.33
+    },
+    {
+      "id": "gr-gran-error-shukar",
+      "title": "Shukar",
+      "predStart": 26.8,
+      "trueStart": 100,
+      "hit": false,
+      "distanceSec": 73.2
+    },
+    {
+      "id": "gr-gran-error-slow-dance",
+      "title": "Slow Dance",
+      "predStart": 36.2,
+      "trueStart": 38,
+      "hit": true,
+      "distanceSec": 1.8
+    },
+    {
+      "id": "gr-gran-error-x-alfie-arcuri-buona-sera",
+      "title": "Buona Sera",
+      "predStart": 24.4,
+      "trueStart": 32.5,
+      "hit": false,
+      "distanceSec": 8.1
+    },
+    {
+      "id": "gr-gran-error-x-antonia-levitate",
+      "title": "Levitate",
+      "predStart": 31.79,
+      "trueStart": 27,
+      "hit": true,
+      "distanceSec": 4.79
+    },
+    {
+      "id": "gr-gran-error-x-elvana-gjata-besame-en-rio",
+      "title": "Besame En Rio",
+      "predStart": 32.41,
+      "trueStart": 48,
+      "hit": false,
+      "distanceSec": 15.59
+    },
+    {
+      "id": "gr-gran-error-x-elvana-gjata-x-antonia-clap-clap",
+      "title": "CLAP CLAP",
+      "predStart": 32.28,
+      "trueStart": 23.5,
+      "hit": false,
+      "distanceSec": 8.78
+    },
+    {
+      "id": "gr-gran-error-x-minelli-chop-chop",
+      "title": "Chop Chop",
+      "predStart": 29.26,
+      "trueStart": 30,
+      "hit": true,
+      "distanceSec": 0.74
+    },
+    {
+      "id": "gr-gran-error-x-wrs-i-like-it",
+      "title": "I Like It",
+      "predStart": 44.42,
+      "trueStart": 42,
+      "hit": true,
+      "distanceSec": 2.42
+    },
+    {
+      "id": "gr-inna-10-minutes",
+      "title": "10 Minutes",
+      "predStart": 61.32,
+      "trueStart": 68,
+      "hit": true,
+      "distanceSec": 6.68
+    },
+    {
+      "id": "gr-inna-feat-play-win-inndia",
+      "title": "INNdiA",
+      "predStart": 49.88,
+      "trueStart": 48,
+      "hit": true,
+      "distanceSec": 1.88
+    },
+    {
+      "id": "gr-inna-flashbacks",
+      "title": "Flashbacks",
+      "predStart": 38.75,
+      "trueStart": 39,
+      "hit": true,
+      "distanceSec": 0.25
+    },
+    {
+      "id": "gr-inna-july",
+      "title": "July",
+      "predStart": 43.63,
+      "trueStart": 69,
+      "hit": false,
+      "distanceSec": 25.37
+    },
+    {
+      "id": "gr-inna-ra",
+      "title": "RA",
+      "predStart": 41.98,
+      "trueStart": 34.5,
+      "hit": true,
+      "distanceSec": 7.48
+    },
+    {
+      "id": "gr-inna-wow",
+      "title": "WOW",
+      "predStart": 74.4,
+      "trueStart": 167,
+      "hit": false,
+      "distanceSec": 92.6
+    },
+    {
+      "id": "gr-inna-x-florianrus-7-dias",
+      "title": "7 Dias",
+      "predStart": 38.68,
+      "trueStart": 40.5,
+      "hit": true,
+      "distanceSec": 1.82
+    },
+    {
+      "id": "gr-inna-x-sean-paul-up",
+      "title": "Up",
+      "predStart": 29.14,
+      "trueStart": 34.5,
+      "hit": true,
+      "distanceSec": 5.36
+    },
+    {
+      "id": "gr-inna-yalla",
+      "title": "Yalla",
+      "predStart": 50.62,
+      "trueStart": 56,
+      "hit": true,
+      "distanceSec": 5.38
+    },
+    {
+      "id": "gr-irina-rimes-beau",
+      "title": "Beau",
+      "predStart": 45.6,
+      "trueStart": 45.5,
+      "hit": true,
+      "distanceSec": 0.1
+    },
+    {
+      "id": "gr-irina-rimes-cel-mai-bun-prieten",
+      "title": "Cel Mai Bun Prieten",
+      "predStart": 42.4,
+      "trueStart": 41,
+      "hit": true,
+      "distanceSec": 1.4
+    },
+    {
+      "id": "gr-irina-rimes-feat-killa-fonic-bandana",
+      "title": "Bandana",
+      "predStart": 58.51,
+      "trueStart": 103,
+      "hit": false,
+      "distanceSec": 44.49
+    },
+    {
+      "id": "gr-irina-rimes-gelos",
+      "title": "Gelos",
+      "predStart": 45.63,
+      "trueStart": 48,
+      "hit": true,
+      "distanceSec": 2.37
+    },
+    {
+      "id": "gr-irina-rimes-iubirea-noastra-muta",
+      "title": "Iubirea Noastra Muta",
+      "predStart": 44.49,
+      "trueStart": 143,
+      "hit": false,
+      "distanceSec": 98.51
+    },
+    {
+      "id": "gr-irina-rimes-neiubita-ta",
+      "title": "Neiubita ta",
+      "predStart": 47.34,
+      "trueStart": 46,
+      "hit": true,
+      "distanceSec": 1.34
+    },
+    {
+      "id": "gr-irina-rimes-s-nu-ui-i-c-t-te-am-iubit",
+      "title": "Să nu uiți cât te-am iubit",
+      "predStart": 49.3,
+      "trueStart": 44,
+      "hit": true,
+      "distanceSec": 5.3
+    },
+    {
+      "id": "gr-irina-rimes-visele",
+      "title": "Visele",
+      "predStart": 31.28,
+      "trueStart": 52.5,
+      "hit": false,
+      "distanceSec": 21.22
+    },
+    {
+      "id": "gr-manuel-riva-x-olivia-addams-lalele",
+      "title": "Lalele",
+      "predStart": 35.25,
+      "trueStart": 110.5,
+      "hit": false,
+      "distanceSec": 75.25
+    },
+    {
+      "id": "gr-minelli-bug-a-boo",
+      "title": "Bug a Boo",
+      "predStart": 44.21,
+      "trueStart": 54.5,
+      "hit": false,
+      "distanceSec": 10.29
+    },
+    {
+      "id": "gr-minelli-full-option",
+      "title": "Full Option",
+      "predStart": 34.13,
+      "trueStart": 35,
+      "hit": true,
+      "distanceSec": 0.87
+    },
+    {
+      "id": "gr-minelli-memories",
+      "title": "Memories",
+      "predStart": 36.78,
+      "trueStart": 40.5,
+      "hit": true,
+      "distanceSec": 3.72
+    },
+    {
+      "id": "gr-minelli-miss-you-more",
+      "title": "Miss You More",
+      "predStart": 39.38,
+      "trueStart": 59,
+      "hit": false,
+      "distanceSec": 19.62
+    },
+    {
+      "id": "gr-minelli-nothing-hurts",
+      "title": "Nothing Hurts",
+      "predStart": 37.34,
+      "trueStart": 43,
+      "hit": true,
+      "distanceSec": 5.66
+    },
+    {
+      "id": "gr-minelli-peligrosa",
+      "title": "Peligrosa",
+      "predStart": 26.98,
+      "trueStart": 27.5,
+      "hit": true,
+      "distanceSec": 0.52
+    },
+    {
+      "id": "gr-minelli-x-busta-rhymes-azucar",
+      "title": "Azucar",
+      "predStart": 28.3,
+      "trueStart": 40,
+      "hit": false,
+      "distanceSec": 11.7
+    },
+    {
+      "id": "gr-minelli-x-inna-discoteka",
+      "title": "Discoteka",
+      "predStart": 38.38,
+      "trueStart": 97,
+      "hit": false,
+      "distanceSec": 58.62
+    },
+    {
+      "id": "gr-minelli-x-r3hab-deep-sea",
+      "title": "Deep Sea",
+      "predStart": 37.9,
+      "trueStart": 22,
+      "hit": false,
+      "distanceSec": 15.9
+    },
+    {
+      "id": "gr-nicole-cherry-feat-grasu-xxl-habar-n-ai-tu",
+      "title": "Habar n-ai tu",
+      "predStart": 17.21,
+      "trueStart": 98,
+      "hit": false,
+      "distanceSec": 80.79
+    },
+    {
+      "id": "gr-nicole-cherry-infinit",
+      "title": "Infinit",
+      "predStart": 48.02,
+      "trueStart": 139,
+      "hit": false,
+      "distanceSec": 90.98
+    },
+    {
+      "id": "gr-nicole-cherry-mujer-latina",
+      "title": "Mujer Latina",
+      "predStart": 35.46,
+      "trueStart": 34,
+      "hit": true,
+      "distanceSec": 1.46
+    },
+    {
+      "id": "gr-nicole-cherry-my-love",
+      "title": "MY LOVE",
+      "predStart": 41.31,
+      "trueStart": 45.5,
+      "hit": true,
+      "distanceSec": 4.19
+    },
+    {
+      "id": "gr-nicole-cherry-pic-de-dragoste",
+      "title": "Pic de Dragoste",
+      "predStart": 39.13,
+      "trueStart": 51,
+      "hit": false,
+      "distanceSec": 11.87
+    },
+    {
+      "id": "gr-nicole-cherry-x-iamtatavlad-nu-mai-consum",
+      "title": "Nu mai consum",
+      "predStart": 48.04,
+      "trueStart": 44,
+      "hit": true,
+      "distanceSec": 4.04
+    },
+    {
+      "id": "gr-nicole-cherry-x-rava4226-lini-te",
+      "title": "Liniște",
+      "predStart": 35.97,
+      "trueStart": 72,
+      "hit": false,
+      "distanceSec": 36.03
+    },
+    {
+      "id": "gr-olivia-addams-beautiful",
+      "title": "Beautiful",
+      "predStart": 41.35,
+      "trueStart": 106,
+      "hit": false,
+      "distanceSec": 64.65
+    },
+    {
+      "id": "gr-olivia-addams-dor",
+      "title": "Dor",
+      "predStart": 41.26,
+      "trueStart": 52.5,
+      "hit": false,
+      "distanceSec": 11.24
+    },
+    {
+      "id": "gr-olivia-addams-dumb",
+      "title": "Dumb",
+      "predStart": 31.9,
+      "trueStart": 34,
+      "hit": true,
+      "distanceSec": 2.1
+    },
+    {
+      "id": "gr-olivia-addams-feelings-back",
+      "title": "Feelings Back",
+      "predStart": 31.53,
+      "trueStart": 39,
+      "hit": true,
+      "distanceSec": 7.47
+    },
+    {
+      "id": "gr-olivia-addams-liviu-teodorescu-arunc-cu-florile",
+      "title": "Arunc cu florile",
+      "predStart": 32.72,
+      "trueStart": 50,
+      "hit": false,
+      "distanceSec": 17.28
+    },
+    {
+      "id": "gr-olivia-addams-never-say-never",
+      "title": "Never Say Never",
+      "predStart": 43.07,
+      "trueStart": 42.5,
+      "hit": true,
+      "distanceSec": 0.57
+    },
+    {
+      "id": "gr-olivia-addams-x-marko-glass-x-bvcovia-sa-nu-ma-poti-uita",
+      "title": "Sa nu ma poti uita",
+      "predStart": 42.49,
+      "trueStart": 71,
+      "hit": false,
+      "distanceSec": 28.51
+    },
+    {
+      "id": "gr-pax-paradise-auxiliary-feat-roxen-over-and-over",
+      "title": "Over and Over",
+      "predStart": 33.81,
+      "trueStart": 135.5,
+      "hit": false,
+      "distanceSec": 101.69
+    },
+    {
+      "id": "gr-roxen-amnesia",
+      "title": "Amnesia",
+      "predStart": 34.09,
+      "trueStart": 27,
+      "hit": true,
+      "distanceSec": 7.09
+    },
+    {
+      "id": "gr-roxen-escape",
+      "title": "Escape",
+      "predStart": 31.93,
+      "trueStart": 108,
+      "hit": false,
+      "distanceSec": 76.07
+    },
+    {
+      "id": "gr-roxen-fool",
+      "title": "Fool",
+      "predStart": 37.29,
+      "trueStart": 62.5,
+      "hit": false,
+      "distanceSec": 25.21
+    },
+    {
+      "id": "gr-roxen-s-rut-m",
+      "title": "Sărută-mă",
+      "predStart": 37.04,
+      "trueStart": 56,
+      "hit": false,
+      "distanceSec": 18.96
+    },
+    {
+      "id": "gr-roxen-spune-mi",
+      "title": "Spune-mi",
+      "predStart": 55.84,
+      "trueStart": 34.5,
+      "hit": false,
+      "distanceSec": 21.34
+    },
+    {
+      "id": "gr-roxen-x-alexander-rybak-wonderland",
+      "title": "Wonderland",
+      "predStart": 39.78,
+      "trueStart": 71.5,
+      "hit": false,
+      "distanceSec": 31.72
+    },
+    {
+      "id": "gr-roxen-x-dmnds-x-strange-fruits-music-money-money",
+      "title": "Money Money",
+      "predStart": 33.34,
+      "trueStart": 30,
+      "hit": true,
+      "distanceSec": 3.34
+    },
+    {
+      "id": "gr-roxen-x-rava-niciodata-inapoi-teambuilding-ost",
+      "title": "Niciodata inapoi TEAMBUILDING OST",
+      "predStart": 40.05,
+      "trueStart": 55,
+      "hit": false,
+      "distanceSec": 14.95
+    },
+    {
+      "id": "gr-the-motans-a-mea",
+      "title": "A mea",
+      "predStart": 45.12,
+      "trueStart": 67.5,
+      "hit": false,
+      "distanceSec": 22.38
+    },
+    {
+      "id": "gr-the-motans-bine-indispus",
+      "title": "Bine Indispus",
+      "predStart": 61.39,
+      "trueStart": 55.5,
+      "hit": true,
+      "distanceSec": 5.89
+    },
+    {
+      "id": "gr-the-motans-friend-zone",
+      "title": "Friend Zone",
+      "predStart": 56.12,
+      "trueStart": 40,
+      "hit": false,
+      "distanceSec": 16.12
+    },
+    {
+      "id": "gr-the-motans-inainte-sa-ne-fi-nascut",
+      "title": "Inainte Sa Ne Fi Nascut",
+      "predStart": 53.62,
+      "trueStart": 46,
+      "hit": false,
+      "distanceSec": 7.62
+    },
+    {
+      "id": "gr-the-motans-keed-lilith",
+      "title": "Lilith",
+      "predStart": 35.83,
+      "trueStart": 70.5,
+      "hit": false,
+      "distanceSec": 34.67
+    },
+    {
+      "id": "gr-the-motans-povestea-unui-naufragiat",
+      "title": "Povestea Unui Naufragiat",
+      "predStart": 45.3,
+      "trueStart": 41,
+      "hit": true,
+      "distanceSec": 4.3
+    },
+    {
+      "id": "gr-the-motans-viitorul-sun-bine",
+      "title": "Viitorul sună bine",
+      "predStart": 44.19,
+      "trueStart": 41.5,
+      "hit": true,
+      "distanceSec": 2.69
+    },
+    {
+      "id": "gr-ursaru-los-diamantes",
+      "title": "Los Diamantes",
+      "predStart": 60.07,
+      "trueStart": 99.5,
+      "hit": false,
+      "distanceSec": 39.43
+    },
+    {
+      "id": "gr-ursaru-pun-mana-pe-ea",
+      "title": "Pun mana pe ea",
+      "predStart": 22.41,
+      "trueStart": 71,
+      "hit": false,
+      "distanceSec": 48.59
+    },
+    {
+      "id": "gr-ursaru-x-badd-g-nu-m-las-n-pace",
+      "title": "Nu mă lasă în pace",
+      "predStart": 48.69,
+      "trueStart": 48.5,
+      "hit": true,
+      "distanceSec": 0.19
+    },
+    {
+      "id": "gr-ursaru-x-tzanca-uraganu-eu-plec-cu-ea",
+      "title": "Eu plec cu ea",
+      "predStart": 28.79,
+      "trueStart": 86,
+      "hit": false,
+      "distanceSec": 57.21
+    }
+  ]
+}

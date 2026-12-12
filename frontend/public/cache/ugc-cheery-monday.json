@@ -1,0 +1,52 @@
+{
+  "songId": "cheery-monday",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T14:04:43Z",
+  "items": [
+    {
+      "videoId": "YUEZ53HNl_s",
+      "title": "Kevin MacLeod ~ Cheery Monday",
+      "channel": "EricArchive",
+      "views": 209575,
+      "duration": 81,
+      "url": "https://www.youtube.com/watch?v=YUEZ53HNl_s"
+    },
+    {
+      "videoId": "R8siFDpOu44",
+      "title": "Cheery Monday - Kevin MacLeod",
+      "channel": "Audio Library - Free Music",
+      "views": 29029,
+      "duration": 81,
+      "url": "https://www.youtube.com/watch?v=R8siFDpOu44"
+    },
+    {
+      "videoId": "hdPHgSKnxic",
+      "title": "[Dot n Beat] Cheery Monday / Kevin MacLeod [All Modes]",
+      "channel": "CORONATION Ch. music-game",
+      "views": 897,
+      "duration": 90,
+      "url": "https://www.youtube.com/watch?v=hdPHgSKnxic"
+    },
+    {
+      "videoId": "sNWhaPrJGRU",
+      "title": "Cheery Monday - Kevin Macleod [NCS (NoCopyrightSound) Learner's Clain]",
+      "channel": "NCS [No Copyright Sound] Learner's Clain",
+      "views": 880,
+      "duration": 83,
+      "url": "https://www.youtube.com/watch?v=sNWhaPrJGRU"
+    },
+    {
+      "videoId": "_Zh-PFVUZok",
+      "title": "Cheery Monday - Kevin MacLeod [TMSC]",
+      "channel": "Tu música sin copyright TMSC ♪",
+      "views": 315,
+      "duration": 86,
+      "url": "https://www.youtube.com/watch?v=_Zh-PFVUZok"
+    }
+  ],
+  "summary": {
+    "formats": [],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

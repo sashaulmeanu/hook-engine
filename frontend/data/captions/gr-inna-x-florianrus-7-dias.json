@@ -1,0 +1,28 @@
+{
+  "songId": "gr-inna-x-florianrus-7-dias",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Șapte zile, același refren în cap",
+      "pov": "POV: o săptămână doar cu piesa asta",
+      "beat": "Șapte zile de dans"
+    },
+    "pl": {
+      "lyrics": "Siedem dni z tym samym refrenem",
+      "pov": "POV: tydzień tylko z tą piosenką",
+      "beat": "Siedem dni tańca"
+    },
+    "tr": {
+      "lyrics": "Yedi gün aynı nakarat",
+      "pov": "POV: bir hafta sadece bu şarkı",
+      "beat": "Yedi gün dans"
+    },
+    "bg": {
+      "lyrics": "Седем дни със същия припев",
+      "pov": "POV: седмица само с тази песен",
+      "beat": "Седем дни танци"
+    }
+  }
+}

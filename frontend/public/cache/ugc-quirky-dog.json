@@ -1,0 +1,20 @@
+{
+  "songId": "quirky-dog",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T14:09:45Z",
+  "items": [
+    {
+      "videoId": "REoM4oHAfTs",
+      "title": "[OLD] Quirky Dog (YM2612 + SN76489 Arrangement) - Kevin Macleod",
+      "channel": "WackTV",
+      "views": 1874,
+      "duration": 49,
+      "url": "https://www.youtube.com/watch?v=REoM4oHAfTs"
+    }
+  ],
+  "summary": {
+    "formats": [],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "songId": "gr-alina-eremia-a-fost-o-nebunie",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:21:00Z",
+  "items": [
+    {
+      "videoId": "M9hCHShkhfA",
+      "title": "Alina Eremia - A fost o Nebunie (27 Septembrie 2015 - Piata Constitutiei)",
+      "channel": "Simona Anghel",
+      "views": 4021,
+      "duration": 46,
+      "url": "https://www.youtube.com/watch?v=M9hCHShkhfA"
+    },
+    {
+      "videoId": "B_tEDk7GJag",
+      "title": "Artistii -Cover (A fost o nebunie-Alina Eremia) Part I",
+      "channel": "Miruna Boțoi",
+      "views": 2787,
+      "duration": 75,
+      "url": "https://www.youtube.com/watch?v=B_tEDk7GJag"
+    },
+    {
+      "videoId": "mIGg63U5O3U",
+      "title": "Alina Eremia - A fost o nebunie ( Cover by Mihai Alexandru )",
+      "channel": "MIHAI OFFICIAL",
+      "views": 1597,
+      "duration": 36,
+      "url": "https://www.youtube.com/watch?v=mIGg63U5O3U"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 4384
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

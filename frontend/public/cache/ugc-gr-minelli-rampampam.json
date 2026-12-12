@@ -1,0 +1,45 @@
+{
+  "songId": "gr-minelli-rampampam",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T14:12:02Z",
+  "items": [
+    {
+      "videoId": "vm8-RWhfJ10",
+      "title": "Minelli - Rampampam | DANCE VIDEO",
+      "channel": "school_stars_vtb",
+      "views": 26221,
+      "duration": 41,
+      "url": "https://www.youtube.com/watch?v=vm8-RWhfJ10"
+    },
+    {
+      "videoId": "nZDDiWS1WM4",
+      "title": "Minelli - Rampampam/ piano cover",
+      "channel": "Piano Bar",
+      "views": 22322,
+      "duration": 67,
+      "url": "https://www.youtube.com/watch?v=nZDDiWS1WM4"
+    },
+    {
+      "videoId": "v5pFCKRCWas",
+      "title": "High Heels - Minelli  Rampampam - Alldance.pl",
+      "channel": "Ola Grzegorczyk",
+      "views": 10317,
+      "duration": 85,
+      "url": "https://www.youtube.com/watch?v=v5pFCKRCWas"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "dance",
+        "views": 36538
+      },
+      {
+        "format": "cover",
+        "views": 22322
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

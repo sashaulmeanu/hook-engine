@@ -1,0 +1,25 @@
+{
+  "songId": "local-forecast-elevator",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T14:08:32Z",
+  "items": [
+    {
+      "videoId": "bTncFyLUhVs",
+      "title": "Kevin MacLeod - Local Forecast : Elevator 🛗🎶(Piano cover)",
+      "channel": "Lygend’s Piano Diary",
+      "views": 3762,
+      "duration": 40,
+      "url": "https://www.youtube.com/watch?v=bTncFyLUhVs"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 3762
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

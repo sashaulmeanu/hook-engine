@@ -1,0 +1,41 @@
+{
+  "songId": "gr-ami-feat-tata-vlad-enigma",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:15:04Z",
+  "items": [
+    {
+      "videoId": "GIJ2iMM822U",
+      "title": "AMI feat. Tata Vlad - Enigma (FL Studio Remake)",
+      "channel": "Distilish",
+      "views": 2550,
+      "duration": 77,
+      "url": "https://www.youtube.com/watch?v=GIJ2iMM822U"
+    },
+    {
+      "videoId": "445xBX-LGWw",
+      "title": "Ami - Enigma (cover song)",
+      "channel": "Stef LeoN",
+      "views": 1518,
+      "duration": 70,
+      "url": "https://www.youtube.com/watch?v=445xBX-LGWw"
+    },
+    {
+      "videoId": "an3oW9a67VA",
+      "title": "AMI ft. TATA VLAD - Enigma - Romania - Euro Song Contest 6",
+      "channel": "artor._",
+      "views": 255,
+      "duration": 29,
+      "url": "https://www.youtube.com/watch?v=an3oW9a67VA"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 1518
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "songId": "gr-minelli-nothing-hurts",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T15:10:26Z",
+  "items": [
+    {
+      "videoId": "W4hcmEyA6ss",
+      "title": "| Minelli - Nothing Hurts (Dance Cover) | Solo Latino | Lady Styling | Training",
+      "channel": "B Dance studio",
+      "views": 1708,
+      "duration": 61,
+      "url": "https://www.youtube.com/watch?v=W4hcmEyA6ss"
+    },
+    {
+      "videoId": "jJDN9WYkwFk",
+      "title": "Minelli Nothing Hurts Rádió 1 summer fesztivál Plázs Siófok 2023 07 22 Hungary",
+      "channel": "Adorján Hák",
+      "views": 588,
+      "duration": 69,
+      "url": "https://www.youtube.com/watch?v=jJDN9WYkwFk"
+    },
+    {
+      "videoId": "Y_W3f6Iw8zk",
+      "title": "Minelli-Nothing Hurts/stop motion monster high",
+      "channel": "чай с молоком",
+      "views": 213,
+      "duration": 72,
+      "url": "https://www.youtube.com/watch?v=Y_W3f6Iw8zk"
+    },
+    {
+      "videoId": "S-DnW9Z745A",
+      "title": "अनियंत्रित शहरीकरण (Uncontrolled Urbanisation)         #minelli - Nothing hurts",
+      "channel": "Infinity 18",
+      "views": 112,
+      "duration": 64,
+      "url": "https://www.youtube.com/watch?v=S-DnW9Z745A"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "dance",
+        "views": 1708
+      },
+      {
+        "format": "cover",
+        "views": 1708
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": [
+      "#minelli"
+    ]
+  }
+}

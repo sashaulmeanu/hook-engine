@@ -1,0 +1,28 @@
+{
+  "songId": "gr-antonia-hotel-lounge",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul de lounge care nu se uită",
+      "pov": "POV: seară lentă la hotel",
+      "beat": "Lumini joase, ritm lent"
+    },
+    "pl": {
+      "lyrics": "Lounge'owy refren, który zostaje",
+      "pov": "POV: leniwy wieczór w hotelu",
+      "beat": "Przyciemnione światła, wolny rytm"
+    },
+    "tr": {
+      "lyrics": "Akıldan çıkmayan lounge nakaratı",
+      "pov": "POV: otelde yavaş bir akşam",
+      "beat": "Loş ışıklar, yavaş ritim"
+    },
+    "bg": {
+      "lyrics": "Лаунж припев, който остава",
+      "pov": "POV: бавна вечер в хотела",
+      "beat": "Приглушени светлини, бавен ритъм"
+    }
+  }
+}

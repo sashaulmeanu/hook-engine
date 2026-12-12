@@ -1,0 +1,20 @@
+{
+  "songId": "gr-ami-fluturi",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T15:07:42Z",
+  "items": [
+    {
+      "videoId": "SEsH0b867n4",
+      "title": "Solo Chitara pe Ami-Fluturi",
+      "channel": "Boldea Stelian",
+      "views": 371,
+      "duration": 51,
+      "url": "https://www.youtube.com/watch?v=SEsH0b867n4"
+    }
+  ],
+  "summary": {
+    "formats": [],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

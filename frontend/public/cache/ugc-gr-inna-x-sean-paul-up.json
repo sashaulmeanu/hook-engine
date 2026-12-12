@@ -1,0 +1,36 @@
+{
+  "songId": "gr-inna-x-sean-paul-up",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T15:57:13Z",
+  "items": [
+    {
+      "videoId": "AjMSXsFhVAo",
+      "title": "INNA & Sean Paul - UP Dance (Extended version) #inna #up隨意舞",
+      "channel": "Sweet Peach",
+      "views": 203031,
+      "duration": 54,
+      "url": "https://www.youtube.com/watch?v=AjMSXsFhVAo"
+    },
+    {
+      "videoId": "dya3VhN4fWU",
+      "title": "Kirsten Dodgen Dance Workshop at Enjoy Dance Studio 2024 - Up Inna (Cadenza) Full Choreography",
+      "channel": "Jam Republic Avengers ",
+      "views": 23202,
+      "duration": 61,
+      "url": "https://www.youtube.com/watch?v=dya3VhN4fWU"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "dance",
+        "views": 226233
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": [
+      "#inna",
+      "#up隨意舞"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "songId": "jw-learn-to-fly",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T14:03:02Z",
+  "items": [
+    {
+      "videoId": "SZMijB3NWFo",
+      "title": "You Will Learn To Fly (Josh Woodward) Music Video",
+      "channel": "J Galaxy",
+      "views": 189,
+      "duration": 78,
+      "url": "https://www.youtube.com/watch?v=SZMijB3NWFo"
+    },
+    {
+      "videoId": "4gEzCQsDqME",
+      "title": "Arma 3 Autorotation - song Learn to Fly - Josh Woodward",
+      "channel": "darnedghost2008",
+      "views": 129,
+      "duration": 69,
+      "url": "https://www.youtube.com/watch?v=4gEzCQsDqME"
+    }
+  ],
+  "summary": {
+    "formats": [],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

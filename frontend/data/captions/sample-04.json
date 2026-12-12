@@ -1,0 +1,28 @@
+{
+  "songId": "sample-04",
+  "source": "sample",
+  "model": null,
+  "generatedAt": "2026-12-12T10:25:59.260Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Orașul doarme, noi încă nu",
+      "pov": "POV: luminile orașului se văd în râu",
+      "beat": "Orașul e al nostru"
+    },
+    "pl": {
+      "lyrics": "Miasto śpi, a my jeszcze nie",
+      "pov": "POV: bulwary nad Wisłą o drugiej w nocy",
+      "beat": "Miasto jest nasze"
+    },
+    "tr": {
+      "lyrics": "Şehir uyuyor, biz henüz değil",
+      "pov": "POV: şehrin ışıkları nehre yansıyor",
+      "beat": "Şehir artık bizim"
+    },
+    "bg": {
+      "lyrics": "Градът спи, а ние още не",
+      "pov": "POV: светлините на града в реката",
+      "beat": "Градът е наш"
+    }
+  }
+}

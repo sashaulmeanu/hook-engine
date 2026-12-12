@@ -1,0 +1,63 @@
+{
+  "songId": "gr-inna-yalla",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T15:09:51Z",
+  "items": [
+    {
+      "videoId": "3rxDehdsDCU",
+      "title": "Just Dance 2017 - Yalla By INNA | Fit Dance From Leila",
+      "channel": "The Rezox Channel",
+      "views": 37519,
+      "duration": 61,
+      "url": "https://www.youtube.com/watch?v=3rxDehdsDCU"
+    },
+    {
+      "videoId": "nFmFoFndWZo",
+      "title": "INNA YALLA BANGLA DANCE #ahs",
+      "channel": "Akhter hossain SobuZ",
+      "views": 31854,
+      "duration": 63,
+      "url": "https://www.youtube.com/watch?v=nFmFoFndWZo"
+    },
+    {
+      "videoId": "TLVBs-OdA7U",
+      "title": "INNA - Yalla - Urbhanize® with Denisa & Dennis Thomsen",
+      "channel": "Thomsen Pack - Dance, Viking Camp, Creativity",
+      "views": 8241,
+      "duration": 46,
+      "url": "https://www.youtube.com/watch?v=TLVBs-OdA7U"
+    },
+    {
+      "videoId": "DbYglejjVCs",
+      "title": "Inna Yalla English Song ( 438 ) 🌸💩 Tik Tok Trending Viral Video 🥂🤤 Xml By @jubayer_05❤️‍🩹",
+      "channel": "Prince Sakib",
+      "views": 7870,
+      "duration": 13,
+      "url": "https://www.youtube.com/watch?v=DbYglejjVCs"
+    },
+    {
+      "videoId": "wgrYVPQPANw",
+      "title": "INNA - Yalla | whatsapp music video",
+      "channel": "ASWATHAMA",
+      "views": 4980,
+      "duration": 31,
+      "url": "https://www.youtube.com/watch?v=wgrYVPQPANw"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "dance",
+        "views": 69373
+      },
+      {
+        "format": "challenge",
+        "views": 7870
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": [
+      "#ahs"
+    ]
+  }
+}

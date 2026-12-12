@@ -1,0 +1,28 @@
+{
+  "songId": "gr-dj-project-feat-ami-4-camere",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Patru camere, un singur refren",
+      "pov": "POV: casa e goală fără el",
+      "beat": "Dă-i play în toate camerele"
+    },
+    "pl": {
+      "lyrics": "Cztery pokoje, jeden refren",
+      "pov": "POV: dom jest pusty bez niego",
+      "beat": "Włącz to w każdym pokoju"
+    },
+    "tr": {
+      "lyrics": "Dört oda, tek bir nakarat",
+      "pov": "POV: ev onsuz bomboş",
+      "beat": "Her odada sesi aç"
+    },
+    "bg": {
+      "lyrics": "Четири стаи, един припев",
+      "pov": "POV: къщата е празна без него",
+      "beat": "Пусни я във всяка стая"
+    }
+  }
+}

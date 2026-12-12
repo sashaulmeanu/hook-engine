@@ -1,0 +1,20 @@
+{
+  "songId": "life-of-riley",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T14:08:22Z",
+  "items": [
+    {
+      "videoId": "uhEHyp5T9u0",
+      "title": "Life of Riley - Kevin MacLeod (Xilófono)",
+      "channel": "La Clave Musical",
+      "views": 7934,
+      "duration": 64,
+      "url": "https://www.youtube.com/watch?v=uhEHyp5T9u0"
+    }
+  ],
+  "summary": {
+    "formats": [],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "songId": "gr-ami-ador-ador",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Ador refrenul ăsta, tu nu?",
+      "pov": "POV: piesa ta preferată de azi",
+      "beat": "Ador, ador, dă-i play"
+    },
+    "pl": {
+      "lyrics": "Kocham ten refren, a ty?",
+      "pov": "POV: twoja ulubiona piosenka dnia",
+      "beat": "Uwielbiam to, włącz głośniej"
+    },
+    "tr": {
+      "lyrics": "Bu nakaratı sevmemek imkansız",
+      "pov": "POV: bugünün favori şarkısı",
+      "beat": "Bayılıyorum, sesi aç"
+    },
+    "bg": {
+      "lyrics": "Обожавам този припев, а ти?",
+      "pov": "POV: любимата ти песен днес",
+      "beat": "Обожавам я, пусни я"
+    }
+  }
+}

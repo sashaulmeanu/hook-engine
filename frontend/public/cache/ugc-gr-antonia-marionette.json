@@ -1,0 +1,20 @@
+{
+  "songId": "gr-antonia-marionette",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:25:37Z",
+  "items": [
+    {
+      "videoId": "damYFw1THRg",
+      "title": "Antonia - Marionette - Teaser",
+      "channel": "Roton Hits",
+      "views": 73323,
+      "duration": 29,
+      "url": "https://www.youtube.com/watch?v=damYFw1THRg"
+    }
+  ],
+  "summary": {
+    "formats": [],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

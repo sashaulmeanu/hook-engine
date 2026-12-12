@@ -1,0 +1,25 @@
+{
+  "songId": "gr-dj-project-feat-ami-4-camere",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T15:08:55Z",
+  "items": [
+    {
+      "videoId": "qIBGLsisz_o",
+      "title": "DJ PROJECT feat. AMI - 4 Camere (cover-Teodora)",
+      "channel": "Teodora Simionca",
+      "views": 3297,
+      "duration": 81,
+      "url": "https://www.youtube.com/watch?v=qIBGLsisz_o"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 3297
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

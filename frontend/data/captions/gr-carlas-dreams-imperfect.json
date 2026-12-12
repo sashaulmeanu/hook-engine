@@ -1,0 +1,28 @@
+{
+  "songId": "gr-carlas-dreams-imperfect",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul pentru iubirile imperfecte",
+      "pov": "POV: îl iubești cu tot cu defecte",
+      "beat": "Imperfect, dar perfect de dansat"
+    },
+    "pl": {
+      "lyrics": "Refren dla niedoskonałych miłości",
+      "pov": "POV: kochasz go z wadami",
+      "beat": "Niedoskonałe, ale idealne do tańca"
+    },
+    "tr": {
+      "lyrics": "Kusurlu aşklar için nakarat",
+      "pov": "POV: onu kusurlarıyla seviyorsun",
+      "beat": "Kusurlu ama dans için mükemmel"
+    },
+    "bg": {
+      "lyrics": "Припев за несъвършените любови",
+      "pov": "POV: обичаш го с недостатъците",
+      "beat": "Несъвършена, но идеална за танц"
+    }
+  }
+}

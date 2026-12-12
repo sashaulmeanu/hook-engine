@@ -1,0 +1,25 @@
+{
+  "songId": "gr-antonia-hotel-lounge",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T15:08:04Z",
+  "items": [
+    {
+      "videoId": "rNpcU1es4dQ",
+      "title": "ANTONIA - Hotel Lounge (TIKTOK VERSION)",
+      "channel": "Music Snacks",
+      "views": 153,
+      "duration": 57,
+      "url": "https://www.youtube.com/watch?v=rNpcU1es4dQ"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "challenge",
+        "views": 153
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

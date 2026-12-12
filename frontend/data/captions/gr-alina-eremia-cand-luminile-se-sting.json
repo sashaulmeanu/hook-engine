@@ -1,0 +1,28 @@
+{
+  "songId": "gr-alina-eremia-cand-luminile-se-sting",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Când se sting luminile, rămâne refrenul ăsta",
+      "pov": "POV: ultima piesă din noapte",
+      "beat": "Stinge lumina și dă volumul tare"
+    },
+    "pl": {
+      "lyrics": "Gdy gasną światła, zostaje ten refren",
+      "pov": "POV: ostatnia piosenka tej nocy",
+      "beat": "Zgaś światło i podkręć głośność"
+    },
+    "tr": {
+      "lyrics": "Işıklar sönünce bu nakarat kalır",
+      "pov": "POV: gecenin son şarkısı",
+      "beat": "Işığı kapat, sesi aç"
+    },
+    "bg": {
+      "lyrics": "Когато светлините угаснат, остава този припев",
+      "pov": "POV: последната песен за нощта",
+      "beat": "Угаси лампата, усили звука"
+    }
+  }
+}

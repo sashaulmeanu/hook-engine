@@ -1,0 +1,28 @@
+{
+  "songId": "gr-minelli-x-r3hab-deep-sea",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul ăsta te trage la fund",
+      "pov": "POV: te scufunzi în muzică",
+      "beat": "Adânc în ritm, fără oprire"
+    },
+    "pl": {
+      "lyrics": "Ten refren wciąga cię w głąb",
+      "pov": "POV: zanurzasz się w muzyce",
+      "beat": "Głęboko w rytmie, bez przerwy"
+    },
+    "tr": {
+      "lyrics": "Bu nakarat seni derine çeker",
+      "pov": "POV: müziğe dalıyorsun",
+      "beat": "Ritmin derinliklerinde, durmadan"
+    },
+    "bg": {
+      "lyrics": "Този припев те дърпа надълбоко",
+      "pov": "POV: потъваш в музиката",
+      "beat": "Дълбоко в ритъма, без спиране"
+    }
+  }
+}

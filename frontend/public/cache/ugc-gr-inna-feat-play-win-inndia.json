@@ -1,0 +1,25 @@
+{
+  "songId": "gr-inna-feat-play-win-inndia",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T15:10:00Z",
+  "items": [
+    {
+      "videoId": "Me6M5Esbmno",
+      "title": "INNA - INNdiA Cover by Lemon on the Moon Band",
+      "channel": "Alberto Cappellani",
+      "views": 406,
+      "duration": 49,
+      "url": "https://www.youtube.com/watch?v=Me6M5Esbmno"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 406
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "songId": "gr-alina-eremia-mark-stam-doar-noi",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:25:11Z",
+  "items": [
+    {
+      "videoId": "zChXjSdaNKQ",
+      "title": "Alina Eremia, Mark Stam - Doar Noi (bungee workout choreography)",
+      "channel": "Beyond Limits",
+      "views": 1546,
+      "duration": 88,
+      "url": "https://www.youtube.com/watch?v=zChXjSdaNKQ"
+    },
+    {
+      "videoId": "jb-iNScSLrw",
+      "title": "COVER- DOAR NOI- ALINA EREMIA&MARK STAM|| Lavinia Spiridon",
+      "channel": "Lavinia Spiridon",
+      "views": 312,
+      "duration": 54,
+      "url": "https://www.youtube.com/watch?v=jb-iNScSLrw"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "dance",
+        "views": 1546
+      },
+      {
+        "format": "cover",
+        "views": 312
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

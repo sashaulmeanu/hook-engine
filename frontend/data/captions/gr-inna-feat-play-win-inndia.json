@@ -1,0 +1,28 @@
+{
+  "songId": "gr-inna-feat-play-win-inndia",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul ăsta te duce departe",
+      "pov": "POV: călătoria verii a început",
+      "beat": "Pune-l tare și pleacă"
+    },
+    "pl": {
+      "lyrics": "Ten refren zabierze cię daleko",
+      "pov": "POV: wakacyjna podróż się zaczyna",
+      "beat": "Głośniej i w drogę"
+    },
+    "tr": {
+      "lyrics": "Bu nakarat seni uzaklara götürür",
+      "pov": "POV: yaz yolculuğu başladı",
+      "beat": "Sesi aç ve yola çık"
+    },
+    "bg": {
+      "lyrics": "Този припев те отвежда далеч",
+      "pov": "POV: лятното пътуване започна",
+      "beat": "Усили я и тръгвай"
+    }
+  }
+}

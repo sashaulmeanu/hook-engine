@@ -1,0 +1,41 @@
+{
+  "songId": "merry-go",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T14:08:55Z",
+  "items": [
+    {
+      "videoId": "wVNXqIglEzw",
+      "title": "Kevin Macleod Merry go but breakcore",
+      "channel": "hahaThe12z",
+      "views": 6974,
+      "duration": 42,
+      "url": "https://www.youtube.com/watch?v=wVNXqIglEzw"
+    },
+    {
+      "videoId": "V8y-gmN8TTg",
+      "title": "Kevin MacLeod - Merry Go | Piano Duet | Wellby",
+      "channel": "Wellby 文武贝",
+      "views": 2576,
+      "duration": 16,
+      "url": "https://www.youtube.com/watch?v=V8y-gmN8TTg"
+    },
+    {
+      "videoId": "2-G9qNGJz1Y",
+      "title": "Merry Go - Kevin Macleod Free sound effects HD #shorts",
+      "channel": "Gaming Sound QX",
+      "views": 1739,
+      "duration": 18,
+      "url": "https://www.youtube.com/watch?v=2-G9qNGJz1Y"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 2576
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

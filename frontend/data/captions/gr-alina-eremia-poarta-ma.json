@@ -1,0 +1,28 @@
+{
+  "songId": "gr-alina-eremia-poarta-ma",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Poartă-mă cu refrenul ăsta în cap",
+      "pov": "POV: el te ia de mână",
+      "beat": "Lasă-te purtată de ritm"
+    },
+    "pl": {
+      "lyrics": "Ten refren niesie cię dalej",
+      "pov": "POV: on bierze cię za rękę",
+      "beat": "Daj się ponieść rytmowi"
+    },
+    "tr": {
+      "lyrics": "Bu nakarat seni alıp götürür",
+      "pov": "POV: elini tuttu",
+      "beat": "Ritmin seni taşımasına izin ver"
+    },
+    "bg": {
+      "lyrics": "Този припев те отнася",
+      "pov": "POV: той те хваща за ръка",
+      "beat": "Остави ритъма да те носи"
+    }
+  }
+}

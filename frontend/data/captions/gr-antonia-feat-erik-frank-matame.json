@@ -1,0 +1,28 @@
+{
+  "songId": "gr-antonia-feat-erik-frank-matame",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul ăsta te dă gata",
+      "pov": "POV: ai găsit piesa de club",
+      "beat": "Matame pe ringul de dans"
+    },
+    "pl": {
+      "lyrics": "Ten refren cię rozkłada",
+      "pov": "POV: znalazłaś hit na imprezę",
+      "beat": "Matame na parkiecie, już"
+    },
+    "tr": {
+      "lyrics": "Bu nakarat seni bitirir",
+      "pov": "POV: kulüp şarkısını buldun",
+      "beat": "Matame, pistte dağıt"
+    },
+    "bg": {
+      "lyrics": "Този припев те довършва",
+      "pov": "POV: намери песента за клуба",
+      "beat": "Matame на дансинга, сега"
+    }
+  }
+}

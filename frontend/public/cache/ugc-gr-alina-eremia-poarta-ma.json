@@ -1,0 +1,33 @@
+{
+  "songId": "gr-alina-eremia-poarta-ma",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T15:56:17Z",
+  "items": [
+    {
+      "videoId": "1bIERJob9bk",
+      "title": "Alina Eremia- Poarta-ma( COVER)",
+      "channel": "Claudiu Zamfira",
+      "views": 27578,
+      "duration": 50,
+      "url": "https://www.youtube.com/watch?v=1bIERJob9bk"
+    },
+    {
+      "videoId": "4urRp6eljek",
+      "title": "Alina Eremia-Poarta-ma(cover)",
+      "channel": "Catalina Dumitru",
+      "views": 8150,
+      "duration": 71,
+      "url": "https://www.youtube.com/watch?v=4urRp6eljek"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 35728
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

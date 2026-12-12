@@ -1,0 +1,28 @@
+{
+  "songId": "gr-inna-july",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul care sună a iulie",
+      "pov": "POV: e iulie și n-ai griji",
+      "beat": "Căldură, iulie, volum la maxim"
+    },
+    "pl": {
+      "lyrics": "Refren, który brzmi jak lipiec",
+      "pov": "POV: jest lipiec i masz luz",
+      "beat": "Upał, lipiec, głośność na maksa"
+    },
+    "tr": {
+      "lyrics": "Temmuz gibi kokan nakarat",
+      "pov": "POV: temmuz ve hiç derdin yok",
+      "beat": "Sıcak, temmuz, ses sonuna kadar"
+    },
+    "bg": {
+      "lyrics": "Припевът, който звучи на юли",
+      "pov": "POV: юли е и нямаш грижи",
+      "beat": "Жега, юли, звук до дупка"
+    }
+  }
+}

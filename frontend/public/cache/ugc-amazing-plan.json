@@ -1,0 +1,60 @@
+{
+  "songId": "amazing-plan",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T14:03:33Z",
+  "items": [
+    {
+      "videoId": "Tq4rut6pcfo",
+      "title": "Kevin MacLeod ~ Amazing Plan",
+      "channel": "EricArchive",
+      "views": 3987425,
+      "duration": 88,
+      "url": "https://www.youtube.com/watch?v=Tq4rut6pcfo"
+    },
+    {
+      "videoId": "NeC3IV6txHw",
+      "title": "Kevin MacLeod - Amazing Plan - SEM DIREITOS AUTORAIS",
+      "channel": "Mal feito, feito.",
+      "views": 166197,
+      "duration": 88,
+      "url": "https://www.youtube.com/watch?v=NeC3IV6txHw"
+    },
+    {
+      "videoId": "V4KqUKLMYfU",
+      "title": "Kevin MacLeod - Amazing Plan - Silent Film Dark [Cinematic]",
+      "channel": "1HMNC - No Copyright Music",
+      "views": 78217,
+      "duration": 87,
+      "url": "https://www.youtube.com/watch?v=V4KqUKLMYfU"
+    },
+    {
+      "videoId": "1EBDGf0scq0",
+      "title": "[No Copyright Music] Kevin MacLeod - Amazing Plan",
+      "channel": "Music for content creators - Audio Library",
+      "views": 48187,
+      "duration": 88,
+      "url": "https://www.youtube.com/watch?v=1EBDGf0scq0"
+    },
+    {
+      "videoId": "yc4m7AmQ-84",
+      "title": "Amazing Plan - Distressed - Kevin MacLeod",
+      "channel": "Felix's Sandbox",
+      "views": 26440,
+      "duration": 90,
+      "url": "https://www.youtube.com/watch?v=yc4m7AmQ-84"
+    },
+    {
+      "videoId": "D2V2e8Nrm8k",
+      "title": "Quirky Background Music for Animations & Shorts 🎬 (Royalty Free) | Kevin MacLeod - Amazing Plan",
+      "channel": "Audio Library",
+      "views": 23235,
+      "duration": 88,
+      "url": "https://www.youtube.com/watch?v=D2V2e8Nrm8k"
+    }
+  ],
+  "summary": {
+    "formats": [],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

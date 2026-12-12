@@ -1,0 +1,37 @@
+{
+  "name": "hook-engine",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "sample-data": "node scripts/make-sample-data.mjs",
+    "fonts": "node scripts/fetch-fonts.mjs",
+    "clips": "node --experimental-strip-types --no-warnings scripts/make-clip.ts",
+    "typecheck:scripts": "tsc --noEmit -p scripts/tsconfig.json",
+    "ingest": "node --experimental-strip-types --no-warnings scripts/ingest.ts",
+    "warm-cache": "node --experimental-strip-types --no-warnings scripts/warm-cache.ts",
+    "mockup": "python3 scripts/make-mockup.py"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "next": "^14.2.35",
+    "qrcode.react": "^4.1.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "wavesurfer.js": "^7.8.11",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14",
+    "typescript": "^5.6.3"
+  }
+}

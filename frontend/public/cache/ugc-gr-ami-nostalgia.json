@@ -1,0 +1,25 @@
+{
+  "songId": "gr-ami-nostalgia",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:13:43Z",
+  "items": [
+    {
+      "videoId": "8Vne29WlQho",
+      "title": "AMI - Nostalgia (TIKTOK VERSION)",
+      "channel": "Music Snacks",
+      "views": 218,
+      "duration": 70,
+      "url": "https://www.youtube.com/watch?v=8Vne29WlQho"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "challenge",
+        "views": 218
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

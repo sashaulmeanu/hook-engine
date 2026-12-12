@@ -1,0 +1,61 @@
+{
+  "songId": "gr-carlas-dreams-imperfect",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T15:56:36Z",
+  "items": [
+    {
+      "videoId": "cASwyjgMGH0",
+      "title": "Florin Salam - Imperfect (Carla's Dreams Cover)",
+      "channel": "Painmore",
+      "views": 14512,
+      "duration": 28,
+      "url": "https://www.youtube.com/watch?v=cASwyjgMGH0"
+    },
+    {
+      "videoId": "uCJSNBgzgUc",
+      "title": "Carla's Dreams - Imperfect [A&D]",
+      "channel": "Vasea Platon",
+      "views": 1009,
+      "duration": 54,
+      "url": "https://www.youtube.com/watch?v=uCJSNBgzgUc"
+    },
+    {
+      "videoId": "gzAMB-unQsU",
+      "title": "Vanessa și Kai -- Imperfect de Carla's Dreams (vidul misterios)",
+      "channel": "Delia",
+      "views": 661,
+      "duration": 36,
+      "url": "https://www.youtube.com/watch?v=gzAMB-unQsU"
+    },
+    {
+      "videoId": "n90vkjFYeFw",
+      "title": "Carla's Dreams - Imperfect",
+      "channel": "Mihaela Glavatchii",
+      "views": 300,
+      "duration": 89,
+      "url": "https://www.youtube.com/watch?v=n90vkjFYeFw"
+    },
+    {
+      "videoId": "bJ13LwGpzuk",
+      "title": "Carla's Dreams - Imperfect | HEELS Dance routine choreography",
+      "channel": "Tanya Lozina",
+      "views": 263,
+      "duration": 22,
+      "url": "https://www.youtube.com/watch?v=bJ13LwGpzuk"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 14512
+      },
+      {
+        "format": "dance",
+        "views": 263
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

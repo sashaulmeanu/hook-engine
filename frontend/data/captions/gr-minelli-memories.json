@@ -1,0 +1,28 @@
+{
+  "songId": "gr-minelli-memories",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul care miroase a amintiri",
+      "pov": "POV: răsfoiești pozele vechi",
+      "beat": "Amintiri pe ritm lent"
+    },
+    "pl": {
+      "lyrics": "Refren pachnący wspomnieniami",
+      "pov": "POV: przeglądasz stare zdjęcia",
+      "beat": "Wspomnienia w wolnym rytmie"
+    },
+    "tr": {
+      "lyrics": "Anı kokan nakarat",
+      "pov": "POV: eski fotoğraflara bakıyorsun",
+      "beat": "Yavaş ritimde anılar"
+    },
+    "bg": {
+      "lyrics": "Припев с аромат на спомени",
+      "pov": "POV: разглеждаш стари снимки",
+      "beat": "Спомени в бавен ритъм"
+    }
+  }
+}
