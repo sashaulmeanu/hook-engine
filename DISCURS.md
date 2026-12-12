@@ -1,27 +1,32 @@
-# Discurs — Hook Engine (≈ 3–4 minute)
+# Discurs — Hook Engine (≈ 3 minute + demo)
 
-**[Slide 1 — Titlu]**
-Bună ziua! Noi suntem echipa Hook Engine. Pornim de la o singură întrebare: dintr-o piesă de trei minute, care sunt cele 15 secunde care o să devină sunetul ei de TikTok?
+**[1 — Titlu]**
+Bună ziua! Noi suntem Hook Engine. Găsim cele 15 secunde dintr-o piesă care devin sunetul ei de TikTok — înainte de lansare.
 
-**[Slide 2 — Problema]**
-Azi, răspunsul se dă după ureche. Labelul ascultă piesa și alege de obicei primul refren. Doar că, dacă alegi fereastra greșită, piesa nu prinde, oricât buget ai pune în promovare. Și nimeni nu știe dinainte ce moment o să folosească fanii.
+**[2 — Problema]**
+Pe TikTok, o piesă trăiește sau moare în 15 secunde. Și totuși, azi, fragmentul ăsta se alege după ureche — de obicei primul refren. Dacă alegi greșit, tot bugetul de promovare merge într-un fragment pe care nimeni nu-l folosește.
 
-**[Slide 3 — Soluția]**
-Hook Engine face asta automat. Ascultă piesa: energia, vocea, repetițiile, structura. Propune trei candidați de 15 secunde, ordonați de un model antrenat pe date reale. Ne arată de ce, cu un heatmap pe toată piesa. Apoi face direct clipurile — variante cu versuri, POV și beat-cut, cu texte scrise de Claude — și le pregătește pentru fiecare piață: România, Polonia, Turcia, Bulgaria.
+**[3 — Soluția]**
+Hook Engine ascultă toată piesa și vă arată, ca pe o hartă, unde e hook-ul. Roz înseamnă probabilitate mare. Nu vă dă un singur răspuns, ci trei candidați, în ordine.
 
-**[Slide 4 — Dovada]**
-Dar contează doar dacă funcționează. Am testat pe 144 de piese pop Global Records, unde știm care e momentul pe care oamenii îl reascultă cel mai mult. Hook Engine îl nimerește pe primul loc în 43% din cazuri și îl are în top trei în 70% din cazuri. Asta e de cinci ori mai bine decât la întâmplare. Și ca să fim corecți, regula după care am ales piesele am stabilit-o înainte să antrenăm modelul.
+**[4 — Cum funcționează]**
+Patru pași. Ascultă: energia, vocea, repetițiile, structura. Alege: trei ferestre de 15 secunde, ordonate de un model antrenat pe date reale. Creează: clipuri gata de postat, cu texte scrise de Claude. Și lansează: pachete pentru fiecare piață — România, Polonia, Turcia, Bulgaria.
 
-**[Slide 5 — Comparație]**
-Cea mai importantă linie e asta: regula „primul refren”, adică ce se face azi, nimerește în 39% din cazuri. Noi suntem peste ea cu primul candidat, iar cu trei candidați ajungem la 70%. Practic, îi dăm echipei de marketing trei variante, iar una dintre ele e aproape sigur cea bună.
+**[5 — Rezultate]**
+Am testat pe 144 de piese pop Global Records, unde știm care e momentul cel mai reascultat. Hook Engine îl pune pe primul loc în 43% din cazuri și în top trei în 70%. E de aproape cinci ori mai bine decât la întâmplare. Și regula după care am ales piesele am fixat-o înainte să antrenăm — fără să alegem doar exemplele bune.
 
-**[Slide 6 — Demo]**
-Hai să vă arătăm. *(trecere la demo)* Aici e o piesă: vedeți heatmap-ul și cei trei candidați — apăs Space și auziți hook-ul. Acum votați și voi: scanați codul QR și alegeți A, B sau C… *(reveal)* …și iată ce a ales motorul. Mai avem backtest-ul piesă cu piesă, clipurile generate și raportul cu exportul pentru campanie. Totul merge și offline.
+**[6 — Comparație]**
+Cel mai important: regula de azi, „primul refren”, nimerește în 39% din cazuri. Noi o batem din prima, iar cu trei variante ajungem la 70%. Adică, în 7 piese din 10, echipa de marketing are hook-ul bun în mână.
 
-**[Slide 7 — Arhitectură]**
-Pe scurt, tehnic: un motor în Python care analizează audio și ordonează candidații, un API, o interfață în Next.js, iar clipurile se generează cu ffmpeg și texte scrise de Claude. Exportul doar pregătește fișierele — nimic nu se publică automat.
+**[7 — Demo]**
+Hai să vedem. *(treci la aplicație)*
+Asta e piesa — heatmap-ul și cei trei candidați. *(Space)* Ăsta e hook-ul.
+Acum votați voi: scanați QR-ul și alegeți A, B sau C. *(aștepți câteva secunde, Enter)* …și iată ce a ales motorul.
+Aici sunt clipurile generate automat, iar aici raportul cu exportul pentru campanie. Și totul merge offline, deci fără risc pe scenă.
 
-**[Slide 8 — Ce urmează]**
-Pașii următori: mai multe piețe și mai multe date reale, o buclă de feedback — clipul care a mers bine reantrenează modelul — și integrarea direct în fluxul de campanii al labelului.
+**[8 — Sub capotă]**
+Tehnic, l-am construit end-to-end în hackathon: un motor în Python care analizează audio și ordonează candidații, un API, aplicația în Next.js cu vot live, iar clipurile se fac cu ffmpeg și texte scrise de Claude. Exportul doar pregătește fișierele — nu publică nimic automat.
 
-Hook Engine transformă „cred că refrenul” în „știm care 15 secunde”. Mulțumim! Codul e pe GitHub, la linkul de pe ecran.
+**[9 — Final]**
+Următorii pași: mai multe piețe, un feedback loop din performanța clipurilor și integrarea direct în campaniile labelului.
+Pe scurt: transformăm „cred că e refrenul” în „știm care 15 secunde”. Mulțumim! Codul e pe GitHub, la linkul de pe ecran.

@@ -2,32 +2,122 @@
 <style>
 @page{size:1280px 720px;margin:0}
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;color:#f4f1ea;background:#0e0d12}
-.s{width:1280px;height:720px;padding:70px 90px;page-break-after:always;position:relative;overflow:hidden;background:radial-gradient(1200px 600px at 90% 110%,#3a1d4a 0%,#0e0d12 60%)}
+.s{width:1280px;height:720px;padding:72px 96px;page-break-after:always;position:relative;overflow:hidden;background:radial-gradient(1100px 620px at 95% 115%,#4a1d52 0%,#0e0d12 62%)}
 .s:last-child{page-break-after:auto}
-.k{font-size:18px;letter-spacing:.18em;text-transform:uppercase;color:#ff5c8a;font-weight:700;margin-bottom:18px}
-h1{font-size:96px;margin:0 0 20px;line-height:1;letter-spacing:-.02em}
-h2{font-size:54px;margin:0 0 34px;letter-spacing:-.01em}
-p,li{font-size:28px;line-height:1.45;color:#d9d4ca}ul,ol{padding-left:34px;margin:0}li{margin-bottom:14px}
-b{color:#fff}.acc{color:#ff5c8a}.n{position:absolute;bottom:34px;right:90px;font-size:16px;color:#7a7484}
-table{border-collapse:collapse;width:100%;font-size:26px}td{padding:12px 16px;border-bottom:1px solid #2c2834}td:last-child{text-align:right;font-variant-numeric:tabular-nums}
-tr.hi td{color:#fff;font-weight:800;background:#ff5c8a22}
-.big{display:flex;gap:40px;margin-top:10px}.big div{flex:1;background:#1a1720;border-radius:18px;padding:28px}
-.big .v{font-size:84px;font-weight:800;color:#ff5c8a;line-height:1}.big .l{font-size:22px;color:#b9b3c2;margin-top:10px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 40px}.grid div{font-size:24px;color:#d9d4ca}.grid code{color:#ff5c8a;font-size:24px;font-weight:700}
-pre{font-size:22px;background:#1a1720;padding:28px;border-radius:16px;color:#e8e3da;line-height:1.5}
+.k{font-size:17px;letter-spacing:.2em;text-transform:uppercase;color:#ff5c8a;font-weight:800;margin-bottom:16px}
+h1{font-size:120px;margin:0 0 24px;line-height:.95;letter-spacing:-.03em}
+h2{font-size:60px;margin:0 0 36px;letter-spacing:-.02em;line-height:1.05}
+p{font-size:30px;line-height:1.4;color:#d9d4ca;margin:0}
+b{color:#fff}.acc{color:#ff5c8a}.mut{color:#8d8698}
+.n{position:absolute;bottom:32px;right:96px;font-size:15px;color:#5f5968}
+.brand{position:absolute;bottom:32px;left:96px;font-size:15px;color:#5f5968;letter-spacing:.1em}
+/* waveform heatmap */
+.wave{display:flex;align-items:center;gap:3px;height:170px;margin:30px 0 10px;position:relative}
+.wave i{flex:1;border-radius:3px;display:block}
+.marks{position:relative;height:60px}
+.m{position:absolute;top:0;font-size:20px;font-weight:800;padding:8px 14px;border-radius:10px;transform:translateX(-50%)}
+.m1{background:#ff5c8a;color:#0e0d12}.m2,.m3{background:#2a2532;color:#f4f1ea}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:10px}
+.steps>div{background:#1a1720;border-radius:18px;padding:26px 22px;min-height:230px}
+.steps .num{font-size:46px;font-weight:900;color:#ff5c8a;line-height:1}
+.steps .t{font-size:27px;font-weight:800;margin:16px 0 10px}
+.steps .d{font-size:20px;color:#b9b3c2;line-height:1.4}
+.bars{margin-top:6px}
+.row{display:flex;align-items:center;margin:14px 0}
+.row .l{width:390px;font-size:24px;color:#d9d4ca}
+.row .b{height:44px;border-radius:8px;background:#3a3443;display:flex;align-items:center;justify-content:flex-end;padding-right:14px;font-size:22px;font-weight:800}
+.row.hi .l{color:#fff;font-weight:800}.row.hi .b{background:#ff5c8a;color:#0e0d12}
+.row.top3 .b{background:linear-gradient(90deg,#ff5c8a,#ffa3c0);color:#0e0d12}
+.big{display:flex;gap:34px}.big>div{flex:1}
+.big .v{font-size:150px;font-weight:900;color:#ff5c8a;line-height:.9;letter-spacing:-.04em}
+.big .lab{font-size:26px;color:#d9d4ca;margin-top:14px;line-height:1.3}
+.flow{display:flex;align-items:center;gap:16px;margin-top:40px}
+.flow div{background:#1a1720;border:1px solid #2f2a38;border-radius:16px;padding:24px 20px;font-size:22px;text-align:center;flex:1;line-height:1.35}
+.flow div b{display:block;font-size:26px;margin-bottom:6px}
+.flow span{font-size:34px;color:#ff5c8a}
+.demo{display:grid;grid-template-columns:1fr 1fr;gap:20px 46px;margin-top:6px}
+.demo div{font-size:25px;color:#d9d4ca;border-left:4px solid #ff5c8a;padding:6px 0 6px 20px;line-height:1.35}
+.demo b{display:block;font-size:28px}
+.q{font-size:64px;font-weight:900;line-height:1.1;letter-spacing:-.02em;max-width:1050px}
 </style></head><body>
-<section class="s"><div class="k">Hackathon · 2026</div><h1>Hook Engine</h1><p style="font-size:36px;max-width:900px">Ce bucată de <b class="acc">15 secunde</b> dintr-o piesă devine sunetul ei de TikTok?</p><div class="n">1</div></section>
-<section class="s"><div class="k">Problema</div><h2>Hook-ul se alege după ureche</h2><ul><li>Labelurile aleg fragmentul pentru TikTok de obicei din <b>primul refren</b>.</li><li>Fereastra greșită de 15 s = piesa nu prinde, oricât buget pui în promovare.</li><li>Nimeni nu știe dinainte ce moment vor folosi fanii.</li></ul><div class="n">2</div></section>
-<section class="s"><div class="k">Soluția</div><h2>De la piesă la clipuri, automat</h2><ol><li><b>Ascultă piesa</b> — energie, voce, repetiție, structură.</li><li><b>Propune 3 candidați</b> de 15 s, ordonați de un model de ranking.</li><li><b>Explică</b> — heatmap pe toată piesa.</li><li><b>Face clipurile</b> — lyrics / POV / beat-cut, captions scrise de Claude.</li><li><b>Exportă pe piețe</b> — RO · PL · TR · BG, pachet Smart+.</li></ol><div class="n">3</div></section>
-<section class="s"><div class="k">Dovada</div><h2>Backtest pe 144 de piese pop Global Records</h2><div class="big"><div><div class="v">43%</div><div class="l">hook-ul corect pe locul 1</div></div><div><div class="v">70%</div><div class="l">hook-ul corect în top 3</div></div><div><div class="v">5×</div><div class="l">mai bine decât la întâmplare</div></div></div><p style="font-size:22px;margin-top:28px;color:#9a93a6">Etichetă reală: vârful de replay. Regula de selecție a pieselor declarată înainte de antrenare.</p><div class="n">4</div></section>
-<section class="s"><div class="k">Comparație</div><h2>Bate regula „primul refren”</h2><table><tr><td>Aleator</td><td>8.9 %</td></tr><tr><td>Heuristică simplă</td><td>16.0 %</td></tr><tr><td>Model fără poziția în piesă</td><td>18.1 %</td></tr><tr><td>„Primul refren” — ce se face azi</td><td>38.9 %</td></tr><tr class="hi"><td>Hook Engine — top 1</td><td>43.1 %</td></tr><tr class="hi"><td>Hook Engine — top 3</td><td>70.1 %</td></tr></table><div class="n">5</div></section>
-<section class="s"><div class="k">Demo</div><h2>Ce vede juriul</h2><div class="grid"><div><code>/song</code> — heatmap + 3 candidați, Space cântă hook-ul</div><div><code>/vote</code> — sala votează pe telefon (QR), apoi reveal</div><div><code>/backtest</code> — cifrele, piesă cu piesă</div><div><code>/clips</code> — clipuri generate + ce fac fanii</div><div><code>/markets</code> — analiză pe piețe</div><div><code>/report</code> — raport pe o pagină + export</div></div><p style="font-size:22px;margin-top:30px;color:#9a93a6">Merge și offline, din cache — etichetat clar.</p><div class="n">6</div></section>
-<section class="s"><div class="k">Arhitectură</div><h2>Cum e construit</h2><pre>audio ─► engine (Python)
-          ingest → features → candidați → ranker → heatmap
-            │
-            ▼
-       API (FastAPI) ─► frontend (Next.js) ─► clipuri (ffmpeg + Claude captions)
-                              │
-                              └─► vot live (SSE) · export Smart+ (zip)</pre><div class="n">7</div></section>
-<section class="s"><div class="k">Ce urmează</div><h2>Next steps</h2><ul><li>Mai multe piețe și mai multe etichete reale de replay.</li><li>Feedback loop: clipul care a performat → reantrenare.</li><li>Integrare în fluxul de campanii al labelului.</li></ul><p style="margin-top:50px;font-size:34px"><b>Mulțumim!</b> <span class="acc">github.com/sashaulmeanu/hook-engine</span></p><div class="n">8</div></section>
+
+<!-- 1 -->
+<section class="s"><div class="k">Hackathon · 2026</div><h1>Hook<br>Engine</h1>
+<p style="font-size:38px;max-width:940px">Găsim cele <b class="acc">15 secunde</b> dintr-o piesă care devin sunetul ei de TikTok — <b>înainte</b> de lansare.</p>
+<div class="n">1</div></section>
+
+<!-- 2 -->
+<section class="s"><div class="k">Problema</div>
+<div class="q">Pe TikTok, o piesă trăiește sau moare în <span class="acc">15 secunde</span>.</div>
+<p style="margin-top:46px;max-width:1000px">Azi, fragmentul se alege <b>după ureche</b> — de obicei primul refren.<br>Fereastra greșită = buget de promovare irosit.</p>
+<div class="brand">HOOK ENGINE</div><div class="n">2</div></section>
+
+<!-- 3 -->
+<section class="s"><div class="k">Soluția</div><h2>Motorul ascultă toată piesa<br>și îți arată unde e hook-ul.</h2>
+<div class="wave"><i style="height:25%;background:rgb(58,52,67)"></i><i style="height:46%;background:rgb(58,52,67)"></i><i style="height:30%;background:rgb(58,52,67)"></i><i style="height:44%;background:rgb(58,52,67)"></i><i style="height:35%;background:rgb(58,52,67)"></i><i style="height:42%;background:rgb(58,52,67)"></i><i style="height:40%;background:rgb(58,52,67)"></i><i style="height:38%;background:rgb(58,52,67)"></i><i style="height:43%;background:rgb(58,52,67)"></i><i style="height:33%;background:rgb(58,52,67)"></i><i style="height:45%;background:rgb(58,52,67)"></i><i style="height:28%;background:rgb(58,52,67)"></i><i style="height:46%;background:rgb(58,52,67)"></i><i style="height:27%;background:rgb(58,52,67)"></i><i style="height:45%;background:rgb(58,52,67)"></i><i style="height:33%;background:rgb(58,52,67)"></i><i style="height:44%;background:rgb(58,52,67)"></i><i style="height:37%;background:rgb(59,52,67)"></i><i style="height:41%;background:rgb(59,52,67)"></i><i style="height:42%;background:rgb(60,52,68)"></i><i style="height:37%;background:rgb(63,53,69)"></i><i style="height:47%;background:rgb(67,54,70)"></i><i style="height:35%;background:rgb(73,55,73)"></i><i style="height:52%;background:rgb(83,57,76)"></i><i style="height:36%;background:rgb(95,60,80)"></i><i style="height:60%;background:rgb(110,63,86)"></i><i style="height:49%;background:rgb(127,66,92)"></i><i style="height:68%;background:rgb(143,69,98)"></i><i style="height:62%;background:rgb(156,72,102)"></i><i style="height:72%;background:rgb(165,74,105)"></i><i style="height:69%;background:rgb(166,74,106)"></i><i style="height:67%;background:rgb(160,73,104)"></i><i style="height:68%;background:rgb(149,70,100)"></i><i style="height:55%;background:rgb(134,67,94)"></i><i style="height:61%;background:rgb(117,64,88)"></i><i style="height:41%;background:rgb(101,61,82)"></i><i style="height:54%;background:rgb(87,58,78)"></i><i style="height:32%;background:rgb(77,56,74)"></i><i style="height:49%;background:rgb(69,54,71)"></i><i style="height:33%;background:rgb(64,53,69)"></i><i style="height:45%;background:rgb(61,53,68)"></i><i style="height:37%;background:rgb(60,52,68)"></i><i style="height:41%;background:rgb(59,52,67)"></i><i style="height:41%;background:rgb(58,52,67)"></i><i style="height:37%;background:rgb(58,52,67)"></i><i style="height:44%;background:rgb(59,52,67)"></i><i style="height:32%;background:rgb(59,52,67)"></i><i style="height:46%;background:rgb(60,52,68)"></i><i style="height:27%;background:rgb(61,53,68)"></i><i style="height:46%;background:rgb(62,53,69)"></i><i style="height:29%;background:rgb(65,53,70)"></i><i style="height:46%;background:rgb(69,54,71)"></i><i style="height:36%;background:rgb(75,55,73)"></i><i style="height:46%;background:rgb(83,57,76)"></i><i style="height:44%;background:rgb(93,59,80)"></i><i style="height:48%;background:rgb(106,62,84)"></i><i style="height:54%;background:rgb(122,65,90)"></i><i style="height:52%;background:rgb(139,69,96)"></i><i style="height:68%;background:rgb(159,72,103)"></i><i style="height:59%;background:rgb(178,76,110)"></i><i style="height:82%;background:rgb(197,80,117)"></i><i style="height:67%;background:rgb(213,84,123)"></i><i style="height:92%;background:rgb(226,86,128)"></i><i style="height:80%;background:rgb(233,88,130)"></i><i style="height:94%;background:rgb(235,88,131)"></i><i style="height:84%;background:rgb(231,87,129)"></i><i style="height:86%;background:rgb(221,85,126)"></i><i style="height:80%;background:rgb(207,82,121)"></i><i style="height:71%;background:rgb(190,79,114)"></i><i style="height:70%;background:rgb(170,75,107)"></i><i style="height:53%;background:rgb(151,71,100)"></i><i style="height:61%;background:rgb(132,67,94)"></i><i style="height:38%;background:rgb(115,64,88)"></i><i style="height:53%;background:rgb(101,61,82)"></i><i style="height:32%;background:rgb(89,58,78)"></i><i style="height:48%;background:rgb(79,56,75)"></i><i style="height:35%;background:rgb(72,55,72)"></i><i style="height:44%;background:rgb(67,54,70)"></i><i style="height:38%;background:rgb(64,53,69)"></i><i style="height:40%;background:rgb(62,53,68)"></i><i style="height:42%;background:rgb(61,53,68)"></i><i style="height:36%;background:rgb(60,52,68)"></i><i style="height:45%;background:rgb(61,53,68)"></i><i style="height:32%;background:rgb(63,53,69)"></i><i style="height:48%;background:rgb(67,54,70)"></i><i style="height:29%;background:rgb(73,55,72)"></i><i style="height:52%;background:rgb(81,57,75)"></i><i style="height:40%;background:rgb(92,59,79)"></i><i style="height:58%;background:rgb(105,61,84)"></i><i style="height:52%;background:rgb(118,64,89)"></i><i style="height:63%;background:rgb(131,67,93)"></i><i style="height:63%;background:rgb(141,69,97)"></i><i style="height:63%;background:rgb(146,70,99)"></i><i style="height:68%;background:rgb(146,70,99)"></i><i style="height:57%;background:rgb(139,69,96)"></i><i style="height:65%;background:rgb(129,66,93)"></i><i style="height:45%;background:rgb(116,64,88)"></i><i style="height:58%;background:rgb(102,61,83)"></i><i style="height:36%;background:rgb(89,58,78)"></i><i style="height:51%;background:rgb(79,56,75)"></i><i style="height:36%;background:rgb(71,55,72)"></i><i style="height:46%;background:rgb(66,54,70)"></i><i style="height:38%;background:rgb(62,53,69)"></i><i style="height:41%;background:rgb(60,52,68)"></i><i style="height:41%;background:rgb(59,52,67)"></i><i style="height:36%;background:rgb(58,52,67)"></i><i style="height:44%;background:rgb(58,52,67)"></i><i style="height:31%;background:rgb(58,52,67)"></i><i style="height:46%;background:rgb(58,52,67)"></i><i style="height:26%;background:rgb(58,52,67)"></i></div>
+<div class="marks"><div class="m m1" style="left:58%">#1 · hook</div><div class="m m2" style="left:27%">#2</div><div class="m m3" style="left:84%">#3</div></div>
+<p class="mut" style="font-size:19px;margin-top:6px">Ilustrație: heatmap pe durata piesei · roz = probabilitate mare de hook</p>
+<div class="brand">HOOK ENGINE</div><div class="n">3</div></section>
+
+<!-- 4 -->
+<section class="s"><div class="k">Cum funcționează</div><h2>De la piesă la campanie</h2>
+<div class="steps">
+<div><div class="num">01</div><div class="t">Ascultă</div><div class="d">Energie, voce, repetiție, structura piesei.</div></div>
+<div><div class="num">02</div><div class="t">Alege</div><div class="d">3 candidați de 15 s, ordonați de un model antrenat pe date reale.</div></div>
+<div><div class="num">03</div><div class="t">Creează</div><div class="d">Clipuri gata de postat: versuri, POV, beat-cut. Texte scrise de Claude.</div></div>
+<div><div class="num">04</div><div class="t">Lansează</div><div class="d">Pachet per piață: RO · PL · TR · BG, export pentru campanii.</div></div>
+</div><div class="brand">HOOK ENGINE</div><div class="n">4</div></section>
+
+<!-- 5 -->
+<section class="s"><div class="k">Rezultate · 144 piese pop Global Records</div>
+<div class="big" style="margin-top:30px">
+<div><div class="v">43%</div><div class="lab">hook-ul real e <b>pe locul 1</b></div></div>
+<div><div class="v">70%</div><div class="lab">hook-ul real e <b>în top 3</b></div></div>
+<div><div class="v">~5×</div><div class="lab">mai bine decât<br>la întâmplare</div></div>
+</div>
+<p class="mut" style="font-size:21px;margin-top:60px">„Hook real” = momentul cel mai reascultat. Regula de selecție a pieselor a fost fixată înainte de antrenare.</p>
+<div class="brand">HOOK ENGINE</div><div class="n">5</div></section>
+
+<!-- 6 -->
+<section class="s"><div class="k">Comparație</div><h2>Bate regula „primul refren”</h2>
+<div class="bars">
+<div class="row"><div class="l">La întâmplare</div><div class="b" style="width:8.9%">9%</div></div>
+<div class="row"><div class="l">Heuristică simplă</div><div class="b" style="width:16%">16%</div></div>
+<div class="row"><div class="l">„Primul refren” · azi</div><div class="b" style="width:38.9%">39%</div></div>
+<div class="row hi"><div class="l">Hook Engine · #1</div><div class="b" style="width:43.1%">43%</div></div>
+<div class="row hi top3"><div class="l">Hook Engine · top 3</div><div class="b" style="width:70.1%">70%</div></div>
+</div>
+<p style="margin-top:26px;font-size:25px">Echipa de marketing primește <b>3 variante</b> — în 7 din 10 piese, una e cea bună.</p>
+<div class="brand">HOOK ENGINE</div><div class="n">6</div></section>
+
+<!-- 7 -->
+<section class="s"><div class="k">Demo live</div><h2>Hai să vedem.</h2>
+<div class="demo">
+<div><b>1 · Piesa</b>heatmap + 3 candidați, ascultăm hook-ul</div>
+<div><b>2 · Votați voi</b>scanați QR-ul, alegeți A, B sau C</div>
+<div><b>3 · Reveal</b>sala vs. motor</div>
+<div><b>4 · Clipurile</b>generate automat, gata de postat</div>
+<div><b>5 · Raport + export</b>pachet de campanie per piață</div>
+<div><b>Merge offline</b>totul din cache, fără risc pe scenă</div>
+</div><div class="brand">HOOK ENGINE</div><div class="n">7</div></section>
+
+<!-- 8 -->
+<section class="s"><div class="k">Sub capotă</div><h2>Construit end-to-end în hackathon</h2>
+<div class="flow">
+<div><b>Audio</b>piese Global Records</div><span>→</span>
+<div><b>Motor</b>Python · features + model de ranking</div><span>→</span>
+<div><b>API</b>FastAPI</div><span>→</span>
+<div><b>App</b>Next.js · vot live</div><span>→</span>
+<div><b>Clipuri</b>ffmpeg + Claude</div>
+</div>
+<p class="mut" style="font-size:22px;margin-top:40px">Exportul doar pregătește fișierele — nimic nu se publică automat.</p>
+<div class="brand">HOOK ENGINE</div><div class="n">8</div></section>
+
+<!-- 9 -->
+<section class="s"><div class="k">Ce urmează</div>
+<div class="q">Din „<span class="mut">cred că e refrenul</span>”<br>în „<span class="acc">știm care 15 secunde</span>”.</div>
+<p style="margin-top:44px;font-size:26px">Next: mai multe piețe · feedback loop din performanța clipurilor · integrare în campaniile labelului</p>
+<p style="margin-top:44px;font-size:30px"><b>Mulțumim!</b> &nbsp;<span class="acc">github.com/sashaulmeanu/hook-engine</span></p>
+<div class="n">9</div></section>
+
 </body></html>
