@@ -24,7 +24,7 @@ WORK.mkdir(exist_ok=True)
 PITCH = ROOT / "pitch" / "hook-engine-pitch.mp4"
 CLIPS = Path(os.environ.get("CLIPS_DIR", ROOT / "frontend" / "public" / "clips"))
 API = "http://localhost:8000"
-W, H, FPS, XF = 1920, 1080, 30, 0.5
+W, H, FPS, XF = 1920, 1080, 30, 0.3
 SERIF = "/System/Library/Fonts/Supplemental/Iowan Old Style.ttc"
 MONO = "/System/Library/Fonts/Menlo.ttc"
 SANS = "/System/Library/Fonts/Avenir Next.ttc"
@@ -78,6 +78,8 @@ def caption(kicker, title, name):
 def with_caption(src_args, dur, cap, audio, name, vf):
     """Render one segment: video from src_args through vf, caption fading in/out, audio looped and faded."""
     out = WORK / f"seg-{name}.mov"
+    if os.environ.get("REUSE") and out.exists():
+        return out, dur
     inputs = [*src_args]
     n = 1
     filt = f"[0:v]{vf},fps={FPS},format=rgba[base]"
@@ -191,33 +193,63 @@ def clips_wall(song, files, dur, cap, name):
     filt += f";[{cp}:v]format=rgba,fade=t=in:st=0.5:d=0.5:alpha=1,fade=t=out:st={dur - 0.9:.2f}:d=0.5:alpha=1[cap];[bl][cap]overlay=0:0,fps={FPS},format=yuv420p[vo]"
     filt += f";[0:a]atrim=0:{dur},asetpts=N/SR/TB,afade=t=in:d=0.3,afade=t=out:st={dur - 0.6:.2f}:d=0.6[a]"
     out = WORK / f"seg-{name}.mov"
-    ff(*inputs, "-filter_complex", filt, "-map", "[vo]", "-map", "[a]", "-t", dur, *ENC, out)
+    if not (os.environ.get("REUSE") and out.exists()):
+        ff(*inputs, "-filter_complex", filt, "-map", "[vo]", "-map", "[a]", "-t", dur, *ENC, out)
     return out, dur
 
 
+def clips_card():
+    """Full-screen statement before the clips: the viral moment becomes ready-to-post clips in 4 languages."""
+    g = Image.new("RGB", (W, H), INK)
+    gd = ImageDraw.Draw(g)
+    for r in range(1000, 0, -6):
+        a = int(60 * (1 - r / 1000))
+        gd.ellipse([W * 0.3 - r * 1.3, H * 0.45 - r, W * 0.3 + r * 1.3, H * 0.45 + r], fill=(INK[0] + a, INK[1] + a // 3, INK[2] + a // 6))
+    d = ImageDraw.Draw(g)
+    k = ImageFont.truetype(MONO, 26)
+    big = ImageFont.truetype(SERIF, 104)
+    ital = ImageFont.truetype(SERIF, 104, index=2)
+    chip = ImageFont.truetype(MONO, 40)
+    small = ImageFont.truetype(SANS, 36)
+    x, y = 150, 230
+    cx = x
+    for ch in "DIN MOMENTUL VIRAL, ÎN CLIPURI":
+        d.text((cx, y), ch, font=k, fill=RED)
+        cx += d.textlength(ch, font=k) + 6
+    d.text((x, y + 70), "Momentul viral", font=big, fill=PAPER)
+    d.text((x, y + 190), "devine clipuri gata de postat.", font=big, fill=PAPER)
+    d.text((x, y + 310), "În 4 limbi.", font=ital, fill=RED)
+    cy = y + 490
+    cx = x
+    for lang in ["RO", "PL", "TR", "BG"]:
+        tw = d.textlength(lang, font=chip)
+        d.rounded_rectangle([cx, cy, cx + tw + 56, cy + 78], 14, outline=PAPER, width=3)
+        d.text((cx + 28, cy + 14), lang, font=chip, fill=PAPER)
+        cx += tw + 56 + 26
+    d.text((cx + 20, cy + 18), "Lyrics · POV · Beat-cut", font=small, fill=(207, 195, 173))
+    p = WORK / "clips-card3.png"
+    g.save(p)
+    return p
+
+
 segs = []
-segs.append(deck(0, 13.0, "intro"))                       # cover + problem
-segs.append(deck(13.1, 8.4, "key"))                       # fans' graph = answer key
-segs.append(deck(28.6, 9.4, "proof"))                     # 3 picks drop, fans' peak, HIT #1
-segs.append(scroll(SHOTS / "catalogue.png", 9.0, 0, 1250,
-                   caption("Catalog", "253 de piese Global Records, fiecare cu ștampila HIT sau MISS", "cat"),
-                   "gr-inna-x-sean-paul-up", "cat"))
-segs.append(scroll(SHOTS / "song.png", 11.0, 0, 1000,
-                   caption("Pagina piesei", "Cele 3 propuneri (roșu) față de ce redau fanii (curba albastră)", "song"),
-                   "gr-antonia-feat-erik-frank-matame", "song"))
-seq = concat_stills([SHOTS / "try-0.png", SHOTS / "try-1.png", SHOTS / "try-2.png"], [2.6, 2.2, 5.2], "try")
-segs.append(with_caption(seq, 10.0, caption("Try a song", "Urci un MP3 sau MP4 și primești cele 3 momente, live", "try"),
-                         hook_audio("gr-irina-rimes-beau"), "try", "null"))
-segs.append(scroll(SHOTS / "results.png", 9.5, 0, 1150,
-                   caption("Rezultate", "Test onest pe 144 de piese, cu ratările incluse", "res"),
-                   "gr-gran-error-x-elvana-gjata-x-antonia-clap-clap", "res"))
-segs.append(deck(38.1, 8.4, "numbers"))                   # numbers slide (counters + bars)
-segs.append(still(vote_card(), 8.0, caption("Vote", "Sala votează A, B sau C de pe telefon", "vote"),
-                  "gr-minelli-bug-a-boo", "vote"))
-segs.append(still(SHOTS / "clips.png", 4.0, None, "gr-carlas-dreams-feat-inna-p-o-h-u-i", "clipspage", zoom=0.04))
-segs.append(clips_wall("gr-carlas-dreams-feat-inna-p-o-h-u-i", ["lyrics-ro", "lyrics-pl", "pov-tr", "beat-bg"], 12.0,
-                       caption("Clips", "12 clipuri din momentul ales: Lyrics, POV, Beat-cut × RO, PL, TR, BG", "clips"), "wall"))
-segs.append(deck(77.5, 7.0, "close"))
+# fast cut: short beats, punchy captions
+segs.append(deck(0.6, 2.6, "v3-cover"))
+segs.append(deck(6.8, 4.6, "v3-problem"))
+segs.append(deck(14.6, 4.2, "v3-key"))
+segs.append(deck(30.4, 5.6, "v3-proof"))                  # picks drop, fans' peak, HIT #1
+segs.append(scroll(SHOTS / "catalogue.png", 4.6, 0, 1250, caption("Catalog", "253 de piese. Fiecare: HIT sau MISS.", "v3cat"),
+                   "gr-inna-x-sean-paul-up", "v3-cat", hold=0.5))
+segs.append(scroll(SHOTS / "song.png", 5.2, 0, 1000, caption("O piesă", "3 propuneri vs. ce redau fanii", "v3song"),
+                   "gr-antonia-feat-erik-frank-matame", "v3-song", hold=0.5))
+seq = concat_stills([SHOTS / "try-0.png", SHOTS / "try-1.png", SHOTS / "try-2.png"], [1.2, 1.2, 3.4], "try3")
+segs.append(with_caption(seq, 5.8, caption("Live", "Urci piesa. 0,6 s. Momentul.", "v3try"),
+                         hook_audio("gr-irina-rimes-beau"), "v3-try", "null"))
+segs.append(deck(39.2, 5.2, "v3-numbers"))
+segs.append(still(clips_card(), 3.4, None, "gr-carlas-dreams-feat-inna-p-o-h-u-i", "v3-card", zoom=0.06))
+segs.append(clips_wall("gr-carlas-dreams-feat-inna-p-o-h-u-i", ["lyrics-ro", "lyrics-pl", "pov-tr", "beat-bg"], 9.0,
+                       caption("Gata de postat", "Un moment viral. 4 limbi. 12 clipuri.", "v3clips"), "v3-wall"))
+segs.append(deck(78.0, 4.0, "v3-close"))
 
 # ---- join with 0.5 s crossfades ----
 inputs, vf, af, t = [], "", "", 0.0
@@ -227,7 +259,8 @@ for i in range(1, len(segs)):
     t += segs[i - 1][1] - XF
     a = "0:v" if i == 1 else f"x{i - 1}"
     b = "0:a" if i == 1 else f"y{i - 1}"
-    vf += f"[{a}][{i}:v]xfade=transition=fade:duration={XF}:offset={t:.3f}[x{i}];"
+    tr = ["slideleft", "smoothup", "slideleft", "fadeblack", "smoothleft"][i % 5]
+    vf += f"[{a}][{i}:v]xfade=transition={tr}:duration={XF}:offset={t:.3f}[x{i}];"
     af += f"[{b}][{i}:a]acrossfade=d={XF}:c1=tri:c2=tri[y{i}];"
 n = len(segs) - 1
 filt = vf + af + f"[y{n}]loudnorm=I=-14:TP=-1.5:LRA=11[aout]"
