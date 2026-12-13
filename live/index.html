@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hook Engine · live demo</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 -apple-system,system-ui,sans-serif;background:#16110d;color:#f1e8d8;display:grid;grid-template-columns:340px 1fr;height:100vh}
+aside{padding:28px 24px;border-right:1px solid #3a2e25;display:flex;flex-direction:column;gap:14px;overflow:auto}
+h1{font:600 26px Georgia,serif;margin:0}h1 b{color:#e4472c}.sub{color:#b9a88f;font-size:13px}
+ol{list-style:none;padding:0;margin:8px 0;display:flex;flex-direction:column;gap:6px}
+li{padding:10px 12px;border:1px solid #3a2e25;border-radius:10px;cursor:pointer;transition:.2s}
+li:hover{border-color:#7a5d48}li.on{background:#e4472c;border-color:#e4472c;color:#fff}
+li small{display:block;opacity:.75;font-size:12px}
+.say{background:#231a14;border-left:3px solid #e4472c;padding:12px 14px;border-radius:6px;min-height:90px}
+.nav{display:flex;gap:8px}button{flex:1;padding:12px;border:0;border-radius:8px;background:#f1e8d8;color:#16110d;font-weight:600;cursor:pointer}button.p{background:#e4472c;color:#fff}
+.note{font-size:11px;color:#8d7d68;margin-top:auto}
+main{overflow:auto;padding:26px;position:relative}
+.win{max-width:1180px;margin:0 auto;border-radius:12px;overflow:hidden;box-shadow:0 30px 80px #000a;background:#efe6d6}
+.bar{height:34px;background:#2a211b;display:flex;align-items:center;gap:7px;padding:0 12px}.bar i{width:11px;height:11px;border-radius:50%;background:#5a4a3d}
+.bar span{margin-left:12px;font:12px ui-monospace,monospace;color:#b9a88f;background:#1c1612;padding:4px 12px;border-radius:6px}
+.win img{display:block;width:100%;animation:in .45s ease}@keyframes in{from{opacity:0;transform:translateY(14px)}}
+.spin{position:absolute;inset:0;display:none;place-items:center;background:#16110dcc;font:600 20px Georgia,serif}
+@media(max-width:800px){body{grid-template-columns:1fr;height:auto}aside{border:0}}
+</style></head><body>
+<aside>
+<h1>Hook <b>Engine</b></h1>
+<div class="sub">Live demo: cum folosești aplicația, pas cu pas. Apasă <b>Next</b> sau săgeata →.</div>
+<ol id="steps"></ol>
+<div class="say" id="say"></div>
+<div class="nav"><button id="prev">← Back</button><button class="p" id="next">Next →</button></div>
+<div class="note">Ecrane reale din aplicația care rulează (Next.js + FastAPI), capturate pe 13.12.2026. Audio-ul și clipurile video nu sunt publicate aici din motive de drepturi. Cod: <a style="color:#e4472c" href="https://github.com/sashaulmeanu/hook-engine">github.com/sashaulmeanu/hook-engine</a></div>
+</aside>
+<main><div class="win"><div class="bar"><i></i><i></i><i></i><span id="url"></span></div><img id="img" alt=""></div><div class="spin" id="spin">Analizez audio-ul…</div></main>
+<script>
+const S=[
+["Urci o piesă","/try","try-0","Deschizi <b>Try a song</b> și tragi un MP3 sau MP4. Atât: fără date de streaming, fără YouTube, doar fișierul audio."],
+["Se analizează","/try","try-1","Motorul împarte piesa în ferestre de 15 s și le notează: energie, voce, repetiție, drop, poziție. Piesa e recunoscută din catalog în <b>0,6 s</b>.",1],
+["Primești 3 momente","/try","try-2-full","Rezultatul: <b>3 propuneri de 15 s</b>, în ordinea încrederii, pe forma de undă. Le asculți direct și alegi una. Derulează în jos pentru detalii."],
+["Vezi dovada","/song/matame","song","Pe pagina piesei: propunerile noastre (roșu) față de curba <b>Most replayed</b> a fanilor (albastru). Pe Matame, #1 e un HIT. Curba fanilor e doar cheia de corectare, modelul nu o vede."],
+["Catalogul","/catalogue","catalogue","Toate cele <b>253 de piese Global Records</b>, fiecare cu ștampila HIT sau MISS. Ratările nu sunt ascunse."],
+["Rezultatele","/results","results","Test onest pe 144 de piese, împărțit pe piese: <b>111/144 (77%)</b> în top 3, 54% pe locul #1, față de 51% pentru regula „primul refren”."],
+["Clipuri gata de postat","/clips","clips","Un clic: momentul ales devine <b>12 clipuri verticale</b> (Lyrics, POV, Beat-cut) în română, poloneză, turcă și bulgară, cu textul sincronizat pe muzică. Gata de postat pe TikTok."]];
+let k=0;const $=id=>document.getElementById(id);
+$("steps").innerHTML=S.map((s,i)=>`<li data-i="${i}">${i+1}. ${s[0]}<small>${s[1]}</small></li>`).join("");
+function go(i){k=Math.max(0,Math.min(S.length-1,i));const s=S[k];
+ document.querySelectorAll("li").forEach((l,j)=>l.classList.toggle("on",j===k));
+ $("say").innerHTML=s[3];$("url").textContent="hook-engine.app"+s[1];$("next").textContent=k===S.length-1?"De la capăt ↺":"Next →";
+ const show=()=>{$("img").src="img/"+s[2]+".jpg";document.querySelector("main").scrollTop=0};
+ if(s[4]){$("spin").style.display="grid";setTimeout(()=>{$("spin").style.display="none";show()},900)}else show();}
+$("steps").onclick=e=>{const l=e.target.closest("li");if(l)go(+l.dataset.i)};
+$("next").onclick=()=>go(k===S.length-1?0:k+1);$("prev").onclick=()=>go(k-1);$("img").onclick=()=>$("next").click();
+addEventListener("keydown",e=>{if(e.key==="ArrowRight")$("next").click();if(e.key==="ArrowLeft")go(k-1)});
+S.forEach(s=>{new Image().src="img/"+s[2]+".jpg"});go(0);
+</script></body></html>
