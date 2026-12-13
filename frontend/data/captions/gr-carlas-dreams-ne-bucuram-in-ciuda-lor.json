@@ -1,0 +1,28 @@
+{
+  "songId": "gr-carlas-dreams-ne-bucuram-in-ciuda-lor",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Fericiți, orice ar spune ceilalți",
+      "pov": "POV: dușmanii se uită, voi petreceți",
+      "beat": "Petrecem până dimineață"
+    },
+    "pl": {
+      "lyrics": "Szczęśliwi, cokolwiek powiedzą inni",
+      "pov": "POV: wrogowie patrzą, a wy się bawicie",
+      "beat": "Bawimy się do rana"
+    },
+    "tr": {
+      "lyrics": "Başkaları ne derse desin mutluyuz",
+      "pov": "POV: düşmanlar izliyor, siz eğleniyorsunuz",
+      "beat": "Sabaha kadar eğleniyoruz"
+    },
+    "bg": {
+      "lyrics": "Щастливи, каквото и да казват другите",
+      "pov": "POV: враговете гледат, вие купонясвате",
+      "beat": "Купон до сутринта"
+    }
+  }
+}

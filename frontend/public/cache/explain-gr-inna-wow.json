@@ -1,0 +1,49 @@
+{
+  "songId": "gr-inna-wow",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 74.4,
+      "end": 89.4,
+      "reasons": [
+        {
+          "key": "lift",
+          "text": "The energy jumps 667% as it starts: a drop or a chorus coming in."
+        },
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 97% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 100% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Energy jumps in + it comes back later"
+    },
+    {
+      "rank": 2,
+      "start": 104.17,
+      "end": 119.17,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 3,
+      "start": 117.31,
+      "end": 132.31,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 99% of the song."
+        }
+      ],
+      "summary": "One of the loudest parts"
+    }
+  ]
+}

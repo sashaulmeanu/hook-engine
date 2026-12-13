@@ -1,0 +1,28 @@
+{
+  "songId": "gr-the-motans-povestea-unui-naufragiat",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Prin furtună, caut drumul spre tine",
+      "pov": "POV: după despărțire, o iei de la zero",
+      "beat": "Ascult-o la malul mării"
+    },
+    "pl": {
+      "lyrics": "Przez burzę szukam drogi do ciebie",
+      "pov": "POV: po rozstaniu zaczynasz od zera",
+      "beat": "Słuchaj nad morzem"
+    },
+    "tr": {
+      "lyrics": "Fırtınada sana giden yolu arıyorum",
+      "pov": "POV: ayrılıktan sonra sıfırdan başlıyorsun",
+      "beat": "Deniz kenarında dinle"
+    },
+    "bg": {
+      "lyrics": "През бурята търся пътя към теб",
+      "pov": "POV: след раздялата започваш от нулата",
+      "beat": "Слушай я край морето"
+    }
+  }
+}

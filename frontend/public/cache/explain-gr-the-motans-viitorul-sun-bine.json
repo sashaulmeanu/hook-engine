@@ -1,0 +1,57 @@
+{
+  "songId": "gr-the-motans-viitorul-sun-bine",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 44.19,
+      "end": 59.19,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 72% of it)."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 25% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "It comes back later + starts on a section change"
+    },
+    {
+      "rank": 2,
+      "start": 55.89,
+      "end": 70.89,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 94% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 84% of the song."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    },
+    {
+      "rank": 3,
+      "start": 64.23,
+      "end": 79.23,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 82% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "songId": "gr-irina-rimes-neiubita-ta",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Am dat tot și am rămas pe dinafară",
+      "pov": "POV: el încă se uită după alta",
+      "beat": "Cântă cu inima"
+    },
+    "pl": {
+      "lyrics": "Dałam wszystko i zostałam za drzwiami",
+      "pov": "POV: on wciąż ogląda się za inną",
+      "beat": "Śpiewaj całym sercem"
+    },
+    "tr": {
+      "lyrics": "Her şeyi verdim, yine dışarıda kaldım",
+      "pov": "POV: o hâlâ başkasına bakıyor",
+      "beat": "Kalbinle söyle"
+    },
+    "bg": {
+      "lyrics": "Дадох всичко и останах отвън",
+      "pov": "POV: той още се заглежда по друга",
+      "beat": "Пей със сърцето си"
+    }
+  }
+}

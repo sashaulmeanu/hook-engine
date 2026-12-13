@@ -1,0 +1,49 @@
+{
+  "songId": "gr-olivia-addams-liviu-teodorescu-arunc-cu-florile",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 32.72,
+      "end": 47.72,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 82% of it)."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 48% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "It comes back later + starts on a section change"
+    },
+    {
+      "rank": 2,
+      "start": 40.73,
+      "end": 55.73,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 83% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Voice-forward"
+    },
+    {
+      "rank": 3,
+      "start": 50.71,
+      "end": 65.71,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    }
+  ]
+}

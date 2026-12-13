@@ -1,0 +1,45 @@
+{
+  "songId": "gr-ursaru-nebun-de-legat",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 59.7,
+      "end": 74.7,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 86% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 68.69,
+      "end": 83.69,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 94% of the song."
+        },
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        }
+      ],
+      "summary": "One of the loudest parts + has the loudest bar"
+    },
+    {
+      "rank": 3,
+      "start": 30.81,
+      "end": 45.81,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    }
+  ]
+}

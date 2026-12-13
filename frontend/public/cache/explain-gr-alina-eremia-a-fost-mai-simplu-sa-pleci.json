@@ -1,0 +1,53 @@
+{
+  "songId": "gr-alina-eremia-a-fost-mai-simplu-sa-pleci",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 54.89,
+      "end": 69.89,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "First time the hook arrives + starts on a section change"
+    },
+    {
+      "rank": 2,
+      "start": 39.43,
+      "end": 54.43,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    },
+    {
+      "rank": 3,
+      "start": 62.62,
+      "end": 77.62,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 96% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 77% of the song."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "songId": "gr-carlas-dreams-sub-pielea-mea",
+  "markets": [
+    {
+      "code": "RO",
+      "name": "Romania",
+      "language": "ro",
+      "scriptLabel": "Romanian",
+      "fanVideos": 3,
+      "fanViews": 5999496,
+      "formats": [
+        {
+          "format": "live / reaction",
+          "views": 5997588
+        },
+        {
+          "format": "cover",
+          "views": 1908
+        }
+      ],
+      "topVideos": [
+        {
+          "title": "Prestaţie de excepţie la X Factor! Carla's Dreams & Andreea - \"Sub Pielea Mea\"",
+          "channel": "The X Factor Romania",
+          "views": 5866124,
+          "duration": 154,
+          "url": "https://www.youtube.com/watch?v=fSLCjbcV510"
+        },
+        {
+          "title": "FINALA Vocea României 2022 | Teodor Debu și Carla's Dreams: \"Sub Pielea Mea\"",
+          "channel": "Vocea României",
+          "views": 131464,
+          "duration": 221,
+          "url": "https://www.youtube.com/watch?v=RPN19Ai-N-c"
+        },
+        {
+          "title": "Carla's Dreams - Sub Pielea Mea (cover acoustic Stanică Bogdan) #eroina",
+          "channel": "Stănică Bogdan",
+          "views": 1908,
+          "duration": 190,
+          "url": "https://www.youtube.com/watch?v=cF-LhDl1XPA"
+        }
+      ],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "fans in Romania mostly post live / reaction clips",
+        "captionLanguage": "ro",
+        "hashtags": [
+          "#subpieleamea",
+          "#carlasdreams",
+          "#eroina"
+        ]
+      }
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "language": "bg",
+      "scriptLabel": "Cyrillic (BG / RU / UA)",
+      "fanVideos": 2,
+      "fanViews": 703998,
+      "formats": [],
+      "topVideos": [
+        {
+          "title": "Carla's Dreams – Sub Pielea Mea | #eroina @ Европа Плюс Акустика",
+          "channel": "Европа Плюс",
+          "views": 639506,
+          "duration": 219,
+          "url": "https://www.youtube.com/watch?v=jl8MHNdxCPw"
+        },
+        {
+          "title": "Carla's Dreams – Sub Pielea Mea ( Русская версия )",
+          "channel": "lori cut",
+          "views": 64492,
+          "duration": 258,
+          "url": "https://www.youtube.com/watch?v=n9clEm_knJY"
+        }
+      ],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Bulgaria yet; fans elsewhere mostly post live / reaction clips",
+        "captionLanguage": "bg",
+        "hashtags": [
+          "#subpieleamea",
+          "#carlasdreams",
+          "#eroina"
+        ]
+      }
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "language": "pl",
+      "scriptLabel": "Polish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Poland yet; fans elsewhere mostly post live / reaction clips",
+        "captionLanguage": "pl",
+        "hashtags": [
+          "#subpieleamea",
+          "#carlasdreams"
+        ]
+      }
+    },
+    {
+      "code": "TR",
+      "name": "Turkey",
+      "language": "tr",
+      "scriptLabel": "Turkish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Turkey yet; fans elsewhere mostly post live / reaction clips",
+        "captionLanguage": "tr",
+        "hashtags": [
+          "#subpieleamea",
+          "#carlasdreams"
+        ]
+      }
+    }
+  ],
+  "global": {
+    "fanVideos": 30,
+    "fanViews": 15540951,
+    "formats": [
+      {
+        "format": "live / reaction",
+        "views": 6086935
+      },
+      {
+        "format": "cover",
+        "views": 2252770
+      },
+      {
+        "format": "dance",
+        "views": 16440
+      }
+    ],
+    "topVideos": [
+      {
+        "title": "Burak Yeter - Sub Pielea Mea Ft.Carla's Dreams",
+        "channel": "Burak Yeter",
+        "views": 6443580,
+        "duration": 309,
+        "url": "https://www.youtube.com/watch?v=yknpdGqwYp0"
+      },
+      {
+        "title": "Prestaţie de excepţie la X Factor! Carla's Dreams & Andreea - \"Sub Pielea Mea\"",
+        "channel": "The X Factor Romania",
+        "views": 5866124,
+        "duration": 154,
+        "url": "https://www.youtube.com/watch?v=fSLCjbcV510"
+      },
+      {
+        "title": "Andra & Andrei Ciobanu - Sub pielea mea  | #eroina (cover Carla's Dreams)",
+        "channel": "KissFM Romania",
+        "views": 1215108,
+        "duration": 305,
+        "url": "https://www.youtube.com/watch?v=PnmBZcuQZPg"
+      }
+    ]
+  },
+  "unattributed": 25,
+  "note": "Market = letters in the fan video's title; Cyrillic covers BG, RU and UA."
+}

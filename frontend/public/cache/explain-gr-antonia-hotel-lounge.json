@@ -1,0 +1,45 @@
+{
+  "songId": "gr-antonia-hotel-lounge",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 33.02,
+      "end": 48.02,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 81% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 42.45,
+      "end": 57.45,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 98% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Voice-forward"
+    },
+    {
+      "rank": 3,
+      "start": 51.85,
+      "end": 66.85,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "First time the hook arrives + starts on a section change"
+    }
+  ]
+}

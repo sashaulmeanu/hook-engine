@@ -1,0 +1,49 @@
+{
+  "songId": "jw-learn-to-fly",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 100.8,
+      "end": 115.8,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    },
+    {
+      "rank": 2,
+      "start": 90.79,
+      "end": 105.79,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 3,
+      "start": 108.97,
+      "end": 123.97,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 79% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 87% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 81% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    }
+  ]
+}

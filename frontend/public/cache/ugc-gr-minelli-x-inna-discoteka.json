@@ -1,0 +1,28 @@
+{
+  "songId": "gr-minelli-x-inna-discoteka",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:53:54Z",
+  "items": [
+    {
+      "videoId": "JsJGCBm0NHw",
+      "title": "Discoteka- Minelli- Inna",
+      "channel": "Nick Wood",
+      "views": 1630,
+      "duration": 81,
+      "url": "https://www.youtube.com/watch?v=JsJGCBm0NHw"
+    },
+    {
+      "videoId": "4v_HEsNPcy8",
+      "title": "Oumi Janta - Minelli, INNA - Discoteka",
+      "channel": "Katala",
+      "views": 154,
+      "duration": 23,
+      "url": "https://www.youtube.com/watch?v=4v_HEsNPcy8"
+    }
+  ],
+  "summary": {
+    "formats": [],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

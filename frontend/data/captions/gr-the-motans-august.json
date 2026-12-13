@@ -1,0 +1,28 @@
+{
+  "songId": "gr-the-motans-august",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Nopți calde și promisiuni de vară",
+      "pov": "POV: ultima săptămână de vacanță",
+      "beat": "Pune-o la plajă"
+    },
+    "pl": {
+      "lyrics": "Ciepłe noce i letnie obietnice",
+      "pov": "POV: ostatni tydzień wakacji",
+      "beat": "Puść ją na plaży"
+    },
+    "tr": {
+      "lyrics": "Sıcak geceler ve yaz vaatleri",
+      "pov": "POV: tatilin son haftası",
+      "beat": "Plajda aç"
+    },
+    "bg": {
+      "lyrics": "Топли нощи и летни обещания",
+      "pov": "POV: последната седмица от ваканцията",
+      "beat": "Пусни я на плажа"
+    }
+  }
+}

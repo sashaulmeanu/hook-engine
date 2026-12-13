@@ -1,0 +1,49 @@
+{
+  "songId": "gr-alina-eremia-mark-stam-doar-noi",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 61.6,
+      "end": 76.6,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 78% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 78% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 69.94,
+      "end": 84.94,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 93% of it)."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "It comes back later + starts on a section change"
+    },
+    {
+      "rank": 3,
+      "start": 44.56,
+      "end": 59.56,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 87% of the song."
+        }
+      ],
+      "summary": "One of the loudest parts"
+    }
+  ]
+}

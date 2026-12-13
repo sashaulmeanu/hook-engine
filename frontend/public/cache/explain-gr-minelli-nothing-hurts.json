@@ -1,0 +1,53 @@
+{
+  "songId": "gr-minelli-nothing-hurts",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 37.34,
+      "end": 52.34,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        }
+      ],
+      "summary": "First time the hook arrives + has the loudest bar"
+    },
+    {
+      "rank": 2,
+      "start": 29.65,
+      "end": 44.65,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 3,
+      "start": 46.9,
+      "end": 61.9,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 86% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 84% of the song."
+        },
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    }
+  ]
+}

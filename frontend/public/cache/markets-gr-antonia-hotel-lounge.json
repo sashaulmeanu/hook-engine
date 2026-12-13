@@ -1,0 +1,124 @@
+{
+  "songId": "gr-antonia-hotel-lounge",
+  "markets": [
+    {
+      "code": "RO",
+      "name": "Romania",
+      "language": "ro",
+      "scriptLabel": "Romanian",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Romania yet; fans elsewhere mostly post live / reaction clips",
+        "captionLanguage": "ro",
+        "hashtags": [
+          "#hotellounge",
+          "#antonia"
+        ]
+      }
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "language": "pl",
+      "scriptLabel": "Polish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Poland yet; fans elsewhere mostly post live / reaction clips",
+        "captionLanguage": "pl",
+        "hashtags": [
+          "#hotellounge",
+          "#antonia"
+        ]
+      }
+    },
+    {
+      "code": "TR",
+      "name": "Turkey",
+      "language": "tr",
+      "scriptLabel": "Turkish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Turkey yet; fans elsewhere mostly post live / reaction clips",
+        "captionLanguage": "tr",
+        "hashtags": [
+          "#hotellounge",
+          "#antonia"
+        ]
+      }
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "language": "bg",
+      "scriptLabel": "Cyrillic (BG / RU / UA)",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Bulgaria yet; fans elsewhere mostly post live / reaction clips",
+        "captionLanguage": "bg",
+        "hashtags": [
+          "#hotellounge",
+          "#antonia"
+        ]
+      }
+    }
+  ],
+  "global": {
+    "fanVideos": 9,
+    "fanViews": 25676,
+    "formats": [
+      {
+        "format": "live / reaction",
+        "views": 14046
+      },
+      {
+        "format": "cover",
+        "views": 456
+      },
+      {
+        "format": "challenge",
+        "views": 153
+      }
+    ],
+    "topVideos": [
+      {
+        "title": "Antonia - Hotel Lounge | LIVE PE PLAJA",
+        "channel": "Europa FM",
+        "views": 14046,
+        "duration": 164,
+        "url": "https://www.youtube.com/watch?v=wm5sona7BUI"
+      },
+      {
+        "title": "ANTONIA - Hotel Lounge (Bass Boosted)",
+        "channel": "ROnline",
+        "views": 6386,
+        "duration": 172,
+        "url": "https://www.youtube.com/watch?v=PVdjucA8Fao"
+      },
+      {
+        "title": "ANTONIA - Hotel Lounge (Bass Boosted)",
+        "channel": "Insane Bass",
+        "views": 1811,
+        "duration": 172,
+        "url": "https://www.youtube.com/watch?v=G9EZPbKZtZU"
+      }
+    ]
+  },
+  "unattributed": 9,
+  "note": "Market = letters in the fan video's title; Cyrillic covers BG, RU and UA."
+}

@@ -1,0 +1,28 @@
+{
+  "songId": "gr-irina-rimes-cel-mai-bun-prieten",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Iubirea era lângă mine de la început",
+      "pov": "POV: te-ai îndrăgostit de omul tău de încredere",
+      "beat": "Trimite-i asta"
+    },
+    "pl": {
+      "lyrics": "Miłość była obok mnie od samego początku",
+      "pov": "POV: zakochałaś się w swoim zaufanym człowieku",
+      "beat": "Wyślij mu to"
+    },
+    "tr": {
+      "lyrics": "Aşk en başından beri yanımdaymış",
+      "pov": "POV: en güvendiğin kişiye âşık oldun",
+      "beat": "Ona gönder"
+    },
+    "bg": {
+      "lyrics": "Любовта беше до мен от самото начало",
+      "pov": "POV: влюби се в човека, на когото вярваш",
+      "beat": "Изпрати му това"
+    }
+  }
+}

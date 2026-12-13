@@ -1,0 +1,28 @@
+{
+  "songId": "gr-irina-rimes-n-avem-timp",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Ceasul fuge, iar noi încă ne căutăm",
+      "pov": "POV: trăiești totul în grabă, fără pauză",
+      "beat": "Dă volumul la maxim"
+    },
+    "pl": {
+      "lyrics": "Zegar ucieka, a my wciąż się szukamy",
+      "pov": "POV: przeżywasz wszystko w pośpiechu",
+      "beat": "Podkręć na maksa"
+    },
+    "tr": {
+      "lyrics": "Saat kaçıyor, biz hâlâ birbirimizi arıyoruz",
+      "pov": "POV: her şeyi aceleyle yaşıyorsun",
+      "beat": "Sesi sonuna kadar aç"
+    },
+    "bg": {
+      "lyrics": "Часовникът бяга, а ние още се търсим",
+      "pov": "POV: живееш всичко на бегом",
+      "beat": "Усили докрай"
+    }
+  }
+}

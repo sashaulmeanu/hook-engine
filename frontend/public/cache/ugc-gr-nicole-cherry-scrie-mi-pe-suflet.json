@@ -1,0 +1,27 @@
+{
+  "songId": "gr-nicole-cherry-scrie-mi-pe-suflet",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:57:38Z",
+  "items": [
+    {
+      "videoId": "XduLEZ2dg3M",
+      "title": "Scrie-mi pe suflet (cover) #Nicolecherry",
+      "channel": "Iuliana Beregoi fanpage",
+      "views": 101,
+      "duration": 50,
+      "url": "https://www.youtube.com/watch?v=XduLEZ2dg3M"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 101
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": [
+      "#nicolecherry"
+    ]
+  }
+}

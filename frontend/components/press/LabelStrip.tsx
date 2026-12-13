@@ -11,7 +11,8 @@ import { useEffect, useRef } from "react";
  */
 const NAV: { href: string; label: string; match: (p: string) => boolean }[] = [
   { href: "/", label: "Catalogue", match: (p) => p === "/" || p.startsWith("/song/") || p.startsWith("/report/") },
-  { href: "/backtest", label: "Results", match: (p) => p === "/backtest" },
+  { href: "/backtest", label: "Results", match: (p) => p === "/backtest" || p === "/impact" },
+  { href: "/try", label: "Try a song", match: (p) => p === "/try" },
   { href: "/demo", label: "Demo", match: (p) => p === "/demo" },
   { href: "/vote/present", label: "Vote", match: (p) => p.startsWith("/vote") },
   { href: "/clips", label: "Clips", match: (p) => p === "/clips" || p.startsWith("/markets/") },

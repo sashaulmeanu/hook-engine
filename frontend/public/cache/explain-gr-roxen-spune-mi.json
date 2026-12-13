@@ -1,0 +1,49 @@
+{
+  "songId": "gr-roxen-spune-mi",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 55.84,
+      "end": 70.84,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 82% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    },
+    {
+      "rank": 2,
+      "start": 35.6,
+      "end": 50.6,
+      "reasons": [
+        {
+          "key": "lift",
+          "text": "The energy jumps 27% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "Energy jumps in"
+    },
+    {
+      "rank": 3,
+      "start": 47.83,
+      "end": 62.83,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 91% of the song."
+        },
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        }
+      ],
+      "summary": "First time the hook arrives + one of the loudest parts"
+    }
+  ]
+}

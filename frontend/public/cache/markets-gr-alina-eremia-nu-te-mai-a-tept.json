@@ -1,0 +1,153 @@
+{
+  "songId": "gr-alina-eremia-nu-te-mai-a-tept",
+  "markets": [
+    {
+      "code": "RO",
+      "name": "Romania",
+      "language": "ro",
+      "scriptLabel": "Romanian",
+      "fanVideos": 10,
+      "fanViews": 59973,
+      "formats": [
+        {
+          "format": "cover",
+          "views": 7250
+        },
+        {
+          "format": "lip-sync / edit",
+          "views": 221
+        }
+      ],
+      "topVideos": [
+        {
+          "title": "Alina Eremia - Nu te mai aștept (DJ Cat Bachata Version)",
+          "channel": "DJ Cat",
+          "views": 50551,
+          "duration": 170,
+          "url": "https://www.youtube.com/watch?v=j47OQVI60-s"
+        },
+        {
+          "title": "NU TE MAI AȘTEPT - ALINA EREMIA NEGATIV ( cover )",
+          "channel": "NEGATIVE ",
+          "views": 2852,
+          "duration": 181,
+          "url": "https://www.youtube.com/watch?v=CUTX6CgcDlM"
+        },
+        {
+          "title": "Bachata Lady Style (Alina Eremia - Nu te mai aștept)",
+          "channel": "Olga Tkachenko | Bachata Art",
+          "views": 2172,
+          "duration": 65,
+          "url": "https://www.youtube.com/watch?v=ITWSDWODZtQ"
+        }
+      ],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "fans in Romania mostly post cover clips",
+        "captionLanguage": "ro",
+        "hashtags": [
+          "#nutemaiatept",
+          "#alinaeremia",
+          "#music",
+          "#cover"
+        ]
+      }
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "language": "pl",
+      "scriptLabel": "Polish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Poland yet; fans elsewhere mostly post cover clips",
+        "captionLanguage": "pl",
+        "hashtags": [
+          "#nutemaiatept",
+          "#alinaeremia"
+        ]
+      }
+    },
+    {
+      "code": "TR",
+      "name": "Turkey",
+      "language": "tr",
+      "scriptLabel": "Turkish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Turkey yet; fans elsewhere mostly post cover clips",
+        "captionLanguage": "tr",
+        "hashtags": [
+          "#nutemaiatept",
+          "#alinaeremia"
+        ]
+      }
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "language": "bg",
+      "scriptLabel": "Cyrillic (BG / RU / UA)",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Bulgaria yet; fans elsewhere mostly post cover clips",
+        "captionLanguage": "bg",
+        "hashtags": [
+          "#nutemaiatept",
+          "#alinaeremia"
+        ]
+      }
+    }
+  ],
+  "global": {
+    "fanVideos": 10,
+    "fanViews": 59973,
+    "formats": [
+      {
+        "format": "cover",
+        "views": 7250
+      },
+      {
+        "format": "lip-sync / edit",
+        "views": 221
+      }
+    ],
+    "topVideos": [
+      {
+        "title": "Alina Eremia - Nu te mai aștept (DJ Cat Bachata Version)",
+        "channel": "DJ Cat",
+        "views": 50551,
+        "duration": 170,
+        "url": "https://www.youtube.com/watch?v=j47OQVI60-s"
+      },
+      {
+        "title": "NU TE MAI AȘTEPT - ALINA EREMIA NEGATIV ( cover )",
+        "channel": "NEGATIVE ",
+        "views": 2852,
+        "duration": 181,
+        "url": "https://www.youtube.com/watch?v=CUTX6CgcDlM"
+      },
+      {
+        "title": "Bachata Lady Style (Alina Eremia - Nu te mai aștept)",
+        "channel": "Olga Tkachenko | Bachata Art",
+        "views": 2172,
+        "duration": 65,
+        "url": "https://www.youtube.com/watch?v=ITWSDWODZtQ"
+      }
+    ]
+  },
+  "unattributed": 0,
+  "note": "Market = letters in the fan video's title; Cyrillic covers BG, RU and UA."
+}

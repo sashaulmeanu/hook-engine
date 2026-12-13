@@ -1,0 +1,28 @@
+{
+  "songId": "gr-dj-project-feat-emaasunt-la-timpul-lor",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Toate vin exact când trebuie",
+      "pov": "POV: nu te mai grăbești deloc",
+      "beat": "Lasă ritmul să curgă"
+    },
+    "pl": {
+      "lyrics": "Wszystko przychodzi dokładnie wtedy, kiedy trzeba",
+      "pov": "POV: już wcale się nie spieszysz",
+      "beat": "Daj się ponieść rytmowi"
+    },
+    "tr": {
+      "lyrics": "Her şey tam zamanında gelir",
+      "pov": "POV: artık hiç acele etmiyorsun",
+      "beat": "Ritme kendini bırak"
+    },
+    "bg": {
+      "lyrics": "Всичко идва точно когато трябва",
+      "pov": "POV: вече изобщо не бързаш",
+      "beat": "Остави ритъма да тече"
+    }
+  }
+}

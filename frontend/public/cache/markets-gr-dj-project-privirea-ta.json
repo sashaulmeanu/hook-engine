@@ -1,0 +1,124 @@
+{
+  "songId": "gr-dj-project-privirea-ta",
+  "markets": [
+    {
+      "code": "RO",
+      "name": "Romania",
+      "language": "ro",
+      "scriptLabel": "Romanian",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Romania yet; fans elsewhere mostly post live / reaction clips",
+        "captionLanguage": "ro",
+        "hashtags": [
+          "#privireata",
+          "#djproject"
+        ]
+      }
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "language": "pl",
+      "scriptLabel": "Polish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Poland yet; fans elsewhere mostly post live / reaction clips",
+        "captionLanguage": "pl",
+        "hashtags": [
+          "#privireata",
+          "#djproject"
+        ]
+      }
+    },
+    {
+      "code": "TR",
+      "name": "Turkey",
+      "language": "tr",
+      "scriptLabel": "Turkish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Turkey yet; fans elsewhere mostly post live / reaction clips",
+        "captionLanguage": "tr",
+        "hashtags": [
+          "#privireata",
+          "#djproject"
+        ]
+      }
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "language": "bg",
+      "scriptLabel": "Cyrillic (BG / RU / UA)",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Bulgaria yet; fans elsewhere mostly post live / reaction clips",
+        "captionLanguage": "bg",
+        "hashtags": [
+          "#privireata",
+          "#djproject"
+        ]
+      }
+    }
+  ],
+  "global": {
+    "fanVideos": 10,
+    "fanViews": 6387332,
+    "formats": [
+      {
+        "format": "live / reaction",
+        "views": 33563
+      },
+      {
+        "format": "cover",
+        "views": 5313
+      },
+      {
+        "format": "dance",
+        "views": 940
+      }
+    ],
+    "topVideos": [
+      {
+        "title": "DJ PROJECT PRIVIREA TA",
+        "channel": "gigibecali56",
+        "views": 6268123,
+        "duration": 298,
+        "url": "https://www.youtube.com/watch?v=fj7_rIkmNRM"
+      },
+      {
+        "title": "D.J.Project -privirea ta (italian version).avi",
+        "channel": "sanyipanyialesd",
+        "views": 72410,
+        "duration": 222,
+        "url": "https://www.youtube.com/watch?v=SrpqeXRPjXM"
+      },
+      {
+        "title": "DJ Project & Adela Popescu - Privirea ta | ProFM LIVE Session",
+        "channel": "ProFM Romania",
+        "views": 33563,
+        "duration": 109,
+        "url": "https://www.youtube.com/watch?v=j5cQspJure8"
+      }
+    ]
+  },
+  "unattributed": 10,
+  "note": "Market = letters in the fan video's title; Cyrillic covers BG, RU and UA."
+}

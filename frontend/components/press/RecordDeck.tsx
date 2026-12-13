@@ -93,7 +93,7 @@ export function RecordDeck({
           <span className="sl-meta">
             Side A · {sleeve.sideA} songs, graded
             <br />
-            Side B · {sleeve.sideB} songs, ungraded
+            Side B · {sleeve.sideB} songs, graded outside the test
             <br />
             Judge: the fans’ replay button
           </span>

@@ -1,0 +1,28 @@
+{
+  "songId": "gr-the-motans-la-nesf-r-it",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Clipa asta n-ar trebui să treacă",
+      "pov": "POV: nu vrei să se termine seara asta",
+      "beat": "Pune-o din nou"
+    },
+    "pl": {
+      "lyrics": "Ta chwila nie powinna minąć",
+      "pov": "POV: nie chcesz, żeby ten wieczór się skończył",
+      "beat": "Puść ją jeszcze raz"
+    },
+    "tr": {
+      "lyrics": "Bu an hiç geçmemeli",
+      "pov": "POV: bu gecenin bitmesini istemiyorsun",
+      "beat": "Bir daha çal"
+    },
+    "bg": {
+      "lyrics": "Този миг не бива да отминава",
+      "pov": "POV: не искаш тази вечер да свършва",
+      "beat": "Пусни я пак"
+    }
+  }
+}

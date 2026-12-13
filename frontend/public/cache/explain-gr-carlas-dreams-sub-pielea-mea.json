@@ -1,0 +1,53 @@
+{
+  "songId": "gr-carlas-dreams-sub-pielea-mea",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 62.53,
+      "end": 77.53,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 79% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "Starts on a section change + energy jumps in"
+    },
+    {
+      "rank": 2,
+      "start": 101.77,
+      "end": 116.77,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    },
+    {
+      "rank": 3,
+      "start": 71.24,
+      "end": 86.24,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 79% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 81% of the song, easy to lip-sync."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    }
+  ]
+}

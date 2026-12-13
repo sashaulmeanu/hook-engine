@@ -1,0 +1,28 @@
+{
+  "songId": "gr-alina-eremia-de-sticla",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Fragilă, dar încă în picioare",
+      "pov": "POV: zâmbești deși ești gata să te spargi",
+      "beat": "Simte fiecare cuvânt"
+    },
+    "pl": {
+      "lyrics": "Krucha, ale wciąż stoję",
+      "pov": "POV: uśmiechasz się, choć zaraz pękniesz",
+      "beat": "Poczuj każde słowo"
+    },
+    "tr": {
+      "lyrics": "Kırılgan ama hâlâ ayaktayım",
+      "pov": "POV: kırılmak üzereyken gülümsüyorsun",
+      "beat": "Her kelimeyi hisset"
+    },
+    "bg": {
+      "lyrics": "Крехка, но още стоя",
+      "pov": "POV: усмихваш се, макар да си на ръба",
+      "beat": "Почувствай всяка дума"
+    }
+  }
+}

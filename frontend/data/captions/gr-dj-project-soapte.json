@@ -1,0 +1,28 @@
+{
+  "songId": "gr-dj-project-soapte",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Tot ce nu spui se aude în liniște",
+      "pov": "POV: îi spui un secret la ureche",
+      "beat": "Dă-i play încet"
+    },
+    "pl": {
+      "lyrics": "Wszystko, czego nie mówisz, słychać w ciszy",
+      "pov": "POV: mówisz mu sekret do ucha",
+      "beat": "Włącz to cicho"
+    },
+    "tr": {
+      "lyrics": "Söylemediğin her şey sessizlikte duyulur",
+      "pov": "POV: kulağına bir sır söylüyorsun",
+      "beat": "Usulca oynat"
+    },
+    "bg": {
+      "lyrics": "Всичко неказано се чува в тишината",
+      "pov": "POV: казваш му тайна на ухото",
+      "beat": "Пусни го тихо"
+    }
+  }
+}

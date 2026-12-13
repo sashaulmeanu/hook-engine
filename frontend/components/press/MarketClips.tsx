@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { TEMPLATE_LABEL, type ClipManifest } from "@/lib/clips";
 import { MARKETS, smartPlusRows, zipName, type Market } from "@/lib/smartplus";
+import { ClipSource, EditNotes, MakeClips, type Proposal } from "@/components/press/MakeClips";
 
 export const MARKET_NAME: Record<Market, string> = { ro: "Română", pl: "Polski", tr: "Türkçe", bg: "Български" };
 
@@ -23,14 +24,21 @@ export function MarketClips({
   onMarket,
   exportRef,
   onPlayClip,
+  onClipsMade,
+  proposals,
+  defaultRank,
 }: {
   songId: string;
+  proposals?: Proposal[];
+  defaultRank?: number;
   clips: ClipsState;
   market: Market;
   onMarket: (m: Market) => void;
   exportRef: React.RefObject<HTMLAnchorElement>;
   /** Called when a clip's sound is switched on (stops the hook audio). */
   onPlayClip: () => void;
+  /** Called after on-demand clips finish rendering, to reload the manifest. */
+  onClipsMade?: () => void;
 }) {
   return (
     <section className="markets" aria-labelledby="mk-title">
@@ -46,7 +54,18 @@ export function MarketClips({
           ))}
         </div>
       </div>
-      <ClipsAndExport songId={songId} clips={clips} market={market} exportRef={exportRef} onPlayClip={onPlayClip} />
+      {clips.status === "ok" && !clips.manifest && onClipsMade ? (
+        <MakeClips songId={songId} onDone={onClipsMade} hasClips={false} proposals={proposals} defaultRank={defaultRank} />
+      ) : (
+        <>
+          {clips.status === "ok" && clips.manifest && onClipsMade && (
+            <MakeClips key={clips.manifest.generatedAt} songId={songId} onDone={onClipsMade} hasClips proposals={proposals} defaultRank={defaultRank} />
+          )}
+          {clips.status === "ok" && clips.manifest && <ClipSource manifest={clips.manifest} />}
+          <ClipsAndExport songId={songId} clips={clips} market={market} exportRef={exportRef} onPlayClip={onPlayClip} />
+          {clips.status === "ok" && clips.manifest && <EditNotes manifest={clips.manifest} />}
+        </>
+      )}
     </section>
   );
 }
@@ -131,7 +150,7 @@ function ClipsAndExport({
                     else videos.current.delete(r.src);
                   }}
                   src={r.src}
-                  poster={r.src.replace(/\.mp4$/, ".jpg")}
+                  poster={r.poster}
                   autoPlay
                   muted
                   loop

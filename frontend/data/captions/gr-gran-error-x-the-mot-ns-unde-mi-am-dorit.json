@@ -1,0 +1,28 @@
+{
+  "songId": "gr-gran-error-x-the-mot-ns-unde-mi-am-dorit",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Am ajuns exact acolo, ca în vis",
+      "pov": "POV: îți privești visul devenit realitate",
+      "beat": "Zâmbește și dansează"
+    },
+    "pl": {
+      "lyrics": "Dotarłam dokładnie tam, gdzie marzyłam",
+      "pov": "POV: patrzysz, jak twoje marzenie się spełnia",
+      "beat": "Uśmiechnij się i tańcz"
+    },
+    "tr": {
+      "lyrics": "Tam hayal ettiğim yere vardım",
+      "pov": "POV: hayalinin gerçek olduğunu görüyorsun",
+      "beat": "Gülümse ve dans et"
+    },
+    "bg": {
+      "lyrics": "Стигнах точно там, където мечтаех",
+      "pov": "POV: гледаш как мечтата ти се сбъдва",
+      "beat": "Усмихни се и танцувай"
+    }
+  }
+}

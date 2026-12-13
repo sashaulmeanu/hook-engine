@@ -1,0 +1,28 @@
+{
+  "songId": "gr-antonia-dream-about-my-face",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Știu că mă vezi și când închizi ochii",
+      "pov": "POV: fostul încă îți urmărește story-urile",
+      "beat": "Arată-le cine ești"
+    },
+    "pl": {
+      "lyrics": "Wiem, że widzisz mnie, gdy zamykasz oczy",
+      "pov": "POV: ex wciąż ogląda twoje relacje",
+      "beat": "Pokaż, kim jesteś"
+    },
+    "tr": {
+      "lyrics": "Gözlerini kapatınca bile beni görüyorsun",
+      "pov": "POV: eski sevgilin hâlâ hikayelerine bakıyor",
+      "beat": "Kim olduğunu göster"
+    },
+    "bg": {
+      "lyrics": "Знам, че ме виждаш и със затворени очи",
+      "pov": "POV: бившият още гледа сторитата ти",
+      "beat": "Покажи им коя си"
+    }
+  }
+}

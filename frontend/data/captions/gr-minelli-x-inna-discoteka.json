@@ -1,0 +1,28 @@
+{
+  "songId": "gr-minelli-x-inna-discoteka",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Lumini, bass și o noapte fără sfârșit",
+      "pov": "POV: DJ-ul pune exact piesa ta",
+      "beat": "Toată lumea pe ring"
+    },
+    "pl": {
+      "lyrics": "Światła, bas i noc bez końca",
+      "pov": "POV: DJ puszcza dokładnie twój kawałek",
+      "beat": "Wszyscy na parkiet"
+    },
+    "tr": {
+      "lyrics": "Işıklar, bas ve bitmeyen bir gece",
+      "pov": "POV: DJ tam senin şarkını çalıyor",
+      "beat": "Herkes piste"
+    },
+    "bg": {
+      "lyrics": "Светлини, бас и безкрайна нощ",
+      "pov": "POV: диджеят пуска точно твоята песен",
+      "beat": "Всички на дансинга"
+    }
+  }
+}

@@ -1,3 +1,4 @@
+import { randomUUID } from "node:crypto";
 import { NextResponse, type NextRequest } from "next/server";
 import { VOTER_COOKIE, VoteActionSchema } from "@/lib/vote";
 import { castVote, reset, reveal, setSong, snapshot } from "@/lib/voteStore";
@@ -20,8 +21,10 @@ export async function POST(req: NextRequest) {
   const a = parsed.data;
 
   if (a.action === "vote") {
-    // One vote per device: the cookie wins over the localStorage id, so clearing one isn't enough.
-    const voterId = req.cookies.get(VOTER_COOKIE)?.value ?? a.voterId;
+    if (rateLimited(clientIp(req))) return NextResponse.json({ error: "Too many votes, slow down" }, { status: 429 });
+    // One vote per device: the id is issued here (cookie), never taken from the request body, so a script
+    // can't stuff the ballot by inventing ids.
+    const voterId = req.cookies.get(VOTER_COOKIE)?.value ?? randomUUID();
     const ok = castVote(voterId, a.option);
     const res = NextResponse.json({ ...snapshot(voterId), voterId }, { status: ok ? 200 : 409 });
     res.cookies.set(VOTER_COOKIE, voterId, { maxAge: ONE_DAY, sameSite: "lax", path: "/" });
@@ -34,6 +37,25 @@ export async function POST(req: NextRequest) {
   if (a.action === "reset") reset();
   if (a.action === "setSong") setSong(a.songId, a.options);
   return NextResponse.json(snapshot());
+}
+
+// ~10 votes per 10 s per IP; more than that is a script, not a person.
+const WINDOW_MS = 10_000;
+const MAX_VOTES = 10;
+const gl = globalThis as unknown as { __voteHits?: Map<string, number[]> };
+const hits = (gl.__voteHits ??= new Map());
+
+function clientIp(req: NextRequest): string {
+  return (req.headers.get("x-forwarded-for") ?? "").split(",")[0]!.trim() || req.headers.get("x-real-ip") || req.ip || "unknown";
+}
+
+function rateLimited(ip: string): boolean {
+  const now = Date.now();
+  const recent = (hits.get(ip) ?? []).filter((t: number) => now - t < WINDOW_MS);
+  recent.push(now);
+  hits.set(ip, recent);
+  if (hits.size > 5000) hits.clear(); // bound memory
+  return recent.length > MAX_VOTES;
 }
 
 function isLocalHost(req: NextRequest): boolean {

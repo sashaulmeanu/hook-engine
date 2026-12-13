@@ -1,0 +1,49 @@
+{
+  "songId": "gr-manuel-riva-x-olivia-addams-lalele",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 35.25,
+      "end": 50.25,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 95% of the song."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 57% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "First time the hook arrives + one of the loudest parts"
+    },
+    {
+      "rank": 2,
+      "start": 53.24,
+      "end": 68.24,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 3,
+      "start": 43.24,
+      "end": 58.24,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 78% of the song."
+        }
+      ],
+      "summary": "One of the loudest parts"
+    }
+  ]
+}

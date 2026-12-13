@@ -1,0 +1,45 @@
+{
+  "songId": "gr-ursaru-x-tzanca-uraganu-eu-plec-cu-ea",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 28.79,
+      "end": 43.79,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 70% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 82% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 39.24,
+      "end": 54.24,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 3,
+      "start": 70.5,
+      "end": 85.5,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 87% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Voice-forward"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "songId": "gr-inna-x-florianrus-7-dias",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 38.68,
+      "end": 53.68,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    },
+    {
+      "rank": 2,
+      "start": 27.26,
+      "end": 42.26,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 66% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "Starts on a section change + energy jumps in"
+    },
+    {
+      "rank": 3,
+      "start": 77.93,
+      "end": 92.93,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    }
+  ]
+}

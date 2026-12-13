@@ -1,0 +1,28 @@
+{
+  "songId": "gr-ami-feat-tata-vlad-enigma",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Ești un mister pe care vreau să-l dezleg",
+      "pov": "POV: nu știi niciodată ce gândește",
+      "beat": "Intră în joc"
+    },
+    "pl": {
+      "lyrics": "Jesteś tajemnicą, którą chcę rozwikłać",
+      "pov": "POV: nigdy nie wiesz, co on myśli",
+      "beat": "Wejdź do gry"
+    },
+    "tr": {
+      "lyrics": "Çözmek istediğim bir sırsın",
+      "pov": "POV: ne düşündüğünü asla bilemiyorsun",
+      "beat": "Oyuna gir"
+    },
+    "bg": {
+      "lyrics": "Ти си тайна, която искам да разгадая",
+      "pov": "POV: никога не знаеш какво мисли",
+      "beat": "Влез в играта"
+    }
+  }
+}

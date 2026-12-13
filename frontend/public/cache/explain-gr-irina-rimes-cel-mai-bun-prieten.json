@@ -1,0 +1,53 @@
+{
+  "songId": "gr-irina-rimes-cel-mai-bun-prieten",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 42.4,
+      "end": 57.4,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 72% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 83% of the song, easy to lip-sync."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 157% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 76.7,
+      "end": 91.7,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 3,
+      "start": 57.42,
+      "end": 72.42,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 94% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 80% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    }
+  ]
+}

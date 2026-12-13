@@ -1,0 +1,28 @@
+{
+  "songId": "gr-florianrus-incet",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:21:42Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Fără grabă, doar noi doi și clipa asta",
+      "pov": "POV: dansați lipiți în bucătărie la miezul nopții",
+      "beat": "Dansează lipit de ea"
+    },
+    "pl": {
+      "lyrics": "Bez pośpiechu, tylko my i ta chwila",
+      "pov": "POV: tańczycie przytuleni w kuchni o północy",
+      "beat": "Tańcz blisko niej"
+    },
+    "tr": {
+      "lyrics": "Acele yok, sadece ikimiz ve bu an",
+      "pov": "POV: gece yarısı mutfakta sarılıp dans ediyorsunuz",
+      "beat": "Ona sarılıp dans et"
+    },
+    "bg": {
+      "lyrics": "Без бързане, само ние двамата и този миг",
+      "pov": "POV: танцувате прегърнати в кухнята в полунощ",
+      "beat": "Танцувай прегърнат с нея"
+    }
+  }
+}

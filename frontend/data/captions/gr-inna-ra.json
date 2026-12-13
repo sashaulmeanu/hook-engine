@@ -1,0 +1,28 @@
+{
+  "songId": "gr-inna-ra",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Energie pură, de la apus la răsărit",
+      "pov": "POV: festival, praf și mâinile sus",
+      "beat": "Sari pe ritm"
+    },
+    "pl": {
+      "lyrics": "Czysta energia od zmierzchu do świtu",
+      "pov": "POV: festiwal, kurz i ręce w górze",
+      "beat": "Skacz w rytm"
+    },
+    "tr": {
+      "lyrics": "Gün batımından şafağa saf enerji",
+      "pov": "POV: festival, toz ve eller havada",
+      "beat": "Ritimle zıpla"
+    },
+    "bg": {
+      "lyrics": "Чиста енергия от залез до изгрев",
+      "pov": "POV: фестивал, прах и ръце във въздуха",
+      "beat": "Скачай в ритъм"
+    }
+  }
+}

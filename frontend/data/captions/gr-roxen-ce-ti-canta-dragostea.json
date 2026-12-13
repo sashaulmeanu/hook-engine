@@ -1,0 +1,28 @@
+{
+  "songId": "gr-roxen-ce-ti-canta-dragostea",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Inima știe melodia pe de rost",
+      "pov": "POV: v-ați îndrăgostit pe aceeași piesă",
+      "beat": "Fredonează refrenul"
+    },
+    "pl": {
+      "lyrics": "Serce zna tę melodię na pamięć",
+      "pov": "POV: zakochaliście się przy tej samej piosence",
+      "beat": "Zanuć refren"
+    },
+    "tr": {
+      "lyrics": "Kalp bu melodiyi ezbere biliyor",
+      "pov": "POV: aynı şarkıda âşık oldunuz",
+      "beat": "Nakaratı mırıldan"
+    },
+    "bg": {
+      "lyrics": "Сърцето знае мелодията наизуст",
+      "pov": "POV: влюбихте се на една и съща песен",
+      "beat": "Затананикай припева"
+    }
+  }
+}

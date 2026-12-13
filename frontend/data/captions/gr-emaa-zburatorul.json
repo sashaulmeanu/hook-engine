@@ -1,0 +1,28 @@
+{
+  "songId": "gr-emaa-zburatorul",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Vine noaptea și-mi fură somnul",
+      "pov": "POV: te gândești la el până dimineața",
+      "beat": "Plutește pe ritm"
+    },
+    "pl": {
+      "lyrics": "Przychodzi nocą i kradnie mi sen",
+      "pov": "POV: myślisz o nim aż do rana",
+      "beat": "Płyń z rytmem"
+    },
+    "tr": {
+      "lyrics": "Gece gelir ve uykumu çalar",
+      "pov": "POV: sabaha kadar onu düşünüyorsun",
+      "beat": "Ritimle süzül"
+    },
+    "bg": {
+      "lyrics": "Идва нощем и краде съня ми",
+      "pov": "POV: мислиш за него до сутринта",
+      "beat": "Носи се по ритъма"
+    }
+  }
+}

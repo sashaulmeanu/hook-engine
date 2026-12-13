@@ -1,0 +1,28 @@
+{
+  "songId": "gr-emaa-n-fiecare-sear",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Același dor, la aceeași oră",
+      "pov": "POV: te uiți la telefon înainte de somn",
+      "beat": "Pune-o pe repeat"
+    },
+    "pl": {
+      "lyrics": "Ta sama tęsknota o tej samej godzinie",
+      "pov": "POV: zerkasz na telefon przed snem",
+      "beat": "Puść to w kółko"
+    },
+    "tr": {
+      "lyrics": "Aynı özlem, aynı saatte",
+      "pov": "POV: uyumadan önce telefona bakıyorsun",
+      "beat": "Tekrar tekrar çal"
+    },
+    "bg": {
+      "lyrics": "Същата тъга, в същия час",
+      "pov": "POV: гледаш телефона преди сън",
+      "beat": "Пусни го отново и отново"
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "songId": "gr-dj-project-feat-ami-4-camere",
+  "markets": [
+    {
+      "code": "RO",
+      "name": "Romania",
+      "language": "ro",
+      "scriptLabel": "Romanian",
+      "fanVideos": 1,
+      "fanViews": 120,
+      "formats": [],
+      "topVideos": [
+        {
+          "title": "Dj Project vs. Dj Project ft. Ami - Șoapte în 4 camere [Mashup]",
+          "channel": "Music Conflicts",
+          "views": 120,
+          "duration": 141,
+          "url": "https://www.youtube.com/watch?v=3PenNE5pG-0"
+        }
+      ],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Romania yet; fans elsewhere mostly post live / reaction clips",
+        "captionLanguage": "ro",
+        "hashtags": [
+          "#4camere",
+          "#djproject"
+        ]
+      }
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "language": "pl",
+      "scriptLabel": "Polish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Poland yet; fans elsewhere mostly post live / reaction clips",
+        "captionLanguage": "pl",
+        "hashtags": [
+          "#4camere",
+          "#djproject"
+        ]
+      }
+    },
+    {
+      "code": "TR",
+      "name": "Turkey",
+      "language": "tr",
+      "scriptLabel": "Turkish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Turkey yet; fans elsewhere mostly post live / reaction clips",
+        "captionLanguage": "tr",
+        "hashtags": [
+          "#4camere",
+          "#djproject"
+        ]
+      }
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "language": "bg",
+      "scriptLabel": "Cyrillic (BG / RU / UA)",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Bulgaria yet; fans elsewhere mostly post live / reaction clips",
+        "captionLanguage": "bg",
+        "hashtags": [
+          "#4camere",
+          "#djproject"
+        ]
+      }
+    }
+  ],
+  "global": {
+    "fanVideos": 8,
+    "fanViews": 134885,
+    "formats": [
+      {
+        "format": "live / reaction",
+        "views": 124361
+      },
+      {
+        "format": "cover",
+        "views": 6193
+      },
+      {
+        "format": "dance",
+        "views": 2896
+      }
+    ],
+    "topVideos": [
+      {
+        "title": "DJ PROJECT feat. AMI - 4 Camere ⚡️ Live Session x GlobalREC.",
+        "channel": "Global Records",
+        "views": 124361,
+        "duration": 187,
+        "url": "https://www.youtube.com/watch?v=lOKwXP3fmZM"
+      },
+      {
+        "title": "DJ PROJECT feat. AMI - 4 Camere (cover-Teodora)",
+        "channel": "Teodora Simionca",
+        "views": 3297,
+        "duration": 81,
+        "url": "https://www.youtube.com/watch?v=qIBGLsisz_o"
+      },
+      {
+        "title": "DJ Project feat. Ami - 4 camere (speed up)",
+        "channel": "hikari ",
+        "views": 3282,
+        "duration": 140,
+        "url": "https://www.youtube.com/watch?v=kzvaCXqhJBE"
+      }
+    ]
+  },
+  "unattributed": 7,
+  "note": "Market = letters in the fan video's title; Cyrillic covers BG, RU and UA."
+}

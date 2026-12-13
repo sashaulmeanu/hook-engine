@@ -1,0 +1,28 @@
+{
+  "songId": "gr-florianrus-x-holy-molly-at-tea-inimi",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:21:42Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Am iubit mult, dar doar una a rămas",
+      "pov": "POV: toți te-au plăcut, tu o vrei doar pe ea",
+      "beat": "Dă-i play și simte"
+    },
+    "pl": {
+      "lyrics": "Kochałem wiele, ale została tylko jedna",
+      "pov": "POV: wszyscy cię lubią, a ty chcesz tylko jej",
+      "beat": "Włącz i poczuj"
+    },
+    "tr": {
+      "lyrics": "Çok sevdim ama sadece biri kaldı",
+      "pov": "POV: herkes seni beğendi, sen sadece onu istiyorsun",
+      "beat": "Oynat ve hisset"
+    },
+    "bg": {
+      "lyrics": "Обичал съм много, но остана само една",
+      "pov": "POV: всички те харесват, а ти искаш само нея",
+      "beat": "Пусни и почувствай"
+    }
+  }
+}

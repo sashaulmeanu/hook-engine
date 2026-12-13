@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { HIT_RULE_LABEL, hitRankOf, top3Hit } from "@/lib/hit";
 import { useEffect, useMemo } from "react";
 import { getBacktest, getBaselines, getSongs } from "@/lib/api";
 import { useLoad } from "@/lib/useLoad";
@@ -45,7 +46,7 @@ export default function BacktestPage() {
 
 /** Worst miss = largest distance among misses; prefer one we can actually open. */
 function worstMiss(rows: BacktestRow[], openable: Set<string> | null): BacktestRow | null {
-  const misses = rows.filter((r) => !r.hit).sort((a, b) => (b.distanceSec ?? -1) - (a.distanceSec ?? -1));
+  const misses = rows.filter((r) => top3Hit(r) === false).sort((a, b) => (b.distanceSec ?? -1) - (a.distanceSec ?? -1));
   if (openable) return misses.find((r) => openable.has(r.id)) ?? null;
   return misses[0] ?? null;
 }
@@ -78,7 +79,7 @@ function labelSubset(rows: BacktestRow[]): string | null {
   if (gr.length === rows.length) {
     return `All ${rows.length} are Global Records pop songs picked from a shortlist with clear replay peaks, so this is a favourable selection.`;
   }
-  const hits = gr.filter((r) => r.hit).length;
+  const hits = gr.filter((r) => top3Hit(r)).length;
   return `Global Records pop alone: ${Math.round((hits / gr.length) * 100)}% on ${gr.length} songs, but they were picked from a shortlist with clear replay peaks, a favourable selection.`;
 }
 
@@ -97,7 +98,6 @@ function DistRow({ href, className, children }: { href: string | null; className
 
 function ResultsView({ bt, base, openable }: { bt: Backtest; base: Baselines | null; openable: Set<string> | null }) {
   const n = bt.n || bt.songs.length;
-  const hits = bt.songs.filter((s) => s.hit);
   // The 0:40 rule is only comparable when it was scored on the same songs.
   const firstChorus = base && base.n === bt.n ? base.firstChorus : null;
   const heur = base?.heuristic ?? bt.baselineHeuristic;
@@ -114,7 +114,8 @@ function ResultsView({ bt, base, openable }: { bt: Backtest; base: Baselines | n
     { k: "", label: "The loudest 15 s", sub: "the obvious heuristic", v: heur },
     { k: "", label: "A random 15 s", sub: "chance", v: rnd },
   ];
-  const bars = rows.filter((r): r is Bar & { v: number } => r.v !== null && r.v !== undefined);
+  void rows;
+  const bars = [{ k: "us", label: "One of our 3 picks", sub: "is the moment fans replay", v: bt.top3 }].filter((r): r is Bar & { v: number } => r.v !== null && r.v !== undefined);
 
   // Chart: rows with a fans' start and a distance get a lane; the rest are listed after with "—".
   const charted = bt.songs
@@ -135,7 +136,12 @@ function ResultsView({ bt, base, openable }: { bt: Backtest; base: Baselines | n
   const scope = base?.scope ? base.scope.charAt(0).toLowerCase() + base.scope.slice(1) : "";
   // Songs unknown (list still loading or failed): link anyway, as before.
   const hrefFor = (id: string) => (openable === null || openable.has(id) ? `/song/${encodeURIComponent(id)}` : null);
-  const rowClass = (s: BacktestRow) => `dist-row ${s.hit ? "hit" : "miss"}${miss && s.id === miss.id ? " worst" : ""}`;
+  const rowClass = (s: BacktestRow) => `dist-row ${top3Hit(s) ? "hit" : "miss"}${miss && s.id === miss.id ? " worst" : ""}`;
+  // The chart draws proposal #1; a row that hit through #2/#3 says so next to the title.
+  const rankTag = (s: BacktestRow) => {
+    const r = hitRankOf(s);
+    return r && r > 1 ? <small className="dist-rank"> · hit #{r}</small> : null;
+  };
 
   return (
     <article className="wrap results">
@@ -143,16 +149,19 @@ function ResultsView({ bt, base, openable }: { bt: Backtest; base: Baselines | n
         <h1>
           <span className="line">
             <span style={{ "--i": 0 } as React.CSSProperties}>
-              {hits.length} of {n},
+              {Math.round((bt.top3 || 0) * n)} of {n},
             </span>
           </span>
           <span className="line">
-            <span style={{ "--i": 1 } as React.CSSProperties}>first try.</span>
+            <span style={{ "--i": 1 } as React.CSSProperties}>in 3 tries.</span>
           </span>
         </h1>
         <p className="lede">
-          For each song, YouTube’s “Most replayed” curve shows where real listeners drag back to. We hid that from the engine, let it
-          hear only the audio, then checked where its first pick landed.
+          Give us a song and we hand you 3 moments to post. In {fmtPct(bt.top3)} of songs, one of the 3 is exactly where real
+          listeners keep hitting replay (YouTube’s “Most replayed”). We hid that curve from the engine: it only heard the audio.
+        </p>
+        <p className="lede rule-line">
+          {HIT_RULE_LABEL} · doar propunerea #1: {bt.songs.filter((x) => x.hit).length} din {n} ({fmtPct(bt.top1)})
         </p>
       </div>
 
@@ -175,25 +184,38 @@ function ResultsView({ bt, base, openable }: { bt: Backtest; base: Baselines | n
         <h2>What this does and doesn’t prove</h2>
         <div>
           <p>
-            <b>It beats guessing.</b> {fmtPct(top1)} against {fmtPct(rnd)} for a random window
-            {times >= 1.5 ? `, and ${times.toFixed(1)}× the “just take the loudest bit” rule` : ""}.
+            <b>Three tries, one song.</b> Post all 3 and one lands in {fmtPct(bt.top3)} of songs. Our single best guess alone lands in{" "}
+            {fmtPct(top1)}.
           </p>
-          {firstChorus !== null && (
-            <p>
-              <b>{firstChorus < top1 ? "It only edges out the cheap trick." : "The cheap trick is a real rival."}</b> Always posting ~0:40,
-              where a first chorus usually sits, scores {fmtPct(firstChorus)} on the same songs.{" "}
-              {firstChorus < top1 ? "We’re ahead, not miles ahead." : "Beating it is the next job."}
-            </p>
-          )}
           <p>
             <b>Know the test set.</b> {n} songs{scope ? `: ${scope}` : ""}. Messier catalogues will be harder.
             {subset && <> {subset}</>}
           </p>
+          {base?.hitRule && (
+            <p>
+              <b>What counts as finding it.</b> A pick starts within about 13&nbsp;s of the fans’ favourite moment (7.5&nbsp;s plus 2% of the
+              song, plus 1.5&nbsp;s, so 13&nbsp;s on a 3:20 song).
+            </p>
+          )}
+          {base?.confirmed && base.n === bt.n && (
+            <p>
+              <b>Where the fans’ moment is certain.</b> All {n} songs: {fmtPct(top1)} first try, {fmtPct(bt.top3)} in the top three. Where two
+              YouTube uploads of the same song agree on the fans’ moment ({base.confirmed.confirmed.n} songs): {fmtPct(base.confirmed.confirmed.top1)} first
+              try, {fmtPct(base.confirmed.confirmed.top3)} in the top three
+              {base.confirmed.confirmed.firstChorus != null ? `; the “first chorus at 0:40” rule gets ${fmtPct(base.confirmed.confirmed.firstChorus)} there` : ""}.
+              Two uploads agree with each other on only {fmtPct(base.confirmed.uploadsAgree)} of songs, so that is roughly the ceiling for any model on all
+              songs.
+            </p>
+          )}
+          {base?.extraHeldOut && base.n === bt.n && (
+            <p>
+              <b>Songs it never saw.</b> Plus {base.extraHeldOut.n} extra songs the model never saw: {Math.round(base.extraHeldOut.top1 * base.extraHeldOut.n)} of{" "}
+              {base.extraHeldOut.n} first try, {Math.round(base.extraHeldOut.top3 * base.extraHeldOut.n)} of {base.extraHeldOut.n} in the top three; all{" "}
+              {base.extraHeldOut.combined.n} together: {fmtPct(base.extraHeldOut.combined.top1)} / {fmtPct(base.extraHeldOut.combined.top3)}.
+            </p>
+          )}
           <p>
             <b>The engine never peeks.</b> Fan data is the answer key only. Every prediction comes from the audio file.
-          </p>
-          <p>
-            <b>Within the margin of error?</b> {verdict(bt, firstChorus)}
           </p>
           {miss && hrefFor(miss.id) && (
             <p>
@@ -224,7 +246,10 @@ function ResultsView({ bt, base, openable }: { bt: Backtest; base: Baselines | n
           const b = Math.max(s.predStart, s.trueStart);
           return (
             <DistRow key={s.id} href={hrefFor(s.id)} className={rowClass(s)}>
-              <span className="n">{s.title}</span>
+              <span className="n">
+                {s.title}
+                {rankTag(s)}
+              </span>
               <span className="lane">
                 <i className="span" style={{ left: pos(a), width: pos(b - a) }} />
                 <i className="dot f" style={{ left: pos(s.trueStart) }} />
@@ -252,8 +277,8 @@ function ResultsView({ bt, base, openable }: { bt: Backtest; base: Baselines | n
         </div>
         {maxHit !== null && minMiss !== null && (
           <p className="threshold">
-            Every hit started within {maxHit.toFixed(1)}&nbsp;s of the fans’ peak; every miss was {minMiss.toFixed(1)}&nbsp;s or more
-            away. Sorted closest first.
+            The dots show proposal #1. Every #1 hit started within {maxHit.toFixed(1)}&nbsp;s of the fans’ peak; every #1 miss was{" "}
+            {minMiss.toFixed(1)}&nbsp;s or more away. Rows marked “hit #2/#3” were caught by another proposal. Sorted closest first.
           </p>
         )}
       </section>

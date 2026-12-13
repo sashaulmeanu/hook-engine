@@ -1,0 +1,28 @@
+{
+  "songId": "gr-erika-isac-yo",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T22:51:07.926821Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul care te face să zâmbești",
+      "pov": "POV: intri și toată lumea se uită",
+      "beat": "Dă-i play și dansează"
+    },
+    "pl": {
+      "lyrics": "Refren, który wywołuje uśmiech",
+      "pov": "POV: wchodzisz i wszyscy patrzą",
+      "beat": "Włącz i tańcz"
+    },
+    "tr": {
+      "lyrics": "Seni gülümseten nakarat",
+      "pov": "POV: içeri giriyorsun, herkes bakıyor",
+      "beat": "Aç ve dans et"
+    },
+    "bg": {
+      "lyrics": "Припевът, който те кара да се усмихваш",
+      "pov": "POV: влизаш и всички гледат",
+      "beat": "Пусни и танцувай"
+    }
+  }
+}

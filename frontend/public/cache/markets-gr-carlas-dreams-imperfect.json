@@ -1,0 +1,167 @@
+{
+  "songId": "gr-carlas-dreams-imperfect",
+  "markets": [
+    {
+      "code": "RO",
+      "name": "Romania",
+      "language": "ro",
+      "scriptLabel": "Romanian",
+      "fanVideos": 6,
+      "fanViews": 314146,
+      "formats": [
+        {
+          "format": "live / reaction",
+          "views": 311860
+        },
+        {
+          "format": "cover",
+          "views": 821
+        },
+        {
+          "format": "dance",
+          "views": 804
+        }
+      ],
+      "topVideos": [
+        {
+          "title": "Carla's Dreams - ”Imperfect”. Vezi interpretarea lui Raul Eregep din a doua gală live X Factor!",
+          "channel": "The X Factor Romania",
+          "views": 310965,
+          "duration": 145,
+          "url": "https://www.youtube.com/watch?v=jLQzOi7fZQQ"
+        },
+        {
+          "title": "Carla's Dreams - Imperfect. Vezi aici cum cântă Lexy Shine, la X Factor!",
+          "channel": "Antena 1",
+          "views": 895,
+          "duration": 72,
+          "url": "https://www.youtube.com/watch?v=-rBLinTWk34"
+        },
+        {
+          "title": "Carla's Dreams - Imperfect COVER ( Repetiții)",
+          "channel": "Ion Midrigan",
+          "views": 821,
+          "duration": 210,
+          "url": "https://www.youtube.com/watch?v=lJcDwBFdW6M"
+        }
+      ],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "fans in Romania mostly post live / reaction clips",
+        "captionLanguage": "ro",
+        "hashtags": [
+          "#imperfect",
+          "#carlasdreams"
+        ]
+      }
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "language": "pl",
+      "scriptLabel": "Polish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Poland yet; fans elsewhere mostly post cover clips",
+        "captionLanguage": "pl",
+        "hashtags": [
+          "#imperfect",
+          "#carlasdreams"
+        ]
+      }
+    },
+    {
+      "code": "TR",
+      "name": "Turkey",
+      "language": "tr",
+      "scriptLabel": "Turkish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Turkey yet; fans elsewhere mostly post cover clips",
+        "captionLanguage": "tr",
+        "hashtags": [
+          "#imperfect",
+          "#carlasdreams"
+        ]
+      }
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "language": "bg",
+      "scriptLabel": "Cyrillic (BG / RU / UA)",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Bulgaria yet; fans elsewhere mostly post cover clips",
+        "captionLanguage": "bg",
+        "hashtags": [
+          "#imperfect",
+          "#carlasdreams"
+        ]
+      }
+    }
+  ],
+  "global": {
+    "fanVideos": 29,
+    "fanViews": 1229059,
+    "formats": [
+      {
+        "format": "cover",
+        "views": 693537
+      },
+      {
+        "format": "live / reaction",
+        "views": 314176
+      },
+      {
+        "format": "dance",
+        "views": 1067
+      },
+      {
+        "format": "challenge",
+        "views": 133
+      },
+      {
+        "format": "lip-sync / edit",
+        "views": 101
+      }
+    ],
+    "topVideos": [
+      {
+        "title": "Carla's Dreams - Imperfect (Cover by Roxanna)",
+        "channel": "Roxelle",
+        "views": 475748,
+        "duration": 160,
+        "url": "https://www.youtube.com/watch?v=eg7I8Yl-LE0"
+      },
+      {
+        "title": "Carla's Dreams - ”Imperfect”. Vezi interpretarea lui Raul Eregep din a doua gală live X Factor!",
+        "channel": "The X Factor Romania",
+        "views": 310965,
+        "duration": 145,
+        "url": "https://www.youtube.com/watch?v=jLQzOi7fZQQ"
+      },
+      {
+        "title": "Carla's Dreams - Imperfect (Ka®aokeHD by Snooker6767)",
+        "channel": "Iulian Munteanu",
+        "views": 114669,
+        "duration": 216,
+        "url": "https://www.youtube.com/watch?v=IhqjeH47JQ4"
+      }
+    ]
+  },
+  "unattributed": 23,
+  "note": "Market = letters in the fan video's title; Cyrillic covers BG, RU and UA."
+}

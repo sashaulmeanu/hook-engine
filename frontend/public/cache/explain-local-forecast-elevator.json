@@ -1,0 +1,57 @@
+{
+  "songId": "local-forecast-elevator",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 34.83,
+      "end": 49.83,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 81% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 77% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 78% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    },
+    {
+      "rank": 2,
+      "start": 59.33,
+      "end": 74.33,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    },
+    {
+      "rank": 3,
+      "start": 43.77,
+      "end": 58.77,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 90% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 92% of the song, easy to lip-sync."
+        },
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        }
+      ],
+      "summary": "One of the loudest parts + voice-forward"
+    }
+  ]
+}

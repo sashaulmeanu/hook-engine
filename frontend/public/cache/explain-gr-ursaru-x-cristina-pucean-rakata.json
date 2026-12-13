@@ -1,0 +1,49 @@
+{
+  "songId": "gr-ursaru-x-cristina-pucean-rakata",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 44.84,
+      "end": 59.84,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    },
+    {
+      "rank": 2,
+      "start": 35.18,
+      "end": 50.18,
+      "reasons": [
+        {
+          "key": "lift",
+          "text": "The energy jumps 49% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "Energy jumps in"
+    },
+    {
+      "rank": 3,
+      "start": 77.74,
+      "end": 92.74,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 81% of it)."
+        },
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "It comes back later + has the loudest bar"
+    }
+  ]
+}

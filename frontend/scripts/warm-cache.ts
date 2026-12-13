@@ -4,12 +4,15 @@
 //   npm run warm-cache -- --api http://10.0.0.5:8000    first pull REAL data from the backend into public/cache
 //   npm run warm-cache -- --song sample-04              choose the demo song (default: first HIT with a replay curve)
 //   npm run warm-cache -- --url http://localhost:3000   also load every demo step over HTTP, twice; pass = each step < 1 s
+//   npm run warm-cache -- --extras http://localhost:8000  only add what the demo additions need to the existing cache:
+//                                                       "why this hook" explanations + the 0:40 "usual pick" audio
 //
 // Exit code 1 when something the demo needs is missing or slow.
 import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { BacktestSchema, BaselinesSchema, MarketsSchema, SongDetailSchema, SongListSchema, UgcSchema, type SongDetail } from "../lib/types.ts";
+import { BacktestSchema, BaselinesSchema, ExplainSchema, MarketsSchema, SongDetailSchema, SongListSchema, UgcSchema, type SongDetail } from "../lib/types.ts";
+import { humanPick } from "../lib/hit.ts";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const PUB = path.join(ROOT, "public");
@@ -52,6 +55,8 @@ async function get(url: string, ms = 10_000): Promise<Response> {
 function windowsOf(s: SongDetail): { start: number; end: number }[] {
   const w = s.candidates.map((c) => ({ start: c.start, end: c.end }));
   if (s.replayPeak) w.push({ start: s.replayPeak.start, end: s.replayPeak.end });
+  const h = humanPick(s); // "the usual pick" button on the report
+  if (!w.some((x) => Math.abs(x.start - h.start) < 0.01 && Math.abs(x.end - h.end) < 0.01)) w.push(h);
   return w;
 }
 
@@ -75,6 +80,7 @@ async function pull(api: string): Promise<void> {
       writeFileSync(path.join(AUDIO, name), Buffer.from(await res.arrayBuffer()));
       index[audioKey(s.id, w.start, w.end)] = name;
     }
+    await pullExplain(base, s.id);
     // Fan videos (YouTube metadata only). Optional: an older backend without /ugc just leaves them out.
     let fans = "";
     try {
@@ -117,6 +123,50 @@ async function pull(api: string): Promise<void> {
     pulledAt: new Date().toISOString(),
   });
   console.log(`  ✓ ${list.length} songs + backtest (${backtest.n} songs) saved. Cache is now REAL data.`);
+}
+
+/** "Why this hook" for one song. Optional: an older backend without /explain just leaves it out. */
+async function pullExplain(base: string, id: string): Promise<boolean> {
+  try {
+    const ex = ExplainSchema.parse(await (await get(`${base}/songs/${encodeURIComponent(id)}/explain`, 30_000)).json());
+    writeJson(path.join(CACHE, `explain-${id}.json`), ex);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+/** --extras: top up the existing cache (no re-pull): explanations + any audio window not cut yet. */
+async function pullExtras(api: string): Promise<void> {
+  const base = api.replace(/\/+$/, "");
+  console.log(`\nAdding explanations and the 0:40 audio from ${base}`);
+  const list = SongListSchema.parse(readJson<unknown>(path.join(CACHE, "songs.json"), []));
+  const meta = readJson<Meta>(path.join(CACHE, "meta.json"), {});
+  const index = readJson<Record<string, string>>(path.join(AUDIO, "index.json"), {});
+  let explained = 0;
+  let cut = 0;
+  for (const s of list) {
+    if (meta.imported?.[s.id]) continue; // imported tracks are not on the backend
+    const d = SongDetailSchema.safeParse(readJson<unknown>(path.join(CACHE, `song-${s.id}.json`), null));
+    if (!d.success) continue;
+    if (await pullExplain(base, s.id)) explained++;
+    for (const w of windowsOf(d.data)) {
+      const key = audioKey(s.id, w.start, w.end);
+      if (index[key] && nonEmpty(path.join(AUDIO, index[key]!))) continue;
+      try {
+        const q = new URLSearchParams({ start: String(w.start), end: String(w.end) });
+        const res = await get(`${base}/audio/${encodeURIComponent(s.id)}/window?${q}`, 30_000);
+        const name = `${s.id.replace(/[^\w-]/g, "_")}_${Math.round(w.start * 100)}-${Math.round(w.end * 100)}.mp3`;
+        writeFileSync(path.join(AUDIO, name), Buffer.from(await res.arrayBuffer()));
+        index[key] = name;
+        cut++;
+      } catch (e) {
+        console.log(`  ! ${s.id} ${w.start}-${w.end}: ${e instanceof Error ? e.message : e}`);
+      }
+    }
+  }
+  writeJson(path.join(AUDIO, "index.json"), index);
+  console.log(`  ✓ ${explained} explanations, ${cut} new audio windows`);
 }
 
 // ---------------------------------------------------------------- check files
@@ -238,6 +288,8 @@ async function main(): Promise<void> {
   const wanted = val("song");
 
   if (api) await pull(api);
+  const extras = val("extras");
+  if (extras) await pullExtras(extras);
   const { songs } = checkFiles();
   const demo = pickDemoSong(songs, wanted);
   if (!demo) {

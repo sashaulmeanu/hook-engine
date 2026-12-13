@@ -32,7 +32,7 @@ export async function GET(req: Request) {
     const videos = await Promise.all(
       rows.map(async (r) => {
         const file = path.join(PUBLIC, path.normalize(r.src).replace(/^([/\\])+/, ""));
-        if (!file.startsWith(path.join(PUBLIC, "clips"))) throw new Error("bad clip path");
+        if (!file.startsWith(path.join(PUBLIC, "clips") + path.sep)) throw new Error("bad clip path");
         return { name: r.clip_file, data: await readFile(file) };
       })
     );

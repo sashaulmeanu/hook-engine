@@ -1,0 +1,25 @@
+{
+  "songId": "gr-roxen-ce-ti-canta-dragostea",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T18:09:14Z",
+  "items": [
+    {
+      "videoId": "FB0xV0NGq24",
+      "title": "Roxen - Ce-ti Canta Dragostea (Cover) So & Ade Ep.1",
+      "channel": "Adelin Simion",
+      "views": 2855,
+      "duration": 52,
+      "url": "https://www.youtube.com/watch?v=FB0xV0NGq24"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 2855
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "songId": "gr-irina-rimes-bolnavi-amandoi",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Ne doare la fel, dar niciunul nu cedează",
+      "pov": "POV: vă evitați, dar vă căutați din priviri",
+      "beat": "Simte versurile"
+    },
+    "pl": {
+      "lyrics": "Boli nas tak samo, ale nikt nie ustępuje",
+      "pov": "POV: unikacie się, ale szukacie się wzrokiem",
+      "beat": "Poczuj te słowa"
+    },
+    "tr": {
+      "lyrics": "Aynı acı, ama kimse pes etmiyor",
+      "pov": "POV: kaçıyorsunuz ama gözleriniz arıyor",
+      "beat": "Sözleri hisset"
+    },
+    "bg": {
+      "lyrics": "Боли ни еднакво, но никой не отстъпва",
+      "pov": "POV: избягвате се, но се търсите с поглед",
+      "beat": "Почувствай думите"
+    }
+  }
+}

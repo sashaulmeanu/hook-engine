@@ -1,0 +1,61 @@
+{
+  "songId": "gr-irina-rimes-bolnavi-amandoi",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 54.66,
+      "end": 69.66,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 75% of it)."
+        },
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "It comes back later + has the loudest bar"
+    },
+    {
+      "rank": 2,
+      "start": 46.44,
+      "end": 61.44,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 27% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "Starts on a section change + energy jumps in"
+    },
+    {
+      "rank": 3,
+      "start": 62.86,
+      "end": 77.86,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 100% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 77% of the song."
+        },
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    }
+  ]
+}

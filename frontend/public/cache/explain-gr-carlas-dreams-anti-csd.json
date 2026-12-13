@@ -1,0 +1,53 @@
+{
+  "songId": "gr-carlas-dreams-anti-csd",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 38.62,
+      "end": 53.62,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 75% of it)."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "It comes back later + starts on a section change"
+    },
+    {
+      "rank": 2,
+      "start": 56.75,
+      "end": 71.75,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 99% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 94% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "One of the loudest parts + voice-forward"
+    },
+    {
+      "rank": 3,
+      "start": 48.37,
+      "end": 63.37,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 93% of the song, easy to lip-sync."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 82% of the song."
+        }
+      ],
+      "summary": "Voice-forward + one of the loudest parts"
+    }
+  ]
+}

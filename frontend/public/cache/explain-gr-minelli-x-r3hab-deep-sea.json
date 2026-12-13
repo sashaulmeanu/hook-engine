@@ -1,0 +1,49 @@
+{
+  "songId": "gr-minelli-x-r3hab-deep-sea",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 37.9,
+      "end": 52.9,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 72% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 100% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 30.02,
+      "end": 45.02,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 82% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Voice-forward"
+    },
+    {
+      "rank": 3,
+      "start": 49.71,
+      "end": 64.71,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        }
+      ],
+      "summary": "First time the hook arrives + has the loudest bar"
+    }
+  ]
+}

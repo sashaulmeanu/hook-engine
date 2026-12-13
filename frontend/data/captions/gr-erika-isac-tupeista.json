@@ -1,0 +1,28 @@
+{
+  "songId": "gr-erika-isac-tupeista",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Am curaj cât pentru amândoi",
+      "pov": "POV: tu faci primul pas",
+      "beat": "Arată-le cum se face"
+    },
+    "pl": {
+      "lyrics": "Mam odwagi za nas dwoje",
+      "pov": "POV: to ty robisz pierwszy krok",
+      "beat": "Pokaż im, jak to się robi"
+    },
+    "tr": {
+      "lyrics": "İkimize yetecek kadar cesaretim var",
+      "pov": "POV: ilk adımı sen atıyorsun",
+      "beat": "Nasıl yapıldığını göster"
+    },
+    "bg": {
+      "lyrics": "Имам смелост за двама",
+      "pov": "POV: ти правиш първата крачка",
+      "beat": "Покажи им как се прави"
+    }
+  }
+}

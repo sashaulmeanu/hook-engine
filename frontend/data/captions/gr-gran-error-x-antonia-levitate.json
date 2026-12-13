@@ -1,0 +1,28 @@
+{
+  "songId": "gr-gran-error-x-antonia-levitate",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Când ești aproape, nu mai ating pământul",
+      "pov": "POV: te-ai îndrăgostit și plutești",
+      "beat": "Ridică-te pe beat"
+    },
+    "pl": {
+      "lyrics": "Gdy jesteś blisko, nie dotykam ziemi",
+      "pov": "POV: zakochałaś się i unosisz się w powietrzu",
+      "beat": "Wznieś się z beatem"
+    },
+    "tr": {
+      "lyrics": "Sen yakınken ayaklarım yere değmiyor",
+      "pov": "POV: âşık oldun ve havada süzülüyorsun",
+      "beat": "Ritimle yüksel"
+    },
+    "bg": {
+      "lyrics": "Когато си близо, не докосвам земята",
+      "pov": "POV: влюбена си и се носиш във въздуха",
+      "beat": "Издигни се с ритъма"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "songId": "hidden-agenda",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 43.24,
+      "end": 58.24,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 89% of it)."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "It comes back later + starts on a section change"
+    },
+    {
+      "rank": 2,
+      "start": 34.16,
+      "end": 49.16,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 79% of the song, easy to lip-sync."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "First time the hook arrives + voice-forward"
+    },
+    {
+      "rank": 3,
+      "start": 74.17,
+      "end": 89.17,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 76% of the song."
+        },
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        }
+      ],
+      "summary": "One of the loudest parts + has the loudest bar"
+    }
+  ]
+}

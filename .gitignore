@@ -1,3 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# organisers' audio and everything derived from it stay local
+backend/data/audio/*
+backend/data/raw/
+backend/data/cache/
+!backend/data/audio/.gitkeep
+
+# experiment copy (not used: the team kept the original pipeline) and local tooling
+backend-v2/
+.claude/
+# rendered pitch video (≈90 MB) and its render scratch
+pitch/*.mp4
+pitch/.render/
+pitch/demo/*.mp4
+pitch/demo/shots/
 node_modules/
 .next/
 .env

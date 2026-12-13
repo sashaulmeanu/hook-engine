@@ -1,0 +1,28 @@
+{
+  "songId": "gr-roxen-x-alexander-rybak-wonderland",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "O lume de basm doar pentru noi doi",
+      "pov": "POV: iarnă, luminițe și omul tău drag",
+      "beat": "Învârte-te în ritm"
+    },
+    "pl": {
+      "lyrics": "Bajkowy świat tylko dla nas dwojga",
+      "pov": "POV: zima, lampki i ktoś bliski obok",
+      "beat": "Zakręć się w rytmie"
+    },
+    "tr": {
+      "lyrics": "Sadece ikimize ait masalsı bir dünya",
+      "pov": "POV: kış, ışıklar ve sevdiğin yanında",
+      "beat": "Ritimde dön"
+    },
+    "bg": {
+      "lyrics": "Приказен свят само за нас двамата",
+      "pov": "POV: зима, светлинки и любим човек до теб",
+      "beat": "Завърти се в ритъм"
+    }
+  }
+}

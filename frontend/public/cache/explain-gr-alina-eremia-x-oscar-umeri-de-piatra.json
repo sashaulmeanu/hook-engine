@@ -1,0 +1,57 @@
+{
+  "songId": "gr-alina-eremia-x-oscar-umeri-de-piatra",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 50.69,
+      "end": 65.69,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 79% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 99% of the song, easy to lip-sync."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 34% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 39.75,
+      "end": 54.75,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 95% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Voice-forward"
+    },
+    {
+      "rank": 3,
+      "start": 59.88,
+      "end": 74.88,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 88% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 76% of the song."
+        },
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "songId": "gr-emaa-ultima-data",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Promit că nu mă mai întorc la tine",
+      "pov": "POV: îi ștergi numărul a cincea oară",
+      "beat": "Cântă tare"
+    },
+    "pl": {
+      "lyrics": "Obiecuję, że już do ciebie nie wrócę",
+      "pov": "POV: usuwasz jego numer po raz piąty",
+      "beat": "Śpiewaj głośno"
+    },
+    "tr": {
+      "lyrics": "Sana bir daha dönmeyeceğime söz veriyorum",
+      "pov": "POV: numarasını beşinci kez siliyorsun",
+      "beat": "Yüksek sesle söyle"
+    },
+    "bg": {
+      "lyrics": "Обещавам, че няма да се върна при теб",
+      "pov": "POV: триеш номера му за пети път",
+      "beat": "Пей на висок глас"
+    }
+  }
+}

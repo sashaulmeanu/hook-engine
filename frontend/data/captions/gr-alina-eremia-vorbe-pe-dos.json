@@ -1,0 +1,28 @@
+{
+  "songId": "gr-alina-eremia-vorbe-pe-dos",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Spui una, dar ochii tăi spun alta",
+      "pov": "POV: mesajele lui nu au niciun sens",
+      "beat": "Întoarce ritmul"
+    },
+    "pl": {
+      "lyrics": "Mówisz jedno, a oczy mówią co innego",
+      "pov": "POV: jego wiadomości nie mają sensu",
+      "beat": "Odwróć rytm"
+    },
+    "tr": {
+      "lyrics": "Bir şey söylüyorsun, gözlerin başka",
+      "pov": "POV: mesajlarının hiçbir anlamı yok",
+      "beat": "Ritmi tersine çevir"
+    },
+    "bg": {
+      "lyrics": "Казваш едно, а очите ти друго",
+      "pov": "POV: съобщенията му нямат никакъв смисъл",
+      "beat": "Обърни ритъма"
+    }
+  }
+}

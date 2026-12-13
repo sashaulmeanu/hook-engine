@@ -1,0 +1,28 @@
+{
+  "songId": "gr-roxen-x-dmnds-x-strange-fruits-music-money-money",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Trăiește luxos, cheltuie fără grijă",
+      "pov": "POV: a venit salariul și ieși în oraș",
+      "beat": "Fă show pe ring"
+    },
+    "pl": {
+      "lyrics": "Żyj luksusowo, wydawaj bez troski",
+      "pov": "POV: przyszła wypłata i wychodzisz na miasto",
+      "beat": "Zrób show na parkiecie"
+    },
+    "tr": {
+      "lyrics": "Lüks yaşa, dertsiz harca",
+      "pov": "POV: maaş yattı, şehre çıkıyorsun",
+      "beat": "Pistte şov yap"
+    },
+    "bg": {
+      "lyrics": "Живей луксозно, харчи без грижа",
+      "pov": "POV: заплатата дойде и излизаш в града",
+      "beat": "Направи шоу на дансинга"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "songId": "gr-olivia-addams-x-marko-glass-x-bvcovia-sa-nu-ma-poti-uita",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 42.49,
+      "end": 57.49,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "First time the hook arrives + starts on a section change"
+    },
+    {
+      "rank": 2,
+      "start": 50.6,
+      "end": 65.6,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 3,
+      "start": 34.27,
+      "end": 49.27,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    }
+  ]
+}

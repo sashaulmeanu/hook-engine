@@ -76,15 +76,75 @@ def backtest_hits() -> dict:
     return {s["id"]: s["hit"] for s in bt["songs"]} if bt else {}
 
 
+def backtest_ranks() -> dict:
+    """Song id -> first of the 3 out-of-fold proposals within the hit margin (None = no proposal was)."""
+    bt = _json(config.BACKTEST_JSON)
+    return {s["id"]: s.get("hitRank") for s in bt["songs"]} if bt else {}
+
+
+def grades() -> dict:
+    """Song id -> {hit, hitRank, labelQuality} for every graded song: the backtest ("test set") plus the songs
+    graded outside it by the final model (data/extra_grades.json)."""
+    out = {sid: {"hit": h, "hitRank": r, "labelQuality": "test set"}
+           for (sid, h), r in zip(backtest_hits().items(), backtest_ranks().values())}
+    for sid, g in (_json(config.DATA / "extra_grades.json") or {}).items():
+        out.setdefault(sid, {"hit": g["hit"], "hitRank": g["hitRank"], "labelQuality": g["labelQuality"]})
+    # No fan graph anywhere (own upload and second uploads searched): no hit/miss is possible. The only honest
+    # rating is the test-set rate (the model's confidence does not predict hits: 50/44/60% by margin tercile).
+    for sid, r in ((_json(config.LABELS_JSON) or {}).get("songs") or {}).items():
+        if r.get("audio_duration") is not None:
+            why = "only an abnormal spike" if r.get("status") == "labelled" else "no fan data"
+            out.setdefault(sid, {"hit": None, "hitRank": None, "labelQuality": f"estimate: {why}"})
+    return out
+
+
+def rescued_label(song_id: str) -> Optional[dict]:
+    """{heatmap, replayPeak} from the second upload that a "usable (second upload)" grade was scored against
+    (data/raw/second_uploads.json "rescued"), so the peak shown in the UI is the one behind HIT/MISS.
+    None when the song was not rescued. Falls back to the stored peak start (no heatmap) if the raw graph is gone."""
+    rescued = ((_json(config.DATA / "raw" / "second_uploads.json") or {}).get("rescued") or {}).get(song_id)
+    if not rescued:
+        return None
+    from . import heatmap
+
+    labels = (_json(config.LABELS_JSON) or {}).get("songs") or {}
+    dur = (labels.get(song_id) or {}).get("audio_duration")
+    raw = heatmap.load_raw(rescued["youtube_id"]) if rescued.get("youtube_id") else None
+    lab = heatmap.label_from_heatmap(raw["heatmap"], float(dur)) if raw and raw.get("heatmap") and dur else None
+    peak_start = float(rescued["peak_start"])
+    if lab and abs(float(lab["replay_peak"]["start"]) - peak_start) < 0.01:
+        return {"heatmap": lab["heatmap"], "replayPeak": lab["replay_peak"]}
+    return {"heatmap": None,
+            "replayPeak": {"start": round(peak_start, 2), "end": round(peak_start + config.WINDOW_SEC, 2)}}
+
+
+def corrections(song_id: str) -> dict:
+    """Fields to lay over a cached SongDetail so it matches the current grades (and, for songs graded on a
+    second upload, the peak that grade used). Empty dict = nothing to change."""
+    g = grades().get(song_id)
+    if not g:
+        return {}
+    out = dict(g)
+    q = str(g.get("labelQuality") or "")
+    if q.startswith("usable (second upload)"):
+        out.update(rescued_label(song_id) or {})
+    elif q.startswith("spike ignored"):   # graded on the peak left after ignoring the abnormal spike: show that one
+        ts = ((_json(config.DATA / "extra_grades.json") or {}).get(song_id) or {}).get("trueStart")
+        if ts is not None:
+            out["replayPeak"] = {"start": round(float(ts), 2), "end": round(float(ts) + config.WINDOW_SEC, 2)}
+    return out
+
+
 def songs_index() -> List[dict]:
     """Song list (contract shape) from labels.json + backtest.json. No audio work."""
     labels = _json(config.LABELS_JSON)
     if labels is None:
         return []
-    hits = backtest_hits()
+    g = grades()
     return [
         {"id": sid, "title": r["title"], "artist": r["artist"], "duration": float(r["audio_duration"]),
-         "hit": hits.get(sid) if r["status"] == "labelled" else None}
+         "hit": g.get(sid, {}).get("hit"), "hitRank": g.get(sid, {}).get("hitRank"),
+         "labelQuality": g.get(sid, {}).get("labelQuality")}
         for sid, r in labels["songs"].items() if r["audio_duration"] is not None
     ]
 
@@ -115,21 +175,40 @@ def song_detail(song_id: str) -> Optional[dict]:
         meta, df = candidates.analyze_audio(y, sr)
     labelled = rec["status"] == "labelled"
     oof = (_json(config.OOF_JSON) or {}).get(song_id) if labelled else None
-    return {
+    detail = {
         "id": song_id, "title": rec["title"], "artist": rec["artist"], "duration": meta["duration"],
-        "hit": backtest_hits().get(song_id) if labelled else None,
+        **{k: (grades().get(song_id) or {}).get(k) for k in ("hit", "hitRank", "labelQuality")},
         "peaks": compute_peaks(y),
         "heatmap": rec["heatmap"] if labelled else None,
         "replayPeak": rec["replay_peak"] if labelled else None,
         "candidates": oof if oof else to_candidates(df, score_windows(df)),
         "beats": meta["beats"],
     }
+    detail.update(corrections(song_id))  # a second-upload grade shows the peak it was scored against
+    return detail
 
 
 # --------------------------------------------------------------------------- uploads
 
 def upload_id(data: bytes) -> str:
     return "upload-" + hashlib.sha1(data).hexdigest()[:16]
+
+
+def recognise_upload(data: bytes, filename: str) -> Optional[dict]:
+    """Catalogue song this upload is (see identify.py), or None. Never raises on bad audio."""
+    import tempfile
+
+    from . import identify
+
+    ext = Path(filename or "").suffix.lower() or ".mp3"
+    try:
+        with tempfile.NamedTemporaryFile(suffix=ext) as f:
+            f.write(data)
+            f.flush()
+            y, sr = load_audio(Path(f.name))
+        return identify.identify(y, sr) if len(y) >= 10 * sr else None
+    except Exception:
+        return None
 
 
 def analyze_upload(data: bytes, filename: str) -> dict:
@@ -142,13 +221,17 @@ def analyze_upload(data: bytes, filename: str) -> dict:
     path = UPLOADS / f"{sid}{ext}"
     path.write_bytes(data)
     try:
-        y, sr = load_audio(path)
+        try:
+            y, sr = load_audio(path)
+        except Exception as e:  # decoder failure = the file's fault (400); anything later is ours (500)
+            raise ValueError(f"could not decode audio: {type(e).__name__}") from e
         if len(y) < sr:  # under 1 s: nothing to analyse
             raise ValueError("audio is shorter than 1 second")
         meta, df = candidates.analyze_audio(y, sr)
     except Exception:
         path.unlink(missing_ok=True)
         raise
+    candidates.save_cached(sid, meta, df)  # lets /songs/{id}/explain work for uploads too
     return {
         "id": sid, "title": Path(filename or "upload").stem, "artist": "upload", "duration": meta["duration"],
         "hit": None, "peaks": compute_peaks(y), "heatmap": None, "replayPeak": None,

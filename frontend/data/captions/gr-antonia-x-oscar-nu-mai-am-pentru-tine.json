@@ -1,0 +1,28 @@
+{
+  "songId": "gr-antonia-x-oscar-nu-mai-am-pentru-tine",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Am dat tot ce aveam și n-a fost destul",
+      "pov": "POV: îi răspunzi după o săptămână, rece",
+      "beat": "Las-o să sune tare"
+    },
+    "pl": {
+      "lyrics": "Dałam wszystko i to nie wystarczyło",
+      "pov": "POV: odpisujesz mu po tygodniu, chłodno",
+      "beat": "Puść to głośno"
+    },
+    "tr": {
+      "lyrics": "Her şeyimi verdim, yetmedi",
+      "pov": "POV: ona bir hafta sonra soğukça cevap veriyorsun",
+      "beat": "Sesi yükselt"
+    },
+    "bg": {
+      "lyrics": "Дадох всичко и пак не стигна",
+      "pov": "POV: отговаряш му след седмица, хладно",
+      "beat": "Пусни я силно"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "songId": "gr-florianrus-incet",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 39.24,
+      "end": 54.24,
+      "reasons": [
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Has the loudest bar + starts on a section change"
+    },
+    {
+      "rank": 2,
+      "start": 31.25,
+      "end": 46.25,
+      "reasons": [
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 60% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "Has the loudest bar + starts on a section change"
+    },
+    {
+      "rank": 3,
+      "start": 55.24,
+      "end": 70.24,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 95% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 96% of the song, easy to lip-sync."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 86% of the song."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    }
+  ]
+}

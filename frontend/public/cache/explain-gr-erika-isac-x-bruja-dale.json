@@ -1,0 +1,41 @@
+{
+  "songId": "gr-erika-isac-x-bruja-dale",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 37.9,
+      "end": 52.9,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 94% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 45.72,
+      "end": 60.72,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 85% of the song."
+        }
+      ],
+      "summary": "One of the loudest parts"
+    },
+    {
+      "rank": 3,
+      "start": 27.47,
+      "end": 42.47,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 92% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Voice-forward"
+    }
+  ]
+}

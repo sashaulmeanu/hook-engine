@@ -1,0 +1,28 @@
+{
+  "songId": "gr-antonia-i-think-i-love-him",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Fluturi în stomac de fiecare dată",
+      "pov": "POV: îți scrie și zâmbești ca o proastă",
+      "beat": "Simte fiecare notă"
+    },
+    "pl": {
+      "lyrics": "Motyle w brzuchu za każdym razem",
+      "pov": "POV: pisze do ciebie, a ty się szczerzysz",
+      "beat": "Poczuj każdą nutę"
+    },
+    "tr": {
+      "lyrics": "Her seferinde midemde kelebekler",
+      "pov": "POV: sana yazıyor, gülümsemeden duramıyorsun",
+      "beat": "Her notayı hisset"
+    },
+    "bg": {
+      "lyrics": "Пеперуди в стомаха всеки път",
+      "pov": "POV: пише ти и не спираш да се усмихваш",
+      "beat": "Почувствай всяка нота"
+    }
+  }
+}

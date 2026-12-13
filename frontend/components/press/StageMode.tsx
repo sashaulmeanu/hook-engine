@@ -4,11 +4,11 @@ import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 
 /**
- * Projector screens (/demo, /vote…, /clips, /markets/…) are drawn for 1920×1080 and zoomed to fit the window;
+ * Projector screens (/demo, /vote/present, /clips, /markets/…) are drawn for 1920×1080 and zoomed to fit the window;
  * the redesigned pages (/, /song, /report, /backtest, /credits) are fluid. FIT_STAGE (app/layout.tsx) handles the
  * first paint; this keeps <html class="stage"> and the zoom right after client-side navigation.
  */
-export const isStagePath = (p: string) => p === "/demo" || p.startsWith("/vote") || p === "/clips" || p.startsWith("/markets/");
+export const isStagePath = (p: string) => p === "/demo" || p === "/vote/present" || p === "/clips" || p.startsWith("/markets/");
 
 declare global {
   interface Window {

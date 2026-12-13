@@ -1,0 +1,28 @@
+{
+  "songId": "gr-inna-wow",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Când intri și toți rămân fără cuvinte",
+      "pov": "POV: ai ales ținuta perfectă",
+      "beat": "Fă o intrare"
+    },
+    "pl": {
+      "lyrics": "Gdy wchodzisz, a wszystkim brakuje słów",
+      "pov": "POV: wybrałaś idealną stylizację",
+      "beat": "Wejdź z przytupem"
+    },
+    "tr": {
+      "lyrics": "İçeri girdiğinde herkes dilini yutuyor",
+      "pov": "POV: mükemmel kombini seçtin",
+      "beat": "Sahneye çık"
+    },
+    "bg": {
+      "lyrics": "Когато влезеш и всички онемяват",
+      "pov": "POV: избра перфектния тоалет",
+      "beat": "Направи ефектно влизане"
+    }
+  }
+}

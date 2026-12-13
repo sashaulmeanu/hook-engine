@@ -1,0 +1,49 @@
+{
+  "songId": "jw-coffee",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 32.72,
+      "end": 47.72,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 98% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 89% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 45.12,
+      "end": 60.12,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 75% of it)."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "It comes back later + starts on a section change"
+    },
+    {
+      "rank": 3,
+      "start": 60.02,
+      "end": 75.02,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 92% of the song."
+        }
+      ],
+      "summary": "One of the loudest parts"
+    }
+  ]
+}

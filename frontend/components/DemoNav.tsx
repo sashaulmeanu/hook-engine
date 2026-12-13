@@ -4,7 +4,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { NEXT_KEYS, PREV_KEYS, demoSteps, isTyping, pathOf, readDemo } from "@/lib/demo";
 
-/** Mounted in the root layout. Only visible (and only listening) while a demo run is active on one of its 5 screens. */
+/** Mounted in the root layout. Only visible (and only listening) while a demo run is active on one of its 6 screens. */
 export function DemoNav() {
   const pathname = usePathname();
   const router = useRouter();

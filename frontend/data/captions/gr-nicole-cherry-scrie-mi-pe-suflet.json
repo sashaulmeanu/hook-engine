@@ -1,0 +1,28 @@
+{
+  "songId": "gr-nicole-cherry-scrie-mi-pe-suflet",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Lasă-mi o urmă care nu se șterge",
+      "pov": "POV: încă îi păstrezi hanoracul",
+      "beat": "Cântă cu ochii închiși"
+    },
+    "pl": {
+      "lyrics": "Zostaw we mnie ślad, który nie zniknie",
+      "pov": "POV: wciąż trzymasz jego bluzę",
+      "beat": "Śpiewaj z zamkniętymi oczami"
+    },
+    "tr": {
+      "lyrics": "Bende silinmeyecek bir iz bırak",
+      "pov": "POV: hâlâ onun kapüşonlusunu saklıyorsun",
+      "beat": "Gözlerini kapatıp söyle"
+    },
+    "bg": {
+      "lyrics": "Остави в мен следа, която не се трие",
+      "pov": "POV: още пазиш суитчъра му",
+      "beat": "Пей със затворени очи"
+    }
+  }
+}

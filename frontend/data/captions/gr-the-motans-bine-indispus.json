@@ -1,0 +1,28 @@
+{
+  "songId": "gr-the-motans-bine-indispus",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Zâmbesc, deși nimic nu merge",
+      "pov": "POV: zici că ești ok, dar nu ești",
+      "beat": "Dansează-ți supărarea"
+    },
+    "pl": {
+      "lyrics": "Uśmiecham się, choć nic nie wychodzi",
+      "pov": "POV: mówisz, że jest ok, ale nie jest",
+      "beat": "Wytańcz swój smutek"
+    },
+    "tr": {
+      "lyrics": "Hiçbir şey yolunda değil ama gülümsüyorum",
+      "pov": "POV: iyiyim diyorsun ama değilsin",
+      "beat": "Üzüntünü dans ederek at"
+    },
+    "bg": {
+      "lyrics": "Усмихвам се, макар че нищо не върви",
+      "pov": "POV: казваш, че си добре, но не си",
+      "beat": "Изтанцувай тъгата си"
+    }
+  }
+}

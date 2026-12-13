@@ -1,0 +1,4562 @@
+{
+ "generated_from": [
+  "data/backtest.json",
+  "data/oof_candidates.json",
+  "data/labels.json",
+  "data/backtest_baselines.json",
+  "data/raw/second_uploads.json (songs)",
+  "data/cache/features/*.parquet (only the last window end, for the hit tolerance)"
+ ],
+ "method": {
+  "predictions": "out-of-fold (5-fold GroupKFold by song); top1 = proposal 1, top3 = any of proposals 1-3",
+  "hit_rule": "proposal start within 7.5 s + 2% of song length (last window end) of the replay-peak start; reproduces backtest.json hit flags for all songs",
+  "interval": "Wilson score 95%",
+  "peak_position": "replay-peak START / audio duration (thirds); 'last 30%' = start >= 0.7 x duration",
+  "prominence": "(peak 15 s window mean - median) / (max - median) of the heatmap, using only the part the label is chosen from (5 s after start to 15 s before end); heatmap is 0..1-normalised on that part, so max = 1. Terciles over the 144 songs.",
+  "confirmation": "data/raw/second_uploads.json songs[id].agrees, read once",
+  "small_sample_flag": "smallSample = n < 20: indicative only",
+  "duration_buckets_sec": [
+   175,
+   205
+  ]
+ },
+ "n": 144,
+ "top1": {
+  "k": 74,
+  "n": 144,
+  "rate": 0.5139,
+  "ci95": [
+   0.433,
+   0.5941
+  ]
+ },
+ "top3": {
+  "k": 109,
+  "n": 144,
+  "rate": 0.7569,
+  "ci95": [
+   0.6808,
+   0.8197
+  ]
+ },
+ "baselines_top1_same_rule": {
+  "firstChorus": 0.4722,
+  "random": 0.1331,
+  "heuristic": 0.2014,
+  "noPosition": 0.2153,
+  "lastWindow": 0.0
+ },
+ "subgroups": {
+  "all": {
+   "n": 144,
+   "top1": {
+    "k": 74,
+    "n": 144,
+    "rate": 0.5139,
+    "ci95": [
+     0.433,
+     0.5941
+    ]
+   },
+   "top3": {
+    "k": 109,
+    "n": 144,
+    "rate": 0.7569,
+    "ci95": [
+     0.6808,
+     0.8197
+    ]
+   },
+   "firstChorusTop1": {
+    "k": 68,
+    "n": 144,
+    "rate": 0.4722,
+    "ci95": [
+     0.3925,
+     0.5534
+    ]
+   },
+   "randomTop1": 0.1331,
+   "medianDistanceSec": 10.4,
+   "smallSample": false
+  },
+  "video_type": {
+   "music_video": {
+    "n": 120,
+    "top1": {
+     "k": 60,
+     "n": 120,
+     "rate": 0.5,
+     "ci95": [
+      0.4119,
+      0.5881
+     ]
+    },
+    "top3": {
+     "k": 90,
+     "n": 120,
+     "rate": 0.75,
+     "ci95": [
+      0.6656,
+      0.8189
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 54,
+     "n": 120,
+     "rate": 0.45,
+     "ci95": [
+      0.3639,
+      0.5392
+     ]
+    },
+    "randomTop1": 0.1336,
+    "medianDistanceSec": 10.6,
+    "smallSample": false
+   },
+   "official_audio": {
+    "n": 22,
+    "top1": {
+     "k": 12,
+     "n": 22,
+     "rate": 0.5455,
+     "ci95": [
+      0.3466,
+      0.7308
+     ]
+    },
+    "top3": {
+     "k": 17,
+     "n": 22,
+     "rate": 0.7727,
+     "ci95": [
+      0.5656,
+      0.8988
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 12,
+     "n": 22,
+     "rate": 0.5455,
+     "ci95": [
+      0.3466,
+      0.7308
+     ]
+    },
+    "randomTop1": 0.1309,
+    "medianDistanceSec": 10.5,
+    "smallSample": false
+   },
+   "lyric": {
+    "n": 2,
+    "top1": {
+     "k": 2,
+     "n": 2,
+     "rate": 1.0,
+     "ci95": [
+      0.3424,
+      1.0
+     ]
+    },
+    "top3": {
+     "k": 2,
+     "n": 2,
+     "rate": 1.0,
+     "ci95": [
+      0.3424,
+      1.0
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 2,
+     "n": 2,
+     "rate": 1.0,
+     "ci95": [
+      0.3424,
+      1.0
+     ]
+    },
+    "randomTop1": 0.1273,
+    "medianDistanceSec": 6.1,
+    "smallSample": true
+   }
+  },
+  "video_type_grouped": {
+   "music_video": {
+    "n": 120,
+    "top1": {
+     "k": 60,
+     "n": 120,
+     "rate": 0.5,
+     "ci95": [
+      0.4119,
+      0.5881
+     ]
+    },
+    "top3": {
+     "k": 90,
+     "n": 120,
+     "rate": 0.75,
+     "ci95": [
+      0.6656,
+      0.8189
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 54,
+     "n": 120,
+     "rate": 0.45,
+     "ci95": [
+      0.3639,
+      0.5392
+     ]
+    },
+    "randomTop1": 0.1336,
+    "medianDistanceSec": 10.6,
+    "smallSample": false
+   },
+   "official_audio_or_lyric": {
+    "n": 24,
+    "top1": {
+     "k": 14,
+     "n": 24,
+     "rate": 0.5833,
+     "ci95": [
+      0.3883,
+      0.7553
+     ]
+    },
+    "top3": {
+     "k": 19,
+     "n": 24,
+     "rate": 0.7917,
+     "ci95": [
+      0.5953,
+      0.9076
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 14,
+     "n": 24,
+     "rate": 0.5833,
+     "ci95": [
+      0.3883,
+      0.7553
+     ]
+    },
+    "randomTop1": 0.1306,
+    "medianDistanceSec": 10.3,
+    "smallSample": false
+   }
+  },
+  "peak_position_thirds": {
+   "first_third": {
+    "n": 97,
+    "top1": {
+     "k": 72,
+     "n": 97,
+     "rate": 0.7423,
+     "ci95": [
+      0.6472,
+      0.8189
+     ]
+    },
+    "top3": {
+     "k": 96,
+     "n": 97,
+     "rate": 0.9897,
+     "ci95": [
+      0.9439,
+      0.9982
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 67,
+     "n": 97,
+     "rate": 0.6907,
+     "ci95": [
+      0.593,
+      0.774
+     ]
+    },
+    "randomTop1": 0.1328,
+    "medianDistanceSec": 5.3,
+    "smallSample": false
+   },
+   "middle_third": {
+    "n": 39,
+    "top1": {
+     "k": 1,
+     "n": 39,
+     "rate": 0.0256,
+     "ci95": [
+      0.0045,
+      0.1318
+     ]
+    },
+    "top3": {
+     "k": 12,
+     "n": 39,
+     "rate": 0.3077,
+     "ci95": [
+      0.1857,
+      0.4642
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 1,
+     "n": 39,
+     "rate": 0.0256,
+     "ci95": [
+      0.0045,
+      0.1318
+     ]
+    },
+    "randomTop1": 0.1357,
+    "medianDistanceSec": 39.2,
+    "smallSample": false
+   },
+   "last_third": {
+    "n": 8,
+    "top1": {
+     "k": 1,
+     "n": 8,
+     "rate": 0.125,
+     "ci95": [
+      0.0224,
+      0.4709
+     ]
+    },
+    "top3": {
+     "k": 1,
+     "n": 8,
+     "rate": 0.125,
+     "ci95": [
+      0.0224,
+      0.4709
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ]
+    },
+    "randomTop1": 0.1231,
+    "medianDistanceSec": 98.2,
+    "smallSample": true
+   }
+  },
+  "peak_before_after_60s": {
+   "peak_starts_before_1:00": {
+    "n": 93,
+    "top1": {
+     "k": 70,
+     "n": 93,
+     "rate": 0.7527,
+     "ci95": [
+      0.6561,
+      0.8292
+     ]
+    },
+    "top3": {
+     "k": 91,
+     "n": 93,
+     "rate": 0.9785,
+     "ci95": [
+      0.9249,
+      0.9941
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 67,
+     "n": 93,
+     "rate": 0.7204,
+     "ci95": [
+      0.6219,
+      0.8015
+     ]
+    },
+    "randomTop1": 0.1356,
+    "medianDistanceSec": 4.5,
+    "smallSample": false
+   },
+   "peak_starts_at_or_after_1:00": {
+    "n": 51,
+    "top1": {
+     "k": 4,
+     "n": 51,
+     "rate": 0.0784,
+     "ci95": [
+      0.0309,
+      0.185
+     ]
+    },
+    "top3": {
+     "k": 18,
+     "n": 51,
+     "rate": 0.3529,
+     "ci95": [
+      0.2363,
+      0.4901
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 1,
+     "n": 51,
+     "rate": 0.0196,
+     "ci95": [
+      0.0035,
+      0.103
+     ]
+    },
+    "randomTop1": 0.1284,
+    "medianDistanceSec": 41.9,
+    "smallSample": false
+   }
+  },
+  "duration_bucket": {
+   "under_2:55": {
+    "n": 52,
+    "top1": {
+     "k": 23,
+     "n": 52,
+     "rate": 0.4423,
+     "ci95": [
+      0.3159,
+      0.5766
+     ]
+    },
+    "top3": {
+     "k": 39,
+     "n": 52,
+     "rate": 0.75,
+     "ci95": [
+      0.6179,
+      0.8477
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 24,
+     "n": 52,
+     "rate": 0.4615,
+     "ci95": [
+      0.3334,
+      0.595
+     ]
+    },
+    "randomTop1": 0.1511,
+    "medianDistanceSec": 11.8,
+    "smallSample": false
+   },
+   "2:55_to_3:25": {
+    "n": 46,
+    "top1": {
+     "k": 27,
+     "n": 46,
+     "rate": 0.587,
+     "ci95": [
+      0.4434,
+      0.7171
+     ]
+    },
+    "top3": {
+     "k": 36,
+     "n": 46,
+     "rate": 0.7826,
+     "ci95": [
+      0.6443,
+      0.8774
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 24,
+     "n": 46,
+     "rate": 0.5217,
+     "ci95": [
+      0.3814,
+      0.6588
+     ]
+    },
+    "randomTop1": 0.1316,
+    "medianDistanceSec": 8.2,
+    "smallSample": false
+   },
+   "over_3:25": {
+    "n": 46,
+    "top1": {
+     "k": 24,
+     "n": 46,
+     "rate": 0.5217,
+     "ci95": [
+      0.3814,
+      0.6588
+     ]
+    },
+    "top3": {
+     "k": 34,
+     "n": 46,
+     "rate": 0.7391,
+     "ci95": [
+      0.5974,
+      0.844
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 20,
+     "n": 46,
+     "rate": 0.4348,
+     "ci95": [
+      0.3021,
+      0.5775
+     ]
+    },
+    "randomTop1": 0.1142,
+    "medianDistanceSec": 10.3,
+    "smallSample": false
+   }
+  },
+  "label_prominence_tercile": {
+   "low": {
+    "n": 48,
+    "top1": {
+     "k": 19,
+     "n": 48,
+     "rate": 0.3958,
+     "ci95": [
+      0.2702,
+      0.5369
+     ]
+    },
+    "top3": {
+     "k": 31,
+     "n": 48,
+     "rate": 0.6458,
+     "ci95": [
+      0.5044,
+      0.7657
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 13,
+     "n": 48,
+     "rate": 0.2708,
+     "ci95": [
+      0.1657,
+      0.41
+     ]
+    },
+    "randomTop1": 0.1335,
+    "medianDistanceSec": 20.7,
+    "smallSample": false
+   },
+   "mid": {
+    "n": 48,
+    "top1": {
+     "k": 26,
+     "n": 48,
+     "rate": 0.5417,
+     "ci95": [
+      0.4029,
+      0.6742
+     ]
+    },
+    "top3": {
+     "k": 37,
+     "n": 48,
+     "rate": 0.7708,
+     "ci95": [
+      0.6346,
+      0.8669
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 30,
+     "n": 48,
+     "rate": 0.625,
+     "ci95": [
+      0.4836,
+      0.7478
+     ]
+    },
+    "randomTop1": 0.1346,
+    "medianDistanceSec": 7.2,
+    "smallSample": false
+   },
+   "high": {
+    "n": 48,
+    "top1": {
+     "k": 29,
+     "n": 48,
+     "rate": 0.6042,
+     "ci95": [
+      0.4631,
+      0.7298
+     ]
+    },
+    "top3": {
+     "k": 41,
+     "n": 48,
+     "rate": 0.8542,
+     "ci95": [
+      0.7283,
+      0.9275
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 25,
+     "n": 48,
+     "rate": 0.5208,
+     "ci95": [
+      0.3833,
+      0.6553
+     ]
+    },
+    "randomTop1": 0.1311,
+    "medianDistanceSec": 6.0,
+    "smallSample": false
+   }
+  },
+  "label_confirmation": {
+   "confirmed": {
+    "n": 31,
+    "top1": {
+     "k": 24,
+     "n": 31,
+     "rate": 0.7742,
+     "ci95": [
+      0.6019,
+      0.8861
+     ]
+    },
+    "top3": {
+     "k": 30,
+     "n": 31,
+     "rate": 0.9677,
+     "ci95": [
+      0.8381,
+      0.9943
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 17,
+     "n": 31,
+     "rate": 0.5484,
+     "ci95": [
+      0.3777,
+      0.7084
+     ]
+    },
+    "randomTop1": 0.1319,
+    "medianDistanceSec": 4.3,
+    "smallSample": false
+   },
+   "not_confirmed": {
+    "n": 19,
+    "top1": {
+     "k": 4,
+     "n": 19,
+     "rate": 0.2105,
+     "ci95": [
+      0.0851,
+      0.4333
+     ]
+    },
+    "top3": {
+     "k": 9,
+     "n": 19,
+     "rate": 0.4737,
+     "ci95": [
+      0.2733,
+      0.6829
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 4,
+     "n": 19,
+     "rate": 0.2105,
+     "ci95": [
+      0.0851,
+      0.4333
+     ]
+    },
+    "randomTop1": 0.1277,
+    "medianDistanceSec": 34.5,
+    "smallSample": true
+   },
+   "no_second_upload": {
+    "n": 94,
+    "top1": {
+     "k": 46,
+     "n": 94,
+     "rate": 0.4894,
+     "ci95": [
+      0.3907,
+      0.5888
+     ]
+    },
+    "top3": {
+     "k": 70,
+     "n": 94,
+     "rate": 0.7447,
+     "ci95": [
+      0.6481,
+      0.822
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 47,
+     "n": 94,
+     "rate": 0.5,
+     "ci95": [
+      0.4009,
+      0.5991
+     ]
+    },
+    "randomTop1": 0.1345,
+    "medianDistanceSec": 11.2,
+    "smallSample": false
+   }
+  },
+  "label_prominence_tercile_bounds": {
+   "low_below": 0.798,
+   "high_from": 0.88
+  },
+  "tests_top1_fisher_p": {
+   "music_video_vs_audio_or_lyric": 0.5077,
+   "peak_before_vs_after_60s": 0.0,
+   "last_third_vs_rest": 0.0301,
+   "prominence_low_vs_high_tercile": 0.0656,
+   "confirmed_vs_not_confirmed": 0.0001
+  }
+ },
+ "misses": {
+  "n_misses": 70,
+  "near_within_30s": {
+   "k": 30,
+   "n": 70,
+   "rate": 0.4286,
+   "ci95": [
+    0.3194,
+    0.5452
+   ]
+  },
+  "hit_in_proposal_2_or_3": {
+   "k": 35,
+   "n": 70,
+   "rate": 0.5,
+   "ci95": [
+    0.386,
+    0.614
+   ]
+  },
+  "hit_in_proposal_2": 17,
+  "hit_in_proposal_3": 18,
+  "true_peak_in_last_30pct": {
+   "k": 4,
+   "n": 70,
+   "rate": 0.0571,
+   "ci95": [
+    0.0224,
+    0.1379
+   ]
+  },
+  "late_peak_share_among_hits_for_comparison": {
+   "k": 0,
+   "n": 74,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0494
+   ]
+  },
+  "top1_when_true_peak_in_last_30pct": {
+   "k": 0,
+   "n": 4,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.4899
+   ]
+  },
+  "top3_when_true_peak_in_last_30pct": {
+   "k": 0,
+   "n": 4,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.4899
+   ]
+  },
+  "near_or_in_top3": {
+   "k": 41,
+   "n": 70,
+   "rate": 0.5857,
+   "ci95": [
+    0.4688,
+    0.6937
+   ]
+  },
+  "far_and_not_in_top3": {
+   "k": 29,
+   "n": 70,
+   "rate": 0.4143,
+   "ci95": [
+    0.3063,
+    0.5312
+   ]
+  },
+  "pred_window_replay_level_at_least_80pct_of_peak": {
+   "k": 12,
+   "n": 70,
+   "rate": 0.1714,
+   "ci95": [
+    0.1009,
+    0.2762
+   ]
+  },
+  "pred_before_true_share": {
+   "k": 62,
+   "n": 70,
+   "rate": 0.8857,
+   "ci95": [
+    0.7904,
+    0.9409
+   ]
+  },
+  "median_miss_distance_sec": 34.6,
+  "all_songs_pick_starts_at_or_after_1:00": {
+   "k": 12,
+   "n": 144,
+   "rate": 0.0833,
+   "ci95": [
+    0.0483,
+    0.14
+   ]
+  },
+  "all_songs_true_peak_starts_at_or_after_1:00": {
+   "k": 51,
+   "n": 144,
+   "rate": 0.3542,
+   "ci95": [
+    0.2808,
+    0.4351
+   ]
+  },
+  "note_pred_level": "replay level of the predicted window = (window mean - median)/(peak mean - median) on the same heatmap; >=0.8 means fans replay the picked moment almost as much as the peak",
+  "examples": [
+   {
+    "title": "Ne certam sa ne impacam",
+    "artist": "Alex Velea x Antonia",
+    "video_type": "music_video",
+    "duration": "2:38",
+    "predicted": "0:41",
+    "true": "1:00",
+    "offSec": 18.0,
+    "category": "near miss (adjacent section)",
+    "labelProminence": 0.76,
+    "labelConfirmation": "no_second_upload",
+    "secondUploadPeak": null,
+    "predMatchesSecondUpload": null,
+    "why_chosen": "near miss, not in top 3 (median case)"
+   },
+   {
+    "title": "Fulgul",
+    "artist": "DJ Project x  _@HolyMollyMusic_",
+    "video_type": "music_video",
+    "duration": "3:11",
+    "predicted": "0:44",
+    "true": "1:04",
+    "offSec": 19.9,
+    "category": "right answer in proposal 3",
+    "labelProminence": 0.92,
+    "labelConfirmation": "no_second_upload",
+    "secondUploadPeak": null,
+    "predMatchesSecondUpload": null,
+    "why_chosen": "top1 miss rescued by proposal 2-3 (median case)"
+   },
+   {
+    "title": "Te Rog",
+    "artist": "Carla's Dreams",
+    "video_type": "music_video",
+    "duration": "3:54",
+    "predicted": "0:55",
+    "true": "2:52",
+    "offSec": 116.6,
+    "category": "late replay (true peak in the last 30%)",
+    "labelProminence": 0.84,
+    "labelConfirmation": "not_confirmed",
+    "secondUploadPeak": "1:20",
+    "predMatchesSecondUpload": false,
+    "why_chosen": "late replay, true peak in last 30% (median case)"
+   },
+   {
+    "title": "Imi Dai Curaj",
+    "artist": "Alina Eremia feat. Grasu XXL",
+    "video_type": "music_video",
+    "duration": "4:20",
+    "predicted": "1:05",
+    "true": "1:40",
+    "offSec": 35.0,
+    "category": "far miss",
+    "labelProminence": 0.21,
+    "labelConfirmation": "not_confirmed",
+    "secondUploadPeak": "1:00",
+    "predMatchesSecondUpload": true,
+    "why_chosen": "label disputed: the other upload's peak matches our pick"
+   },
+   {
+    "title": "A mea",
+    "artist": "The Motans",
+    "video_type": "music_video",
+    "duration": "3:12",
+    "predicted": "0:45",
+    "true": "1:08",
+    "offSec": 22.4,
+    "category": "near miss (adjacent section)",
+    "labelProminence": 0.88,
+    "labelConfirmation": "confirmed",
+    "secondUploadPeak": "1:08",
+    "predMatchesSecondUpload": false,
+    "why_chosen": "confirmed label, model clearly wrong"
+   }
+  ],
+  "category_counts": {
+   "far miss": 25,
+   "right answer in proposal 3": 18,
+   "right answer in proposal 2": 17,
+   "near miss (adjacent section)": 6,
+   "late replay (true peak in the last 30%)": 4
+  }
+ },
+ "label_vs_model": {
+  "prominence_median_misses": 0.835,
+  "prominence_median_hits": 0.864,
+  "mannwhitney_p_misses_lower_prominence": 0.053,
+  "spearman_prominence_vs_distance": {
+   "rho": -0.251,
+   "p": 0.0024
+  },
+  "miss_rate_low_prominence_tercile": {
+   "k": 29,
+   "n": 48,
+   "rate": 0.6042,
+   "ci95": [
+    0.4631,
+    0.7298
+   ]
+  },
+  "miss_rate_high_prominence_tercile": {
+   "k": 19,
+   "n": 48,
+   "rate": 0.3958,
+   "ci95": [
+    0.2702,
+    0.5369
+   ]
+  },
+  "share_of_all_misses_in_low_prominence_tercile": {
+   "k": 29,
+   "n": 70,
+   "rate": 0.4143,
+   "ci95": [
+    0.3063,
+    0.5312
+   ]
+  },
+  "miss_rate_confirmed": {
+   "k": 7,
+   "n": 31,
+   "rate": 0.2258,
+   "ci95": [
+    0.1139,
+    0.3981
+   ]
+  },
+  "miss_rate_not_confirmed": {
+   "k": 15,
+   "n": 19,
+   "rate": 0.7895,
+   "ci95": [
+    0.5667,
+    0.9149
+   ]
+  },
+  "second_upload_agreement_rate": {
+   "k": 31,
+   "n": 50,
+   "rate": 0.62,
+   "ci95": [
+    0.4815,
+    0.7414
+   ]
+  },
+  "model_top1_on_songs_with_second_upload": {
+   "k": 28,
+   "n": 50,
+   "rate": 0.56,
+   "ci95": [
+    0.4231,
+    0.6884
+   ]
+  },
+  "model_top1_against_second_upload_peak": {
+   "k": 30,
+   "n": 50,
+   "rate": 0.6,
+   "ci95": [
+    0.4618,
+    0.7239
+   ]
+  },
+  "not_confirmed_misses_where_pick_matches_other_upload": {
+   "k": 7,
+   "n": 15,
+   "rate": 0.4667,
+   "ci95": [
+    0.2481,
+    0.6988
+   ]
+  },
+  "not_confirmed_songs_pick_matches_either_upload": {
+   "k": 11,
+   "n": 19,
+   "rate": 0.5789,
+   "ci95": [
+    0.3628,
+    0.7686
+   ]
+  },
+  "prominence_low_tercile_among_not_confirmed": {
+   "k": 9,
+   "n": 19,
+   "rate": 0.4737,
+   "ci95": [
+    0.2733,
+    0.6829
+   ]
+  },
+  "prominence_low_tercile_among_confirmed": {
+   "k": 8,
+   "n": 31,
+   "rate": 0.2581,
+   "ci95": [
+    0.137,
+    0.4325
+   ]
+  },
+  "weak_label_any": {
+   "definition": "low prominence tercile OR second upload disagrees",
+   "weak": {
+    "n": 58,
+    "top1": {
+     "k": 21,
+     "n": 58,
+     "rate": 0.3621,
+     "ci95": [
+      0.2505,
+      0.4907
+     ]
+    },
+    "top3": {
+     "k": 36,
+     "n": 58,
+     "rate": 0.6207,
+     "ci95": [
+      0.492,
+      0.7344
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 16,
+     "n": 58,
+     "rate": 0.2759,
+     "ci95": [
+      0.1775,
+      0.402
+     ]
+    },
+    "randomTop1": 0.1333,
+    "medianDistanceSec": 20.0,
+    "smallSample": false
+   },
+   "not_weak": {
+    "n": 86,
+    "top1": {
+     "k": 53,
+     "n": 86,
+     "rate": 0.6163,
+     "ci95": [
+      0.5106,
+      0.712
+     ]
+    },
+    "top3": {
+     "k": 73,
+     "n": 86,
+     "rate": 0.8488,
+     "ci95": [
+      0.7584,
+      0.9095
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 52,
+     "n": 86,
+     "rate": 0.6047,
+     "ci95": [
+      0.499,
+      0.7014
+     ]
+    },
+    "randomTop1": 0.1329,
+    "medianDistanceSec": 5.4,
+    "smallSample": false
+   },
+   "share_of_misses_with_weak_label": {
+    "k": 37,
+    "n": 70,
+    "rate": 0.5286,
+    "ci95": [
+     0.4132,
+     0.641
+    ]
+   },
+   "fisher_p_top1": 0.0038
+  },
+  "strong_label": {
+   "definition": "high prominence tercile AND (confirmed or no second upload)",
+   "n": 44,
+   "top1": {
+    "k": 29,
+    "n": 44,
+    "rate": 0.6591,
+    "ci95": [
+     0.5114,
+     0.7812
+    ]
+   },
+   "top3": {
+    "k": 38,
+    "n": 44,
+    "rate": 0.8636,
+    "ci95": [
+     0.7329,
+     0.936
+    ]
+   },
+   "firstChorusTop1": {
+    "k": 24,
+    "n": 44,
+    "rate": 0.5455,
+    "ci95": [
+     0.4007,
+     0.6829
+    ]
+   },
+   "randomTop1": 0.1298,
+   "medianDistanceSec": 5.3,
+   "smallSample": false
+  },
+  "position_x_label_strata": {
+   "peak_before_1:00": {
+    "weak_label": {
+     "n": 31,
+     "top1": {
+      "k": 20,
+      "n": 31,
+      "rate": 0.6452,
+      "ci95": [
+       0.4695,
+       0.7888
+      ]
+     },
+     "top3": {
+      "k": 30,
+      "n": 31,
+      "rate": 0.9677,
+      "ci95": [
+       0.8381,
+       0.9943
+      ]
+     },
+     "firstChorusTop1": {
+      "k": 16,
+      "n": 31,
+      "rate": 0.5161,
+      "ci95": [
+       0.3484,
+       0.6803
+      ]
+     },
+     "randomTop1": 0.1354,
+     "medianDistanceSec": 8.5,
+     "smallSample": false
+    },
+    "not_weak_label": {
+     "n": 62,
+     "top1": {
+      "k": 50,
+      "n": 62,
+      "rate": 0.8065,
+      "ci95": [
+       0.6915,
+       0.8857
+      ]
+     },
+     "top3": {
+      "k": 61,
+      "n": 62,
+      "rate": 0.9839,
+      "ci95": [
+       0.9141,
+       0.9971
+      ]
+     },
+     "firstChorusTop1": {
+      "k": 51,
+      "n": 62,
+      "rate": 0.8226,
+      "ci95": [
+       0.7096,
+       0.8979
+      ]
+     },
+     "randomTop1": 0.1357,
+     "medianDistanceSec": 3.6,
+     "smallSample": false
+    },
+    "confirmed": {
+     "n": 27,
+     "top1": {
+      "k": 23,
+      "n": 27,
+      "rate": 0.8519,
+      "ci95": [
+       0.6752,
+       0.9408
+      ]
+     },
+     "top3": {
+      "k": 27,
+      "n": 27,
+      "rate": 1.0,
+      "ci95": [
+       0.8754,
+       1.0
+      ]
+     },
+     "firstChorusTop1": {
+      "k": 17,
+      "n": 27,
+      "rate": 0.6296,
+      "ci95": [
+       0.4423,
+       0.7847
+      ]
+     },
+     "randomTop1": 0.1327,
+     "medianDistanceSec": 3.5,
+     "smallSample": false
+    },
+    "not_confirmed": {
+     "n": 7,
+     "top1": {
+      "k": 4,
+      "n": 7,
+      "rate": 0.5714,
+      "ci95": [
+       0.2505,
+       0.8418
+      ]
+     },
+     "top3": {
+      "k": 7,
+      "n": 7,
+      "rate": 1.0,
+      "ci95": [
+       0.6457,
+       1.0
+      ]
+     },
+     "firstChorusTop1": {
+      "k": 4,
+      "n": 7,
+      "rate": 0.5714,
+      "ci95": [
+       0.2505,
+       0.8418
+      ]
+     },
+     "randomTop1": 0.1349,
+     "medianDistanceSec": 8.5,
+     "smallSample": true
+    },
+    "no_second_upload": {
+     "n": 59,
+     "top1": {
+      "k": 43,
+      "n": 59,
+      "rate": 0.7288,
+      "ci95": [
+       0.604,
+       0.8256
+      ]
+     },
+     "top3": {
+      "k": 57,
+      "n": 59,
+      "rate": 0.9661,
+      "ci95": [
+       0.8846,
+       0.9907
+      ]
+     },
+     "firstChorusTop1": {
+      "k": 46,
+      "n": 59,
+      "rate": 0.7797,
+      "ci95": [
+       0.6587,
+       0.8665
+      ]
+     },
+     "randomTop1": 0.1371,
+     "medianDistanceSec": 5.1,
+     "smallSample": false
+    },
+    "prominence_low": {
+     "n": 26,
+     "top1": {
+      "k": 18,
+      "n": 26,
+      "rate": 0.6923,
+      "ci95": [
+       0.5001,
+       0.835
+      ]
+     },
+     "top3": {
+      "k": 25,
+      "n": 26,
+      "rate": 0.9615,
+      "ci95": [
+       0.8111,
+       0.9932
+      ]
+     },
+     "firstChorusTop1": {
+      "k": 13,
+      "n": 26,
+      "rate": 0.5,
+      "ci95": [
+       0.3206,
+       0.6794
+      ]
+     },
+     "randomTop1": 0.1345,
+     "medianDistanceSec": 8.2,
+     "smallSample": false
+    },
+    "prominence_mid": {
+     "n": 33,
+     "top1": {
+      "k": 25,
+      "n": 33,
+      "rate": 0.7576,
+      "ci95": [
+       0.5898,
+       0.8717
+      ]
+     },
+     "top3": {
+      "k": 33,
+      "n": 33,
+      "rate": 1.0,
+      "ci95": [
+       0.8957,
+       1.0
+      ]
+     },
+     "firstChorusTop1": {
+      "k": 29,
+      "n": 33,
+      "rate": 0.8788,
+      "ci95": [
+       0.7267,
+       0.9518
+      ]
+     },
+     "randomTop1": 0.1386,
+     "medianDistanceSec": 3.3,
+     "smallSample": false
+    },
+    "prominence_high": {
+     "n": 34,
+     "top1": {
+      "k": 27,
+      "n": 34,
+      "rate": 0.7941,
+      "ci95": [
+       0.632,
+       0.8965
+      ]
+     },
+     "top3": {
+      "k": 33,
+      "n": 34,
+      "rate": 0.9706,
+      "ci95": [
+       0.8508,
+       0.9948
+      ]
+     },
+     "firstChorusTop1": {
+      "k": 25,
+      "n": 34,
+      "rate": 0.7353,
+      "ci95": [
+       0.5688,
+       0.854
+      ]
+     },
+     "randomTop1": 0.1336,
+     "medianDistanceSec": 3.7,
+     "smallSample": false
+    }
+   },
+   "peak_at_or_after_1:00": {
+    "weak_label": {
+     "n": 27,
+     "top1": {
+      "k": 1,
+      "n": 27,
+      "rate": 0.037,
+      "ci95": [
+       0.0066,
+       0.1828
+      ]
+     },
+     "top3": {
+      "k": 6,
+      "n": 27,
+      "rate": 0.2222,
+      "ci95": [
+       0.1061,
+       0.4076
+      ]
+     },
+     "firstChorusTop1": {
+      "k": 0,
+      "n": 27,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1246
+      ]
+     },
+     "randomTop1": 0.1308,
+     "medianDistanceSec": 47.3,
+     "smallSample": false
+    },
+    "not_weak_label": {
+     "n": 24,
+     "top1": {
+      "k": 3,
+      "n": 24,
+      "rate": 0.125,
+      "ci95": [
+       0.0434,
+       0.31
+      ]
+     },
+     "top3": {
+      "k": 12,
+      "n": 24,
+      "rate": 0.5,
+      "ci95": [
+       0.3143,
+       0.6857
+      ]
+     },
+     "firstChorusTop1": {
+      "k": 1,
+      "n": 24,
+      "rate": 0.0417,
+      "ci95": [
+       0.0074,
+       0.2024
+      ]
+     },
+     "randomTop1": 0.1257,
+     "medianDistanceSec": 36.4,
+     "smallSample": false
+    },
+    "confirmed": {
+     "n": 4,
+     "top1": {
+      "k": 1,
+      "n": 4,
+      "rate": 0.25,
+      "ci95": [
+       0.0456,
+       0.6994
+      ]
+     },
+     "top3": {
+      "k": 3,
+      "n": 4,
+      "rate": 0.75,
+      "ci95": [
+       0.3006,
+       0.9544
+      ]
+     },
+     "firstChorusTop1": {
+      "k": 0,
+      "n": 4,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.4899
+      ]
+     },
+     "randomTop1": 0.1271,
+     "medianDistanceSec": 30.8,
+     "smallSample": true
+    },
+    "not_confirmed": {
+     "n": 12,
+     "top1": {
+      "k": 0,
+      "n": 12,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2425
+      ]
+     },
+     "top3": {
+      "k": 2,
+      "n": 12,
+      "rate": 0.1667,
+      "ci95": [
+       0.047,
+       0.448
+      ]
+     },
+     "firstChorusTop1": {
+      "k": 0,
+      "n": 12,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2425
+      ]
+     },
+     "randomTop1": 0.1235,
+     "medianDistanceSec": 47.0,
+     "smallSample": true
+    },
+    "no_second_upload": {
+     "n": 35,
+     "top1": {
+      "k": 3,
+      "n": 35,
+      "rate": 0.0857,
+      "ci95": [
+       0.0296,
+       0.2238
+      ]
+     },
+     "top3": {
+      "k": 13,
+      "n": 35,
+      "rate": 0.3714,
+      "ci95": [
+       0.2317,
+       0.5366
+      ]
+     },
+     "firstChorusTop1": {
+      "k": 1,
+      "n": 35,
+      "rate": 0.0286,
+      "ci95": [
+       0.0051,
+       0.1453
+      ]
+     },
+     "randomTop1": 0.1303,
+     "medianDistanceSec": 41.9,
+     "smallSample": false
+    },
+    "prominence_low": {
+     "n": 22,
+     "top1": {
+      "k": 1,
+      "n": 22,
+      "rate": 0.0455,
+      "ci95": [
+       0.0081,
+       0.218
+      ]
+     },
+     "top3": {
+      "k": 6,
+      "n": 22,
+      "rate": 0.2727,
+      "ci95": [
+       0.1315,
+       0.4815
+      ]
+     },
+     "firstChorusTop1": {
+      "k": 0,
+      "n": 22,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1487
+      ]
+     },
+     "randomTop1": 0.1324,
+     "medianDistanceSec": 48.0,
+     "smallSample": false
+    },
+    "prominence_mid": {
+     "n": 15,
+     "top1": {
+      "k": 1,
+      "n": 15,
+      "rate": 0.0667,
+      "ci95": [
+       0.0119,
+       0.2982
+      ]
+     },
+     "top3": {
+      "k": 4,
+      "n": 15,
+      "rate": 0.2667,
+      "ci95": [
+       0.109,
+       0.5195
+      ]
+     },
+     "firstChorusTop1": {
+      "k": 1,
+      "n": 15,
+      "rate": 0.0667,
+      "ci95": [
+       0.0119,
+       0.2982
+      ]
+     },
+     "randomTop1": 0.1258,
+     "medianDistanceSec": 39.2,
+     "smallSample": true
+    },
+    "prominence_high": {
+     "n": 14,
+     "top1": {
+      "k": 2,
+      "n": 14,
+      "rate": 0.1429,
+      "ci95": [
+       0.0401,
+       0.3994
+      ]
+     },
+     "top3": {
+      "k": 8,
+      "n": 14,
+      "rate": 0.5714,
+      "ci95": [
+       0.3259,
+       0.7862
+      ]
+     },
+     "firstChorusTop1": {
+      "k": 0,
+      "n": 14,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.2153
+      ]
+     },
+     "randomTop1": 0.1251,
+     "medianDistanceSec": 34.5,
+     "smallSample": true
+    }
+   }
+  },
+  "late_peak_share_by_label": {
+   "weak_label": {
+    "k": 27,
+    "n": 58,
+    "rate": 0.4655,
+    "ci95": [
+     0.3433,
+     0.592
+    ]
+   },
+   "not_weak_label": {
+    "k": 24,
+    "n": 86,
+    "rate": 0.2791,
+    "ci95": [
+     0.1953,
+     0.3817
+    ]
+   },
+   "confirmed": {
+    "k": 4,
+    "n": 31,
+    "rate": 0.129,
+    "ci95": [
+     0.0513,
+     0.2885
+    ]
+   },
+   "not_confirmed": {
+    "k": 12,
+    "n": 19,
+    "rate": 0.6316,
+    "ci95": [
+     0.4104,
+     0.8085
+    ]
+   }
+  },
+  "logit_hit1_on_late_peak_and_weak_label": {
+   "late_peak_(starts_at_or_after_1:00)": {
+    "odds_ratio": 0.029,
+    "or_ci95": [
+     0.009,
+     0.091
+    ],
+    "p": 0.0
+   },
+   "weak_label": {
+    "odds_ratio": 0.404,
+    "or_ci95": [
+     0.167,
+     0.98
+    ],
+    "p": 0.0449
+   }
+  },
+  "second_upload_by_label_position": {
+   "label_peak_before_1:00": {
+    "k": 7,
+    "n": 34,
+    "rate": 0.2059,
+    "ci95": [
+     0.1035,
+     0.368
+    ]
+   },
+   "label_peak_at_or_after_1:00": {
+    "k": 12,
+    "n": 16,
+    "rate": 0.75,
+    "ci95": [
+     0.505,
+     0.8982
+    ]
+   },
+   "meaning": "share of labels the other upload DISAGREES with, by where our label puts the peak",
+   "late_label_disagreements_where_other_upload_peaks_before_1:00": {
+    "k": 6,
+    "n": 12,
+    "rate": 0.5,
+    "ci95": [
+     0.2538,
+     0.7462
+    ]
+   }
+  }
+ },
+ "sample_size": {
+  "model_vs_first_chorus_top1": {
+   "model_only_hits": 17,
+   "first_chorus_only_hits": 11,
+   "mcnemar_exact_p": 0.3449,
+   "model": {
+    "k": 74,
+    "n": 144,
+    "rate": 0.5139,
+    "ci95": [
+     0.433,
+     0.5941
+    ]
+   },
+   "first_chorus": {
+    "k": 68,
+    "n": 144,
+    "rate": 0.4722,
+    "ci95": [
+     0.3925,
+     0.5534
+    ]
+   }
+  },
+  "top1_ci_halfwidth_pp_at_n144": 8.1,
+  "n_for_plus_minus_5pp_at_p50": 385,
+  "min_detectable_difference_pp_two_groups_of_72_80pct_power": 23.3
+ },
+ "label_filter_context": {
+  "supplied_pop_songs_in_labels_json": 207,
+  "by_status": {
+   "usable": 144,
+   "no label (not_fetched)": 7,
+   "graph is a ramp": 46,
+   "no label (no_heatmap)": 3,
+   "peak pinned to the start": 7
+  },
+  "note": "labels pinned to the start/end or ramp-shaped graphs were removed before any scoring (engine/quality.py)"
+ },
+ "per_song": [
+  {
+   "id": "gr-alex-velea-x-antonia-ne-certam-sa-ne-impacam",
+   "title": "Ne certam sa ne impacam",
+   "video_type": "music_video",
+   "duration": 158.5,
+   "trueStart": 59.5,
+   "predStart": 41.45,
+   "distanceSec": 18.05,
+   "toleranceSec": 10.65,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.376,
+   "prominence": 0.758,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.489,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-alina-eremia-69",
+   "title": "69",
+   "video_type": "music_video",
+   "duration": 180.2,
+   "trueStart": 36.0,
+   "predStart": 43.77,
+   "distanceSec": 7.77,
+   "toleranceSec": 11.1,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.2,
+   "prominence": 0.62,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.704,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-alina-eremia-a-fost-o-nebunie",
+   "title": "A Fost O Nebunie",
+   "video_type": "music_video",
+   "duration": 207.1,
+   "trueStart": 41.0,
+   "predStart": 43.58,
+   "distanceSec": 2.58,
+   "toleranceSec": 11.62,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.198,
+   "prominence": 0.884,
+   "prominenceTercile": "high",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 0.974,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-alina-eremia-as-da",
+   "title": "AS DA",
+   "video_type": "music_video",
+   "duration": 196.6,
+   "trueStart": 33.5,
+   "predStart": 34.58,
+   "distanceSec": 1.08,
+   "toleranceSec": 11.42,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.17,
+   "prominence": 0.863,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 1.016,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-alina-eremia-cand-luminile-se-sting",
+   "title": "Cand Luminile Se Sting",
+   "video_type": "music_video",
+   "duration": 240.0,
+   "trueStart": 93.5,
+   "predStart": 50.41,
+   "distanceSec": 43.09,
+   "toleranceSec": 12.28,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 2,
+   "peakRelPos": 0.39,
+   "prominence": 0.674,
+   "prominenceTercile": "low",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": -1.715,
+   "pickMatchesSecondUpload": false
+  },
+  {
+   "id": "gr-alina-eremia-feat-grasu-xxl-imi-dai-curaj",
+   "title": "Imi Dai Curaj",
+   "video_type": "music_video",
+   "duration": 260.2,
+   "trueStart": 100.0,
+   "predStart": 65.04,
+   "distanceSec": 34.96,
+   "toleranceSec": 12.68,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.384,
+   "prominence": 0.209,
+   "prominenceTercile": "low",
+   "labelConfirmation": "not_confirmed",
+   "predReplayLevel": 0.461,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-alina-eremia-feat-vunk-imbracati-sau-goi",
+   "title": "Imbracati sau Goi",
+   "video_type": "music_video",
+   "duration": 173.1,
+   "trueStart": 84.0,
+   "predStart": 119.47,
+   "distanceSec": 35.47,
+   "toleranceSec": 10.95,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.485,
+   "prominence": 0.087,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": -0.447,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-alina-eremia-noapte-alb",
+   "title": "Noapte Albă",
+   "video_type": "music_video",
+   "duration": 136.9,
+   "trueStart": 22.0,
+   "predStart": 25.17,
+   "distanceSec": 3.17,
+   "toleranceSec": 10.21,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.161,
+   "prominence": 0.911,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.987,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-alina-eremia-nu-te-mai-a-tept",
+   "title": "Nu te mai aștept",
+   "video_type": "official_audio",
+   "duration": 182.6,
+   "trueStart": 38.5,
+   "predStart": 38.92,
+   "distanceSec": 0.42,
+   "toleranceSec": 11.13,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.211,
+   "prominence": 0.937,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 1.0,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-alina-eremia-poarta-ma",
+   "title": "Poarta-ma",
+   "video_type": "official_audio",
+   "duration": 224.6,
+   "trueStart": 49.5,
+   "predStart": 49.2,
+   "distanceSec": 0.3,
+   "toleranceSec": 11.95,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.22,
+   "prominence": 0.948,
+   "prominenceTercile": "high",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 1.0,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-alina-eremia-pune-m-la-loc",
+   "title": "Pune-mă la loc",
+   "video_type": "music_video",
+   "duration": 182.5,
+   "trueStart": 30.5,
+   "predStart": 34.78,
+   "distanceSec": 4.28,
+   "toleranceSec": 11.13,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.167,
+   "prominence": 0.824,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 0.921,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-alina-eremia-tatuaj",
+   "title": "Tatuaj",
+   "video_type": "official_audio",
+   "duration": 205.2,
+   "trueStart": 57.0,
+   "predStart": 41.38,
+   "distanceSec": 15.62,
+   "toleranceSec": 11.59,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 2,
+   "peakRelPos": 0.278,
+   "prominence": 0.698,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.968,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-alina-eremia-vorbe-pe-dos",
+   "title": "Vorbe Pe Dos",
+   "video_type": "music_video",
+   "duration": 236.9,
+   "trueStart": 53.5,
+   "predStart": 55.24,
+   "distanceSec": 1.74,
+   "toleranceSec": 12.21,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.226,
+   "prominence": 0.577,
+   "prominenceTercile": "low",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 0.948,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-alina-eremia-x-oscar-umeri-de-piatra",
+   "title": "Umeri de piatra",
+   "video_type": "music_video",
+   "duration": 206.7,
+   "trueStart": 70.0,
+   "predStart": 50.69,
+   "distanceSec": 19.31,
+   "toleranceSec": 11.63,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 3,
+   "peakRelPos": 0.339,
+   "prominence": 0.869,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.467,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-alina-tu-esti-vara-mea",
+   "title": "Tu Esti Vara Mea",
+   "video_type": "music_video",
+   "duration": 186.0,
+   "trueStart": 24.5,
+   "predStart": 33.04,
+   "distanceSec": 8.54,
+   "toleranceSec": 11.2,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.132,
+   "prominence": 0.487,
+   "prominenceTercile": "low",
+   "labelConfirmation": "not_confirmed",
+   "predReplayLevel": 0.216,
+   "pickMatchesSecondUpload": false
+  },
+  {
+   "id": "gr-ami-ador-ador",
+   "title": "Ador, Ador",
+   "video_type": "music_video",
+   "duration": 150.1,
+   "trueStart": 33.0,
+   "predStart": 37.5,
+   "distanceSec": 4.5,
+   "toleranceSec": 10.49,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.22,
+   "prominence": 0.855,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.956,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-ami-dulce-simfonie",
+   "title": "Dulce Simfonie",
+   "video_type": "music_video",
+   "duration": 174.3,
+   "trueStart": 39.0,
+   "predStart": 39.73,
+   "distanceSec": 0.73,
+   "toleranceSec": 10.96,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.224,
+   "prominence": 0.926,
+   "prominenceTercile": "high",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 1.01,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-ami-feat-tata-vlad-enigma",
+   "title": "Enigma",
+   "video_type": "music_video",
+   "duration": 173.4,
+   "trueStart": 62.5,
+   "predStart": 46.6,
+   "distanceSec": 15.9,
+   "toleranceSec": 10.94,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 3,
+   "peakRelPos": 0.36,
+   "prominence": 0.905,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.83,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-ami-fluturi",
+   "title": "Fluturi",
+   "video_type": "music_video",
+   "duration": 182.1,
+   "trueStart": 34.5,
+   "predStart": 34.02,
+   "distanceSec": 0.48,
+   "toleranceSec": 11.11,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.189,
+   "prominence": 0.889,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 1.0,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-ami-interstelar",
+   "title": "INTERSTELAR",
+   "video_type": "music_video",
+   "duration": 175.1,
+   "trueStart": 43.0,
+   "predStart": 43.21,
+   "distanceSec": 0.21,
+   "toleranceSec": 10.98,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.246,
+   "prominence": 0.855,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 1.013,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-ami-nostalgia",
+   "title": "Nostalgia",
+   "video_type": "music_video",
+   "duration": 194.7,
+   "trueStart": 82.0,
+   "predStart": 43.38,
+   "distanceSec": 38.62,
+   "toleranceSec": 11.39,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.421,
+   "prominence": 0.903,
+   "prominenceTercile": "high",
+   "labelConfirmation": "not_confirmed",
+   "predReplayLevel": 0.85,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-ami-nostalgia-de-craciun",
+   "title": "Nostalgia de Craciun",
+   "video_type": "music_video",
+   "duration": 192.8,
+   "trueStart": 83.5,
+   "predStart": 44.3,
+   "distanceSec": 39.2,
+   "toleranceSec": 11.35,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 3,
+   "peakRelPos": 0.433,
+   "prominence": 0.8,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 0.04,
+   "pickMatchesSecondUpload": false
+  },
+  {
+   "id": "gr-ami-sa-danseze-fetele",
+   "title": "Sa Danseze Fetele",
+   "video_type": "music_video",
+   "duration": 207.5,
+   "trueStart": 110.0,
+   "predStart": 48.16,
+   "distanceSec": 61.84,
+   "toleranceSec": 11.64,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.53,
+   "prominence": 0.831,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.048,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-antonia-como-ay",
+   "title": "Como Ay",
+   "video_type": "official_audio",
+   "duration": 187.8,
+   "trueStart": 126.0,
+   "predStart": 31.37,
+   "distanceSec": 94.63,
+   "toleranceSec": 11.25,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.671,
+   "prominence": 0.769,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": -0.197,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-antonia-dream-about-my-face",
+   "title": "Dream About My Face",
+   "video_type": "music_video",
+   "duration": 235.2,
+   "trueStart": 53.5,
+   "predStart": 58.91,
+   "distanceSec": 5.41,
+   "toleranceSec": 12.19,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.227,
+   "prominence": 0.931,
+   "prominenceTercile": "high",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 0.975,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-antonia-feat-erik-frank-matame",
+   "title": "Matame",
+   "video_type": "lyric",
+   "duration": 175.3,
+   "trueStart": 37.0,
+   "predStart": 26.75,
+   "distanceSec": 10.25,
+   "toleranceSec": 10.98,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.211,
+   "prominence": 0.846,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.629,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-antonia-hotel-lounge",
+   "title": "Hotel Lounge",
+   "video_type": "music_video",
+   "duration": 171.3,
+   "trueStart": 54.0,
+   "predStart": 33.02,
+   "distanceSec": 20.98,
+   "toleranceSec": 10.9,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 3,
+   "peakRelPos": 0.315,
+   "prominence": 0.745,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.176,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-antonia-i-think-i-love-him",
+   "title": "I Think I Love Him",
+   "video_type": "official_audio",
+   "duration": 186.6,
+   "trueStart": 50.5,
+   "predStart": 33.27,
+   "distanceSec": 17.23,
+   "toleranceSec": 11.2,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 2,
+   "peakRelPos": 0.271,
+   "prominence": 0.755,
+   "prominenceTercile": "low",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 0.494,
+   "pickMatchesSecondUpload": false
+  },
+  {
+   "id": "gr-antonia-iubirea-mea",
+   "title": "Iubirea Mea",
+   "video_type": "music_video",
+   "duration": 206.3,
+   "trueStart": 41.5,
+   "predStart": 40.98,
+   "distanceSec": 0.52,
+   "toleranceSec": 11.62,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.201,
+   "prominence": 0.945,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 1.0,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-antonia-jameia",
+   "title": "Jameia",
+   "video_type": "official_audio",
+   "duration": 237.6,
+   "trueStart": 183.5,
+   "predStart": 56.35,
+   "distanceSec": 127.15,
+   "toleranceSec": 12.25,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.772,
+   "prominence": 0.635,
+   "prominenceTercile": "low",
+   "labelConfirmation": "not_confirmed",
+   "predReplayLevel": -0.206,
+   "pickMatchesSecondUpload": false
+  },
+  {
+   "id": "gr-antonia-no-hate",
+   "title": "NO HATE",
+   "video_type": "music_video",
+   "duration": 162.0,
+   "trueStart": 43.5,
+   "predStart": 53.92,
+   "distanceSec": 10.42,
+   "toleranceSec": 10.71,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.268,
+   "prominence": 0.917,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.759,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-antonia-rebound",
+   "title": "Rebound",
+   "video_type": "music_video",
+   "duration": 168.0,
+   "trueStart": 74.0,
+   "predStart": 26.68,
+   "distanceSec": 47.32,
+   "toleranceSec": 10.84,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 3,
+   "peakRelPos": 0.44,
+   "prominence": 0.776,
+   "prominenceTercile": "low",
+   "labelConfirmation": "not_confirmed",
+   "predReplayLevel": 0.091,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-antonia-touch-me",
+   "title": "Touch Me",
+   "video_type": "music_video",
+   "duration": 190.2,
+   "trueStart": 38.5,
+   "predStart": 47.6,
+   "distanceSec": 9.1,
+   "toleranceSec": 11.27,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.202,
+   "prominence": 0.561,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.812,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-antonia-x-oscar-nu-mai-am-pentru-tine",
+   "title": "Nu mai am pentru tine",
+   "video_type": "music_video",
+   "duration": 165.9,
+   "trueStart": 86.5,
+   "predStart": 52.31,
+   "distanceSec": 34.19,
+   "toleranceSec": 10.81,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.522,
+   "prominence": 0.912,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.061,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-carla-s-dreams-karma",
+   "title": "Karma",
+   "video_type": "official_audio",
+   "duration": 217.3,
+   "trueStart": 61.0,
+   "predStart": 50.36,
+   "distanceSec": 10.64,
+   "toleranceSec": 11.83,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.281,
+   "prominence": 0.96,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.797,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-carlas-dreams-acele",
+   "title": "Acele",
+   "video_type": "music_video",
+   "duration": 206.2,
+   "trueStart": 43.0,
+   "predStart": 87.1,
+   "distanceSec": 44.1,
+   "toleranceSec": 11.61,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 2,
+   "peakRelPos": 0.209,
+   "prominence": 0.86,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 0.052,
+   "pickMatchesSecondUpload": false
+  },
+  {
+   "id": "gr-carlas-dreams-feat-inna-p-o-h-u-i",
+   "title": "P.O.H.U.I.",
+   "video_type": "music_video",
+   "duration": 241.9,
+   "trueStart": 106.0,
+   "predStart": 59.35,
+   "distanceSec": 46.65,
+   "toleranceSec": 12.32,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.438,
+   "prominence": 0.432,
+   "prominenceTercile": "low",
+   "labelConfirmation": "not_confirmed",
+   "predReplayLevel": 0.069,
+   "pickMatchesSecondUpload": false
+  },
+  {
+   "id": "gr-carlas-dreams-imperfect",
+   "title": "Imperfect",
+   "video_type": "music_video",
+   "duration": 211.1,
+   "trueStart": 55.0,
+   "predStart": 52.55,
+   "distanceSec": 2.45,
+   "toleranceSec": 11.69,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.261,
+   "prominence": 0.801,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 0.981,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-carlas-dreams-lacrimi-si-pumni-in-pereti",
+   "title": "Lacrimi si Pumni in Pereti",
+   "video_type": "music_video",
+   "duration": 237.9,
+   "trueStart": 44.5,
+   "predStart": 58.7,
+   "distanceSec": 14.2,
+   "toleranceSec": 12.22,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 3,
+   "peakRelPos": 0.187,
+   "prominence": 0.922,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.889,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-carlas-dreams-ne-bucuram-in-ciuda-lor",
+   "title": "Ne Bucuram In Ciuda Lor",
+   "video_type": "music_video",
+   "duration": 199.7,
+   "trueStart": 136.0,
+   "predStart": 141.5,
+   "distanceSec": 5.5,
+   "toleranceSec": 11.48,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.681,
+   "prominence": 0.268,
+   "prominenceTercile": "low",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 0.723,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-carlas-dreams-pana-la-sange",
+   "title": "Pana La Sange",
+   "video_type": "music_video",
+   "duration": 238.6,
+   "trueStart": 52.0,
+   "predStart": 51.9,
+   "distanceSec": 0.1,
+   "toleranceSec": 12.26,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.218,
+   "prominence": 0.884,
+   "prominenceTercile": "high",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 1.0,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-carlas-dreams-secrete",
+   "title": "Secrete",
+   "video_type": "music_video",
+   "duration": 221.6,
+   "trueStart": 53.5,
+   "predStart": 43.61,
+   "distanceSec": 9.89,
+   "toleranceSec": 11.92,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.241,
+   "prominence": 0.948,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.796,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-carlas-dreams-sub-pielea-mea",
+   "title": "Sub Pielea Mea",
+   "video_type": "music_video",
+   "duration": 225.0,
+   "trueStart": 97.0,
+   "predStart": 62.53,
+   "distanceSec": 34.47,
+   "toleranceSec": 11.96,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 2,
+   "peakRelPos": 0.431,
+   "prominence": 0.793,
+   "prominenceTercile": "low",
+   "labelConfirmation": "not_confirmed",
+   "predReplayLevel": 0.526,
+   "pickMatchesSecondUpload": false
+  },
+  {
+   "id": "gr-carlas-dreams-te-rog",
+   "title": "Te Rog",
+   "video_type": "music_video",
+   "duration": 233.9,
+   "trueStart": 172.0,
+   "predStart": 55.43,
+   "distanceSec": 116.57,
+   "toleranceSec": 12.14,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.735,
+   "prominence": 0.839,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "not_confirmed",
+   "predReplayLevel": 0.445,
+   "pickMatchesSecondUpload": false
+  },
+  {
+   "id": "gr-carlas-dreams-unde",
+   "title": "Unde",
+   "video_type": "music_video",
+   "duration": 232.9,
+   "trueStart": 48.0,
+   "predStart": 50.43,
+   "distanceSec": 2.43,
+   "toleranceSec": 12.15,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.206,
+   "prominence": 0.546,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.965,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-carlas-dreams-x-blacklist-baila-conmigo",
+   "title": "Baila Conmigo",
+   "video_type": "music_video",
+   "duration": 203.0,
+   "trueStart": 53.0,
+   "predStart": 39.15,
+   "distanceSec": 13.85,
+   "toleranceSec": 11.52,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 2,
+   "peakRelPos": 0.261,
+   "prominence": 0.883,
+   "prominenceTercile": "high",
+   "labelConfirmation": "not_confirmed",
+   "predReplayLevel": 0.536,
+   "pickMatchesSecondUpload": false
+  },
+  {
+   "id": "gr-dj-project-esti-tot-ce-am",
+   "title": "Esti Tot Ce Am",
+   "video_type": "music_video",
+   "duration": 214.3,
+   "trueStart": 159.0,
+   "predStart": 37.94,
+   "distanceSec": 121.06,
+   "toleranceSec": 11.79,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.742,
+   "prominence": 0.848,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "not_confirmed",
+   "predReplayLevel": -0.116,
+   "pickMatchesSecondUpload": false
+  },
+  {
+   "id": "gr-dj-project-feat-ami-4-camere",
+   "title": "4 Camere",
+   "video_type": "music_video",
+   "duration": 185.9,
+   "trueStart": 48.0,
+   "predStart": 40.98,
+   "distanceSec": 7.02,
+   "toleranceSec": 11.2,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.258,
+   "prominence": 0.861,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 0.929,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-dj-project-feat-andia-retrograd",
+   "title": "Retrograd",
+   "video_type": "music_video",
+   "duration": 222.0,
+   "trueStart": 49.0,
+   "predStart": 45.51,
+   "distanceSec": 3.49,
+   "toleranceSec": 11.91,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.221,
+   "prominence": 0.966,
+   "prominenceTercile": "high",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 0.974,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-dj-project-feat-elena-duminica",
+   "title": "Duminica",
+   "video_type": "music_video",
+   "duration": 193.7,
+   "trueStart": 39.0,
+   "predStart": 39.91,
+   "distanceSec": 0.91,
+   "toleranceSec": 11.37,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.201,
+   "prominence": 0.575,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 1.057,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-dj-project-feat-emaasunt-la-timpul-lor",
+   "title": "La Timpul Lor",
+   "video_type": "music_video",
+   "duration": 207.6,
+   "trueStart": 50.0,
+   "predStart": 50.53,
+   "distanceSec": 0.53,
+   "toleranceSec": 11.62,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.241,
+   "prominence": 0.942,
+   "prominenceTercile": "high",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 0.996,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-dj-project-inca-o-noapte",
+   "title": "Inca O Noapte",
+   "video_type": "official_audio",
+   "duration": 213.8,
+   "trueStart": 49.0,
+   "predStart": 47.6,
+   "distanceSec": 1.4,
+   "toleranceSec": 11.75,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.229,
+   "prominence": 0.794,
+   "prominenceTercile": "low",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 0.993,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-dj-project-lumea-ta",
+   "title": "Lumea Ta",
+   "video_type": "music_video",
+   "duration": 205.4,
+   "trueStart": 43.5,
+   "predStart": 48.0,
+   "distanceSec": 4.5,
+   "toleranceSec": 11.6,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.212,
+   "prominence": 0.481,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.652,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-dj-project-privirea-ta",
+   "title": "Privirea Ta",
+   "video_type": "music_video",
+   "duration": 220.6,
+   "trueStart": 88.5,
+   "predStart": 70.75,
+   "distanceSec": 17.75,
+   "toleranceSec": 11.89,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.401,
+   "prominence": 0.878,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "not_confirmed",
+   "predReplayLevel": 0.555,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-dj-project-soapte",
+   "title": "Soapte",
+   "video_type": "music_video",
+   "duration": 278.2,
+   "trueStart": 66.0,
+   "predStart": 71.49,
+   "distanceSec": 5.49,
+   "toleranceSec": 13.04,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.237,
+   "prominence": 0.838,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.878,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-dj-project-x-holymollymusic-fulgul",
+   "title": "Fulgul",
+   "video_type": "music_video",
+   "duration": 191.0,
+   "trueStart": 63.5,
+   "predStart": 43.58,
+   "distanceSec": 19.92,
+   "toleranceSec": 11.32,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 3,
+   "peakRelPos": 0.333,
+   "prominence": 0.925,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.72,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-dj-project-x-jo-ultimul-sarut",
+   "title": "Ultimul Sarut",
+   "video_type": "music_video",
+   "duration": 172.5,
+   "trueStart": 45.5,
+   "predStart": 45.21,
+   "distanceSec": 0.29,
+   "toleranceSec": 10.93,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.264,
+   "prominence": 0.88,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 1.0,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-dj-project-x-roxen-parte-din-tine",
+   "title": "Parte Din Tine",
+   "video_type": "music_video",
+   "duration": 191.8,
+   "trueStart": 40.5,
+   "predStart": 75.09,
+   "distanceSec": 34.59,
+   "toleranceSec": 11.3,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 2,
+   "peakRelPos": 0.211,
+   "prominence": 0.911,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.719,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-emaa-inim-mpiedicat",
+   "title": "Inimă împiedicată",
+   "video_type": "music_video",
+   "duration": 176.4,
+   "trueStart": 77.0,
+   "predStart": 40.26,
+   "distanceSec": 36.74,
+   "toleranceSec": 11.01,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.437,
+   "prominence": 0.838,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": -0.355,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-emaa-noaptea",
+   "title": "Noaptea",
+   "video_type": "music_video",
+   "duration": 175.3,
+   "trueStart": 43.0,
+   "predStart": 39.38,
+   "distanceSec": 3.62,
+   "toleranceSec": 10.99,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.245,
+   "prominence": 0.924,
+   "prominenceTercile": "high",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 0.973,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-emaa-x-adi-istrate-c-nd-timpul-face-pa-i",
+   "title": "Când timpul face pași",
+   "video_type": "music_video",
+   "duration": 178.6,
+   "trueStart": 116.5,
+   "predStart": 51.5,
+   "distanceSec": 65.0,
+   "toleranceSec": 11.04,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.652,
+   "prominence": 0.874,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.489,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-erika-isac-adolescenta",
+   "title": "Adolescenta",
+   "video_type": "music_video",
+   "duration": 209.7,
+   "trueStart": 94.5,
+   "predStart": 50.23,
+   "distanceSec": 44.27,
+   "toleranceSec": 10.68,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.451,
+   "prominence": 0.81,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.127,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-erika-isac-blestem",
+   "title": "Blestem",
+   "video_type": "music_video",
+   "duration": 162.1,
+   "trueStart": 75.0,
+   "predStart": 40.61,
+   "distanceSec": 34.39,
+   "toleranceSec": 10.72,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.463,
+   "prominence": 0.903,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.3,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-erika-isac-femei-in-parlament",
+   "title": "Femei in Parlament",
+   "video_type": "official_audio",
+   "duration": 170.4,
+   "trueStart": 36.0,
+   "predStart": 46.28,
+   "distanceSec": 10.28,
+   "toleranceSec": 10.88,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.211,
+   "prominence": 0.779,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.467,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-erika-isac-macarena",
+   "title": "Macarena",
+   "video_type": "official_audio",
+   "duration": 156.9,
+   "trueStart": 32.0,
+   "predStart": 51.55,
+   "distanceSec": 19.55,
+   "toleranceSec": 10.59,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 2,
+   "peakRelPos": 0.204,
+   "prominence": 0.903,
+   "prominenceTercile": "high",
+   "labelConfirmation": "not_confirmed",
+   "predReplayLevel": 0.543,
+   "pickMatchesSecondUpload": false
+  },
+  {
+   "id": "gr-erika-isac-push-it",
+   "title": "Push It",
+   "video_type": "official_audio",
+   "duration": 151.5,
+   "trueStart": 44.0,
+   "predStart": 23.5,
+   "distanceSec": 20.5,
+   "toleranceSec": 10.52,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 3,
+   "peakRelPos": 0.29,
+   "prominence": 0.771,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": -0.202,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-erika-isac-x-bruja-dale",
+   "title": "Dale",
+   "video_type": "music_video",
+   "duration": 138.4,
+   "trueStart": 66.5,
+   "predStart": 37.9,
+   "distanceSec": 28.6,
+   "toleranceSec": 10.26,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.481,
+   "prominence": 0.666,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": -0.026,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-erika-isac-yo",
+   "title": "YO",
+   "video_type": "music_video",
+   "duration": 159.2,
+   "trueStart": 70.0,
+   "predStart": 28.14,
+   "distanceSec": 41.86,
+   "toleranceSec": 10.66,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 3,
+   "peakRelPos": 0.44,
+   "prominence": 0.767,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": -0.032,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-florianrus-cu-dorul-meu-de-tine",
+   "title": "Cu dorul meu de tine",
+   "video_type": "music_video",
+   "duration": 227.3,
+   "trueStart": 46.5,
+   "predStart": 46.72,
+   "distanceSec": 0.22,
+   "toleranceSec": 12.01,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.205,
+   "prominence": 0.92,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 1.0,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-florianrus-fa-ma-fa-ma",
+   "title": "Fa-ma, fa-ma",
+   "video_type": "music_video",
+   "duration": 151.1,
+   "trueStart": 46.0,
+   "predStart": 35.32,
+   "distanceSec": 10.68,
+   "toleranceSec": 10.51,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 2,
+   "peakRelPos": 0.304,
+   "prominence": 0.874,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.754,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-florianrus-incet",
+   "title": "Incet",
+   "video_type": "music_video",
+   "duration": 171.5,
+   "trueStart": 38.5,
+   "predStart": 39.24,
+   "distanceSec": 0.74,
+   "toleranceSec": 10.92,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.224,
+   "prominence": 0.872,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.992,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-florianrus-pana-atunci",
+   "title": "Pana atunci",
+   "video_type": "music_video",
+   "duration": 189.1,
+   "trueStart": 40.0,
+   "predStart": 45.14,
+   "distanceSec": 5.14,
+   "toleranceSec": 11.27,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.212,
+   "prominence": 0.912,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.947,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-florianrus-x-holy-molly-at-tea-inimi",
+   "title": "Atâtea inimi",
+   "video_type": "music_video",
+   "duration": 153.5,
+   "trueStart": 32.5,
+   "predStart": 34.25,
+   "distanceSec": 1.75,
+   "toleranceSec": 10.55,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.212,
+   "prominence": 0.824,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.983,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-gran-error-mezzanine",
+   "title": "Mezzanine",
+   "video_type": "music_video",
+   "duration": 164.1,
+   "trueStart": 72.5,
+   "predStart": 30.6,
+   "distanceSec": 41.9,
+   "toleranceSec": 10.78,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 3,
+   "peakRelPos": 0.442,
+   "prominence": 0.901,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": -0.581,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-gran-error-pa-mi",
+   "title": "Pa Mi",
+   "video_type": "music_video",
+   "duration": 167.2,
+   "trueStart": 116.0,
+   "predStart": 34.67,
+   "distanceSec": 81.33,
+   "toleranceSec": 10.83,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.694,
+   "prominence": 0.587,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": -0.144,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-gran-error-shukar",
+   "title": "Shukar",
+   "video_type": "official_audio",
+   "duration": 159.1,
+   "trueStart": 100.0,
+   "predStart": 26.8,
+   "distanceSec": 73.2,
+   "toleranceSec": 10.65,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.629,
+   "prominence": 0.864,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": -0.006,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-gran-error-slow-dance",
+   "title": "Slow Dance",
+   "video_type": "music_video",
+   "duration": 180.0,
+   "trueStart": 38.0,
+   "predStart": 36.2,
+   "distanceSec": 1.8,
+   "toleranceSec": 11.06,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.211,
+   "prominence": 0.807,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "not_confirmed",
+   "predReplayLevel": 0.962,
+   "pickMatchesSecondUpload": false
+  },
+  {
+   "id": "gr-gran-error-x-alfie-arcuri-buona-sera",
+   "title": "Buona Sera",
+   "video_type": "music_video",
+   "duration": 135.5,
+   "trueStart": 32.5,
+   "predStart": 24.4,
+   "distanceSec": 8.1,
+   "toleranceSec": 10.19,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.24,
+   "prominence": 0.89,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.771,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-gran-error-x-antonia-levitate",
+   "title": "Levitate",
+   "video_type": "music_video",
+   "duration": 134.4,
+   "trueStart": 27.0,
+   "predStart": 31.79,
+   "distanceSec": 4.79,
+   "toleranceSec": 10.17,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.201,
+   "prominence": 0.656,
+   "prominenceTercile": "low",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 0.727,
+   "pickMatchesSecondUpload": false
+  },
+  {
+   "id": "gr-gran-error-x-elvana-gjata-besame-en-rio",
+   "title": "Besame En Rio",
+   "video_type": "music_video",
+   "duration": 174.3,
+   "trueStart": 48.0,
+   "predStart": 32.41,
+   "distanceSec": 15.59,
+   "toleranceSec": 10.98,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 2,
+   "peakRelPos": 0.275,
+   "prominence": 0.878,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.531,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-gran-error-x-elvana-gjata-x-antonia-clap-clap",
+   "title": "CLAP CLAP",
+   "video_type": "music_video",
+   "duration": 145.4,
+   "trueStart": 23.5,
+   "predStart": 32.28,
+   "distanceSec": 8.78,
+   "toleranceSec": 10.37,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.162,
+   "prominence": 0.576,
+   "prominenceTercile": "low",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 0.76,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-gran-error-x-minelli-chop-chop",
+   "title": "Chop Chop",
+   "video_type": "official_audio",
+   "duration": 149.7,
+   "trueStart": 30.0,
+   "predStart": 29.26,
+   "distanceSec": 0.74,
+   "toleranceSec": 10.49,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.2,
+   "prominence": 0.917,
+   "prominenceTercile": "high",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 1.0,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-gran-error-x-wrs-i-like-it",
+   "title": "I Like It",
+   "video_type": "music_video",
+   "duration": 191.5,
+   "trueStart": 42.0,
+   "predStart": 44.42,
+   "distanceSec": 2.42,
+   "toleranceSec": 11.32,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.219,
+   "prominence": 0.814,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.969,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-inna-10-minutes",
+   "title": "10 Minutes",
+   "video_type": "music_video",
+   "duration": 211.7,
+   "trueStart": 68.0,
+   "predStart": 61.32,
+   "distanceSec": 6.68,
+   "toleranceSec": 11.72,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.321,
+   "prominence": 0.881,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.798,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-inna-feat-play-win-inndia",
+   "title": "INNdiA",
+   "video_type": "lyric",
+   "duration": 218.0,
+   "trueStart": 48.0,
+   "predStart": 49.88,
+   "distanceSec": 1.88,
+   "toleranceSec": 11.86,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.22,
+   "prominence": 0.933,
+   "prominenceTercile": "high",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 0.973,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-inna-flashbacks",
+   "title": "Flashbacks",
+   "video_type": "official_audio",
+   "duration": 177.7,
+   "trueStart": 39.0,
+   "predStart": 38.75,
+   "distanceSec": 0.25,
+   "toleranceSec": 11.04,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.219,
+   "prominence": 0.873,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 1.0,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-inna-july",
+   "title": "July",
+   "video_type": "official_audio",
+   "duration": 239.4,
+   "trueStart": 69.0,
+   "predStart": 43.63,
+   "distanceSec": 25.37,
+   "toleranceSec": 12.25,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 3,
+   "peakRelPos": 0.288,
+   "prominence": 0.906,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.685,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-inna-ra",
+   "title": "RA",
+   "video_type": "music_video",
+   "duration": 190.8,
+   "trueStart": 34.5,
+   "predStart": 41.98,
+   "distanceSec": 7.48,
+   "toleranceSec": 11.3,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.181,
+   "prominence": 0.586,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.916,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-inna-wow",
+   "title": "WOW",
+   "video_type": "music_video",
+   "duration": 292.5,
+   "trueStart": 167.0,
+   "predStart": 74.4,
+   "distanceSec": 92.6,
+   "toleranceSec": 13.32,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.571,
+   "prominence": 0.316,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": -0.188,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-inna-x-florianrus-7-dias",
+   "title": "7 Dias",
+   "video_type": "official_audio",
+   "duration": 162.2,
+   "trueStart": 40.5,
+   "predStart": 38.68,
+   "distanceSec": 1.82,
+   "toleranceSec": 10.72,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.25,
+   "prominence": 0.827,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.995,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-inna-x-sean-paul-up",
+   "title": "Up",
+   "video_type": "music_video",
+   "duration": 149.5,
+   "trueStart": 34.5,
+   "predStart": 29.14,
+   "distanceSec": 5.36,
+   "toleranceSec": 10.49,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.231,
+   "prominence": 0.876,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 0.864,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-inna-yalla",
+   "title": "Yalla",
+   "video_type": "music_video",
+   "duration": 196.5,
+   "trueStart": 56.0,
+   "predStart": 50.62,
+   "distanceSec": 5.38,
+   "toleranceSec": 11.4,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.285,
+   "prominence": 0.903,
+   "prominenceTercile": "high",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 0.829,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-irina-rimes-beau",
+   "title": "Beau",
+   "video_type": "official_audio",
+   "duration": 226.8,
+   "trueStart": 45.5,
+   "predStart": 45.6,
+   "distanceSec": 0.1,
+   "toleranceSec": 12.0,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.201,
+   "prominence": 0.855,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "not_confirmed",
+   "predReplayLevel": 1.0,
+   "pickMatchesSecondUpload": false
+  },
+  {
+   "id": "gr-irina-rimes-cel-mai-bun-prieten",
+   "title": "Cel Mai Bun Prieten",
+   "video_type": "music_video",
+   "duration": 177.9,
+   "trueStart": 41.0,
+   "predStart": 42.4,
+   "distanceSec": 1.4,
+   "toleranceSec": 11.05,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.23,
+   "prominence": 0.916,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.992,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-irina-rimes-feat-killa-fonic-bandana",
+   "title": "Bandana",
+   "video_type": "music_video",
+   "duration": 214.9,
+   "trueStart": 103.0,
+   "predStart": 58.51,
+   "distanceSec": 44.49,
+   "toleranceSec": 11.77,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.479,
+   "prominence": 0.933,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.369,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-irina-rimes-gelos",
+   "title": "Gelos",
+   "video_type": "music_video",
+   "duration": 218.8,
+   "trueStart": 48.0,
+   "predStart": 45.63,
+   "distanceSec": 2.37,
+   "toleranceSec": 11.85,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.219,
+   "prominence": 0.906,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.99,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-irina-rimes-iubirea-noastra-muta",
+   "title": "Iubirea Noastra Muta",
+   "video_type": "music_video",
+   "duration": 225.0,
+   "trueStart": 143.0,
+   "predStart": 44.49,
+   "distanceSec": 98.51,
+   "toleranceSec": 11.96,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.635,
+   "prominence": 0.73,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.523,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-irina-rimes-neiubita-ta",
+   "title": "Neiubita ta",
+   "video_type": "music_video",
+   "duration": 189.1,
+   "trueStart": 46.0,
+   "predStart": 47.34,
+   "distanceSec": 1.34,
+   "toleranceSec": 11.28,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.243,
+   "prominence": 0.874,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.994,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-irina-rimes-s-nu-ui-i-c-t-te-am-iubit",
+   "title": "Să nu uiți cât te-am iubit",
+   "video_type": "official_audio",
+   "duration": 195.7,
+   "trueStart": 44.0,
+   "predStart": 49.3,
+   "distanceSec": 5.3,
+   "toleranceSec": 11.39,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.225,
+   "prominence": 0.916,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.902,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-irina-rimes-visele",
+   "title": "Visele",
+   "video_type": "music_video",
+   "duration": 199.0,
+   "trueStart": 52.5,
+   "predStart": 31.28,
+   "distanceSec": 21.22,
+   "toleranceSec": 11.47,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 2,
+   "peakRelPos": 0.264,
+   "prominence": 0.748,
+   "prominenceTercile": "low",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 0.877,
+   "pickMatchesSecondUpload": false
+  },
+  {
+   "id": "gr-manuel-riva-x-olivia-addams-lalele",
+   "title": "Lalele",
+   "video_type": "music_video",
+   "duration": 200.9,
+   "trueStart": 110.5,
+   "predStart": 35.25,
+   "distanceSec": 75.25,
+   "toleranceSec": 11.52,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.55,
+   "prominence": 0.815,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": -0.238,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-minelli-bug-a-boo",
+   "title": "Bug a Boo",
+   "video_type": "music_video",
+   "duration": 204.8,
+   "trueStart": 54.5,
+   "predStart": 44.21,
+   "distanceSec": 10.29,
+   "toleranceSec": 11.58,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.266,
+   "prominence": 0.62,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.556,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-minelli-full-option",
+   "title": "Full Option",
+   "video_type": "music_video",
+   "duration": 166.7,
+   "trueStart": 35.0,
+   "predStart": 34.13,
+   "distanceSec": 0.87,
+   "toleranceSec": 10.8,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.21,
+   "prominence": 0.821,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.999,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-minelli-memories",
+   "title": "Memories",
+   "video_type": "official_audio",
+   "duration": 149.0,
+   "trueStart": 40.5,
+   "predStart": 36.78,
+   "distanceSec": 3.72,
+   "toleranceSec": 10.47,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.272,
+   "prominence": 0.9,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.975,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-minelli-miss-you-more",
+   "title": "Miss You More",
+   "video_type": "music_video",
+   "duration": 203.7,
+   "trueStart": 59.0,
+   "predStart": 39.38,
+   "distanceSec": 19.62,
+   "toleranceSec": 11.54,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 2,
+   "peakRelPos": 0.29,
+   "prominence": 0.859,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.428,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-minelli-nothing-hurts",
+   "title": "Nothing Hurts",
+   "video_type": "music_video",
+   "duration": 158.4,
+   "trueStart": 43.0,
+   "predStart": 37.34,
+   "distanceSec": 5.66,
+   "toleranceSec": 10.66,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.272,
+   "prominence": 0.866,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.871,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-minelli-peligrosa",
+   "title": "Peligrosa",
+   "video_type": "music_video",
+   "duration": 144.0,
+   "trueStart": 27.5,
+   "predStart": 26.98,
+   "distanceSec": 0.52,
+   "toleranceSec": 10.36,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.191,
+   "prominence": 0.76,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 1.0,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-minelli-x-busta-rhymes-azucar",
+   "title": "Azucar",
+   "video_type": "music_video",
+   "duration": 140.7,
+   "trueStart": 40.0,
+   "predStart": 28.3,
+   "distanceSec": 11.7,
+   "toleranceSec": 10.3,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 3,
+   "peakRelPos": 0.284,
+   "prominence": 0.83,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.684,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-minelli-x-inna-discoteka",
+   "title": "Discoteka",
+   "video_type": "music_video",
+   "duration": 171.7,
+   "trueStart": 97.0,
+   "predStart": 38.38,
+   "distanceSec": 58.62,
+   "toleranceSec": 10.92,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.565,
+   "prominence": 0.131,
+   "prominenceTercile": "low",
+   "labelConfirmation": "not_confirmed",
+   "predReplayLevel": -0.554,
+   "pickMatchesSecondUpload": false
+  },
+  {
+   "id": "gr-minelli-x-r3hab-deep-sea",
+   "title": "Deep Sea",
+   "video_type": "music_video",
+   "duration": 156.9,
+   "trueStart": 22.0,
+   "predStart": 37.9,
+   "distanceSec": 15.9,
+   "toleranceSec": 10.6,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 2,
+   "peakRelPos": 0.14,
+   "prominence": 0.899,
+   "prominenceTercile": "high",
+   "labelConfirmation": "not_confirmed",
+   "predReplayLevel": 0.897,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-nicole-cherry-feat-grasu-xxl-habar-n-ai-tu",
+   "title": "Habar n-ai tu",
+   "video_type": "music_video",
+   "duration": 174.1,
+   "trueStart": 98.0,
+   "predStart": 17.21,
+   "distanceSec": 80.79,
+   "toleranceSec": 10.95,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.563,
+   "prominence": 0.717,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": -0.479,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-nicole-cherry-infinit",
+   "title": "Infinit",
+   "video_type": "music_video",
+   "duration": 199.2,
+   "trueStart": 139.0,
+   "predStart": 48.02,
+   "distanceSec": 90.98,
+   "toleranceSec": 11.44,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.698,
+   "prominence": 0.938,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": -0.417,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-nicole-cherry-mujer-latina",
+   "title": "Mujer Latina",
+   "video_type": "music_video",
+   "duration": 187.9,
+   "trueStart": 34.0,
+   "predStart": 35.46,
+   "distanceSec": 1.46,
+   "toleranceSec": 11.23,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.181,
+   "prominence": 0.805,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.987,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-nicole-cherry-my-love",
+   "title": "MY LOVE",
+   "video_type": "music_video",
+   "duration": 163.8,
+   "trueStart": 45.5,
+   "predStart": 41.31,
+   "distanceSec": 4.19,
+   "toleranceSec": 10.77,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.278,
+   "prominence": 0.885,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.976,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-nicole-cherry-pic-de-dragoste",
+   "title": "Pic de Dragoste",
+   "video_type": "music_video",
+   "duration": 164.1,
+   "trueStart": 51.0,
+   "predStart": 39.13,
+   "distanceSec": 11.87,
+   "toleranceSec": 10.75,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 2,
+   "peakRelPos": 0.311,
+   "prominence": 0.827,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.894,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-nicole-cherry-x-iamtatavlad-nu-mai-consum",
+   "title": "Nu mai consum",
+   "video_type": "music_video",
+   "duration": 210.3,
+   "trueStart": 44.0,
+   "predStart": 48.04,
+   "distanceSec": 4.04,
+   "toleranceSec": 11.69,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.209,
+   "prominence": 0.878,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.919,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-nicole-cherry-x-rava4226-lini-te",
+   "title": "Liniște",
+   "video_type": "music_video",
+   "duration": 189.6,
+   "trueStart": 72.0,
+   "predStart": 35.97,
+   "distanceSec": 36.03,
+   "toleranceSec": 11.24,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 3,
+   "peakRelPos": 0.38,
+   "prominence": 0.869,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.034,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-olivia-addams-beautiful",
+   "title": "Beautiful",
+   "video_type": "music_video",
+   "duration": 195.3,
+   "trueStart": 106.0,
+   "predStart": 41.35,
+   "distanceSec": 64.65,
+   "toleranceSec": 11.37,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.543,
+   "prominence": 0.892,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.308,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-olivia-addams-dor",
+   "title": "Dor",
+   "video_type": "music_video",
+   "duration": 168.8,
+   "trueStart": 52.5,
+   "predStart": 41.26,
+   "distanceSec": 11.24,
+   "toleranceSec": 10.87,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 3,
+   "peakRelPos": 0.311,
+   "prominence": 0.897,
+   "prominenceTercile": "high",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 0.817,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-olivia-addams-dumb",
+   "title": "Dumb",
+   "video_type": "music_video",
+   "duration": 169.0,
+   "trueStart": 34.0,
+   "predStart": 31.9,
+   "distanceSec": 2.1,
+   "toleranceSec": 10.87,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.201,
+   "prominence": 0.902,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.986,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-olivia-addams-feelings-back",
+   "title": "Feelings Back",
+   "video_type": "music_video",
+   "duration": 135.0,
+   "trueStart": 39.0,
+   "predStart": 31.53,
+   "distanceSec": 7.47,
+   "toleranceSec": 10.18,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.289,
+   "prominence": 0.806,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 0.838,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-olivia-addams-liviu-teodorescu-arunc-cu-florile",
+   "title": "Arunc cu florile",
+   "video_type": "music_video",
+   "duration": 154.9,
+   "trueStart": 50.0,
+   "predStart": 32.72,
+   "distanceSec": 17.28,
+   "toleranceSec": 10.57,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 2,
+   "peakRelPos": 0.323,
+   "prominence": 0.861,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.851,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-olivia-addams-never-say-never",
+   "title": "Never Say Never",
+   "video_type": "music_video",
+   "duration": 202.1,
+   "trueStart": 42.5,
+   "predStart": 43.07,
+   "distanceSec": 0.57,
+   "toleranceSec": 11.53,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.21,
+   "prominence": 0.873,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.979,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-olivia-addams-x-marko-glass-x-bvcovia-sa-nu-ma-poti-uita",
+   "title": "Sa nu ma poti uita",
+   "video_type": "official_audio",
+   "duration": 203.1,
+   "trueStart": 71.0,
+   "predStart": 42.49,
+   "distanceSec": 28.51,
+   "toleranceSec": 11.55,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.35,
+   "prominence": 0.786,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.519,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-pax-paradise-auxiliary-feat-roxen-over-and-over",
+   "title": "Over and Over",
+   "video_type": "music_video",
+   "duration": 192.2,
+   "trueStart": 135.5,
+   "predStart": 33.81,
+   "distanceSec": 101.69,
+   "toleranceSec": 11.33,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.705,
+   "prominence": 0.408,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.137,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-roxen-amnesia",
+   "title": "Amnesia",
+   "video_type": "music_video",
+   "duration": 191.7,
+   "trueStart": 27.0,
+   "predStart": 34.09,
+   "distanceSec": 7.09,
+   "toleranceSec": 11.16,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.141,
+   "prominence": 0.516,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.099,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-roxen-escape",
+   "title": "Escape",
+   "video_type": "music_video",
+   "duration": 173.2,
+   "trueStart": 108.0,
+   "predStart": 31.93,
+   "distanceSec": 76.07,
+   "toleranceSec": 10.96,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.623,
+   "prominence": 0.5,
+   "prominenceTercile": "low",
+   "labelConfirmation": "not_confirmed",
+   "predReplayLevel": -0.24,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-roxen-fool",
+   "title": "Fool",
+   "video_type": "music_video",
+   "duration": 167.3,
+   "trueStart": 62.5,
+   "predStart": 37.29,
+   "distanceSec": 25.21,
+   "toleranceSec": 10.84,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 3,
+   "peakRelPos": 0.374,
+   "prominence": 0.712,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": -0.449,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-roxen-s-rut-m",
+   "title": "Sărută-mă",
+   "video_type": "music_video",
+   "duration": 143.4,
+   "trueStart": 56.0,
+   "predStart": 37.04,
+   "distanceSec": 18.96,
+   "toleranceSec": 10.35,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 2,
+   "peakRelPos": 0.39,
+   "prominence": 0.875,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.802,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-roxen-spune-mi",
+   "title": "Spune-mi",
+   "video_type": "music_video",
+   "duration": 202.3,
+   "trueStart": 34.5,
+   "predStart": 55.84,
+   "distanceSec": 21.34,
+   "toleranceSec": 11.53,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 2,
+   "peakRelPos": 0.171,
+   "prominence": 0.782,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.735,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-roxen-x-alexander-rybak-wonderland",
+   "title": "Wonderland",
+   "video_type": "music_video",
+   "duration": 169.3,
+   "trueStart": 71.5,
+   "predStart": 39.78,
+   "distanceSec": 31.72,
+   "toleranceSec": 10.87,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.422,
+   "prominence": 0.869,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "not_confirmed",
+   "predReplayLevel": 0.477,
+   "pickMatchesSecondUpload": true
+  },
+  {
+   "id": "gr-roxen-x-dmnds-x-strange-fruits-music-money-money",
+   "title": "Money Money",
+   "video_type": "music_video",
+   "duration": 149.9,
+   "trueStart": 30.0,
+   "predStart": 33.34,
+   "distanceSec": 3.34,
+   "toleranceSec": 10.46,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.2,
+   "prominence": 0.818,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 0.952,
+   "pickMatchesSecondUpload": false
+  },
+  {
+   "id": "gr-roxen-x-rava-niciodata-inapoi-teambuilding-ost",
+   "title": "Niciodata inapoi TEAMBUILDING OST",
+   "video_type": "official_audio",
+   "duration": 218.9,
+   "trueStart": 55.0,
+   "predStart": 40.05,
+   "distanceSec": 14.95,
+   "toleranceSec": 11.85,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.251,
+   "prominence": 0.938,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.809,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-the-motans-a-mea",
+   "title": "A mea",
+   "video_type": "music_video",
+   "duration": 192.4,
+   "trueStart": 67.5,
+   "predStart": 45.12,
+   "distanceSec": 22.38,
+   "toleranceSec": 11.32,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.351,
+   "prominence": 0.877,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "confirmed",
+   "predReplayLevel": 0.0,
+   "pickMatchesSecondUpload": false
+  },
+  {
+   "id": "gr-the-motans-bine-indispus",
+   "title": "Bine Indispus",
+   "video_type": "music_video",
+   "duration": 270.6,
+   "trueStart": 55.5,
+   "predStart": 61.39,
+   "distanceSec": 5.89,
+   "toleranceSec": 12.87,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.205,
+   "prominence": 0.113,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.951,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-the-motans-friend-zone",
+   "title": "Friend Zone",
+   "video_type": "music_video",
+   "duration": 220.2,
+   "trueStart": 40.0,
+   "predStart": 56.12,
+   "distanceSec": 16.12,
+   "toleranceSec": 11.89,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 3,
+   "peakRelPos": 0.182,
+   "prominence": 0.561,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.811,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-the-motans-inainte-sa-ne-fi-nascut",
+   "title": "Inainte Sa Ne Fi Nascut",
+   "video_type": "music_video",
+   "duration": 254.4,
+   "trueStart": 46.0,
+   "predStart": 53.62,
+   "distanceSec": 7.62,
+   "toleranceSec": 12.56,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.181,
+   "prominence": 0.606,
+   "prominenceTercile": "low",
+   "labelConfirmation": "not_confirmed",
+   "predReplayLevel": 0.872,
+   "pickMatchesSecondUpload": false
+  },
+  {
+   "id": "gr-the-motans-keed-lilith",
+   "title": "Lilith",
+   "video_type": "music_video",
+   "duration": 213.2,
+   "trueStart": 70.5,
+   "predStart": 35.83,
+   "distanceSec": 34.67,
+   "toleranceSec": 11.72,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 3,
+   "peakRelPos": 0.331,
+   "prominence": 0.895,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.379,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-the-motans-povestea-unui-naufragiat",
+   "title": "Povestea Unui Naufragiat",
+   "video_type": "music_video",
+   "duration": 204.2,
+   "trueStart": 41.0,
+   "predStart": 45.3,
+   "distanceSec": 4.3,
+   "toleranceSec": 11.57,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.201,
+   "prominence": 0.921,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.979,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-the-motans-viitorul-sun-bine",
+   "title": "Viitorul sună bine",
+   "video_type": "official_audio",
+   "duration": 210.0,
+   "trueStart": 41.5,
+   "predStart": 44.19,
+   "distanceSec": 2.69,
+   "toleranceSec": 11.68,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.198,
+   "prominence": 0.86,
+   "prominenceTercile": "mid",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.975,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-ursaru-los-diamantes",
+   "title": "Los Diamantes",
+   "video_type": "music_video",
+   "duration": 320.6,
+   "trueStart": 99.5,
+   "predStart": 60.07,
+   "distanceSec": 39.43,
+   "toleranceSec": 13.83,
+   "hit1": false,
+   "hit3": true,
+   "hitRank": 3,
+   "peakRelPos": 0.31,
+   "prominence": 0.944,
+   "prominenceTercile": "high",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": -0.254,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-ursaru-pun-mana-pe-ea",
+   "title": "Pun mana pe ea",
+   "video_type": "music_video",
+   "duration": 137.0,
+   "trueStart": 71.0,
+   "predStart": 22.41,
+   "distanceSec": 48.59,
+   "toleranceSec": 10.22,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.518,
+   "prominence": 0.681,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.001,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-ursaru-x-badd-g-nu-m-las-n-pace",
+   "title": "Nu mă lasă în pace",
+   "video_type": "music_video",
+   "duration": 130.7,
+   "trueStart": 48.5,
+   "predStart": 48.69,
+   "distanceSec": 0.19,
+   "toleranceSec": 10.09,
+   "hit1": true,
+   "hit3": true,
+   "hitRank": 1,
+   "peakRelPos": 0.371,
+   "prominence": 0.104,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.951,
+   "pickMatchesSecondUpload": null
+  },
+  {
+   "id": "gr-ursaru-x-tzanca-uraganu-eu-plec-cu-ea",
+   "title": "Eu plec cu ea",
+   "video_type": "music_video",
+   "duration": 158.5,
+   "trueStart": 86.0,
+   "predStart": 28.79,
+   "distanceSec": 57.21,
+   "toleranceSec": 10.62,
+   "hit1": false,
+   "hit3": false,
+   "hitRank": null,
+   "peakRelPos": 0.543,
+   "prominence": 0.08,
+   "prominenceTercile": "low",
+   "labelConfirmation": "no_second_upload",
+   "predReplayLevel": 0.48,
+   "pickMatchesSecondUpload": null
+  }
+ ]
+}

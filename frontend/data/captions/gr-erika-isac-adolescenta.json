@@ -1,0 +1,28 @@
+{
+  "songId": "gr-erika-isac-adolescenta",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Aveam șaisprezece ani și lumea era a noastră",
+      "pov": "POV: îți găsești jurnalul din liceu",
+      "beat": "Dă-i play și retrăiește"
+    },
+    "pl": {
+      "lyrics": "Mieliśmy szesnaście lat i świat był nasz",
+      "pov": "POV: znajdujesz swój pamiętnik z liceum",
+      "beat": "Włącz i przeżyj to znów"
+    },
+    "tr": {
+      "lyrics": "On altı yaşındaydık ve dünya bizimdi",
+      "pov": "POV: lise günlüğünü buluyorsun",
+      "beat": "Oynat ve yeniden yaşa"
+    },
+    "bg": {
+      "lyrics": "Бяхме на шестнайсет и светът беше наш",
+      "pov": "POV: намираш дневника си от гимназията",
+      "beat": "Пусни и преживей отново"
+    }
+  }
+}

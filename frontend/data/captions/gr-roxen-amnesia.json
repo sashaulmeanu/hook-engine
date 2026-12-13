@@ -1,0 +1,28 @@
+{
+  "songId": "gr-roxen-amnesia",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Aș vrea să șterg tot ce-a fost",
+      "pov": "POV: te prefaci că nu-l cunoști",
+      "beat": "Dansează și lasă totul"
+    },
+    "pl": {
+      "lyrics": "Chciałabym wymazać wszystko, co było",
+      "pov": "POV: udajesz, że go nie znasz",
+      "beat": "Tańcz i zostaw wszystko"
+    },
+    "tr": {
+      "lyrics": "Olan her şeyi silmek isterdim",
+      "pov": "POV: onu tanımıyormuş gibi yapıyorsun",
+      "beat": "Dans et ve her şeyi bırak"
+    },
+    "bg": {
+      "lyrics": "Иска ми се да изтрия всичко, което беше",
+      "pov": "POV: правиш се, че не го познаваш",
+      "beat": "Танцувай и забрави всичко"
+    }
+  }
+}

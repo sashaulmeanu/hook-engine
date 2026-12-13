@@ -1,0 +1,41 @@
+{
+  "songId": "sneaky-adventure",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 13.93,
+      "end": 28.93,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 2,
+      "start": 22.85,
+      "end": 37.85,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 3,
+      "start": 33.97,
+      "end": 48.97,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    }
+  ]
+}

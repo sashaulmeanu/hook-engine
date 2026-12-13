@@ -1,0 +1,28 @@
+{
+  "songId": "gr-ami-interstelar",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Te iubesc dincolo de stele și galaxii",
+      "pov": "POV: zbori cu ea printre constelații",
+      "beat": "Decolăm pe ritm"
+    },
+    "pl": {
+      "lyrics": "Kocham cię dalej niż gwiazdy i galaktyki",
+      "pov": "POV: lecisz z nią między konstelacjami",
+      "beat": "Startujemy w rytmie"
+    },
+    "tr": {
+      "lyrics": "Seni yıldızların ötesinde seviyorum",
+      "pov": "POV: onunla takımyıldızlar arasında uçuyorsun",
+      "beat": "Ritimle havalanıyoruz"
+    },
+    "bg": {
+      "lyrics": "Обичам те отвъд звезди и галактики",
+      "pov": "POV: летиш с нея сред съзвездията",
+      "beat": "Излитаме в ритъм"
+    }
+  }
+}

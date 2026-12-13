@@ -1,0 +1,28 @@
+{
+  "songId": "gr-manuel-riva-x-olivia-addams-lalele",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T22:51:07.926821Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Piesa pe care o trimiți cuiva drag",
+      "pov": "POV: îi aduci flori fără motiv",
+      "beat": "Trimite-i piesa asta"
+    },
+    "pl": {
+      "lyrics": "Piosenka, którą wysyłasz komuś bliskiemu",
+      "pov": "POV: przynosisz kwiaty bez powodu",
+      "beat": "Wyślij jej to"
+    },
+    "tr": {
+      "lyrics": "Sevdiğin birine gönderdiğin şarkı",
+      "pov": "POV: sebepsiz yere çiçek getiriyorsun",
+      "beat": "Bunu ona gönder"
+    },
+    "bg": {
+      "lyrics": "Песента, която пращаш на някого скъп",
+      "pov": "POV: носиш цветя без повод",
+      "beat": "Прати ѝ тази песен"
+    }
+  }
+}

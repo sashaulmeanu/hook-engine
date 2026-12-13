@@ -1,0 +1,128 @@
+{
+  "songId": "gr-inna-x-florianrus-7-dias",
+  "markets": [
+    {
+      "code": "RO",
+      "name": "Romania",
+      "language": "ro",
+      "scriptLabel": "Romanian",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Romania yet; fans elsewhere mostly post live / reaction clips",
+        "captionLanguage": "ro",
+        "hashtags": [
+          "#7dias",
+          "#inna"
+        ]
+      }
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "language": "pl",
+      "scriptLabel": "Polish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Poland yet; fans elsewhere mostly post live / reaction clips",
+        "captionLanguage": "pl",
+        "hashtags": [
+          "#7dias",
+          "#inna"
+        ]
+      }
+    },
+    {
+      "code": "TR",
+      "name": "Turkey",
+      "language": "tr",
+      "scriptLabel": "Turkish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Turkey yet; fans elsewhere mostly post live / reaction clips",
+        "captionLanguage": "tr",
+        "hashtags": [
+          "#7dias",
+          "#inna"
+        ]
+      }
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "language": "bg",
+      "scriptLabel": "Cyrillic (BG / RU / UA)",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Bulgaria yet; fans elsewhere mostly post live / reaction clips",
+        "captionLanguage": "bg",
+        "hashtags": [
+          "#7dias",
+          "#inna"
+        ]
+      }
+    }
+  ],
+  "global": {
+    "fanVideos": 6,
+    "fanViews": 20650,
+    "formats": [
+      {
+        "format": "live / reaction",
+        "views": 702
+      },
+      {
+        "format": "lip-sync / edit",
+        "views": 583
+      },
+      {
+        "format": "dance",
+        "views": 312
+      },
+      {
+        "format": "fitness",
+        "views": 312
+      }
+    ],
+    "topVideos": [
+      {
+        "title": "INNA x florianrus - 7 Dias (Bachata Version By Dj RowvY)",
+        "channel": "Dj RowvY - Subiect",
+        "views": 17843,
+        "duration": 226,
+        "url": "https://www.youtube.com/watch?v=d4cWPlIgkUE"
+      },
+      {
+        "title": "INNA x florianrus - 7 dias / REACTION",
+        "channel": "TuneBlizzard",
+        "views": 702,
+        "duration": 312,
+        "url": "https://www.youtube.com/watch?v=_OFVMj6f0sM"
+      },
+      {
+        "title": "SPEED || INNA & florianrus - 7 Dias",
+        "channel": "Edits_Zix",
+        "views": 684,
+        "duration": 147,
+        "url": "https://www.youtube.com/watch?v=hbPwwMzREAc"
+      }
+    ]
+  },
+  "unattributed": 6,
+  "note": "Market = letters in the fan video's title; Cyrillic covers BG, RU and UA."
+}

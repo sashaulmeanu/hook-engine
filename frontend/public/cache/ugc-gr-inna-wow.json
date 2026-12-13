@@ -1,0 +1,20 @@
+{
+  "songId": "gr-inna-wow",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:45:42Z",
+  "items": [
+    {
+      "videoId": "8uAn-O_YtoU",
+      "title": "INNA - WOW (Video Teaser) - YouTube.mp4",
+      "channel": "andu1709",
+      "views": 124,
+      "duration": 24,
+      "url": "https://www.youtube.com/watch?v=8uAn-O_YtoU"
+    }
+  ],
+  "summary": {
+    "formats": [],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "songId": "gr-carlas-dreams-unde",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 50.43,
+      "end": 65.43,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 78% of it)."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "It comes back later + starts on a section change"
+    },
+    {
+      "rank": 2,
+      "start": 59.3,
+      "end": 74.3,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 94% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 95% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 86% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    },
+    {
+      "rank": 3,
+      "start": 41.54,
+      "end": 56.54,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "songId": "gr-erika-isac-blestem",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Iubirea asta parcă e scrisă în stele",
+      "pov": "POV: nu poți să-l uiți orice ai face",
+      "beat": "Simte fiecare notă"
+    },
+    "pl": {
+      "lyrics": "Ta miłość jakby zapisana w gwiazdach",
+      "pov": "POV: nie możesz go zapomnieć, cokolwiek robisz",
+      "beat": "Poczuj każdą nutę"
+    },
+    "tr": {
+      "lyrics": "Bu aşk sanki yıldızlara yazılmış",
+      "pov": "POV: ne yaparsan yap onu unutamıyorsun",
+      "beat": "Her notayı hisset"
+    },
+    "bg": {
+      "lyrics": "Тази любов сякаш е писана в звездите",
+      "pov": "POV: не можеш да го забравиш, каквото и да правиш",
+      "beat": "Почувствай всяка нота"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "songId": "gr-alina-eremia-feat-grasu-xxl-imi-dai-curaj",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Cu tine lângă mine nu mă tem de nimic",
+      "pov": "POV: el te susține când toți se îndoiesc",
+      "beat": "Sari pe ritm cu noi"
+    },
+    "pl": {
+      "lyrics": "Z tobą u boku niczego się nie boję",
+      "pov": "POV: wspiera cię, gdy inni wątpią",
+      "beat": "Skacz z nami w rytm"
+    },
+    "tr": {
+      "lyrics": "Yanımdayken hiçbir şeyden korkmuyorum",
+      "pov": "POV: herkes şüphe ederken o seni destekliyor",
+      "beat": "Ritimle bizimle zıpla"
+    },
+    "bg": {
+      "lyrics": "С теб до мен не се страхувам от нищо",
+      "pov": "POV: подкрепя те, когато всички се съмняват",
+      "beat": "Скачай в ритъм с нас"
+    }
+  }
+}

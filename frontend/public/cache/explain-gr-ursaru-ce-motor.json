@@ -1,0 +1,45 @@
+{
+  "songId": "gr-ursaru-ce-motor",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 34.18,
+      "end": 49.18,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    },
+    {
+      "rank": 2,
+      "start": 41.7,
+      "end": 56.7,
+      "reasons": [
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        }
+      ],
+      "summary": "Has the loudest bar"
+    },
+    {
+      "rank": 3,
+      "start": 19.16,
+      "end": 34.16,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 97% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 93% of the song."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    }
+  ]
+}

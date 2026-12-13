@@ -1,0 +1,28 @@
+{
+  "songId": "gr-olivia-addams-cancan-business",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Tocuri înalte și planuri mari",
+      "pov": "POV: dimineața la birou, seara pe ring",
+      "beat": "Intră în ritm"
+    },
+    "pl": {
+      "lyrics": "Wysokie obcasy i wielkie plany",
+      "pov": "POV: rano w biurze, wieczorem na parkiecie",
+      "beat": "Wejdź w rytm"
+    },
+    "tr": {
+      "lyrics": "Yüksek topuklar ve büyük planlar",
+      "pov": "POV: sabah ofiste, akşam pistte",
+      "beat": "Ritme gir"
+    },
+    "bg": {
+      "lyrics": "Високи токчета и големи планове",
+      "pov": "POV: сутрин в офиса, вечер на дансинга",
+      "beat": "Влез в ритъма"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "songId": "gr-irina-rimes-picatura-chinezeasca",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 77.02,
+      "end": 92.02,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 88% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 82% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "First time the hook arrives + one of the loudest parts"
+    },
+    {
+      "rank": 2,
+      "start": 85.22,
+      "end": 100.22,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 90% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    },
+    {
+      "rank": 3,
+      "start": 69.15,
+      "end": 84.15,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    }
+  ]
+}

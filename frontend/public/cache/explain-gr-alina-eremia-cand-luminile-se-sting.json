@@ -1,0 +1,49 @@
+{
+  "songId": "gr-alina-eremia-cand-luminile-se-sting",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 50.41,
+      "end": 65.41,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 2,
+      "start": 87.21,
+      "end": 102.21,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 3,
+      "start": 36.57,
+      "end": 51.57,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 116% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "First time the hook arrives + starts on a section change"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "songId": "gr-inna-caliente",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 43.4,
+      "end": 58.4,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 84% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 80% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 34.16,
+      "end": 49.16,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        }
+      ],
+      "summary": "First time the hook arrives"
+    },
+    {
+      "rank": 3,
+      "start": 82.17,
+      "end": 97.17,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    }
+  ]
+}

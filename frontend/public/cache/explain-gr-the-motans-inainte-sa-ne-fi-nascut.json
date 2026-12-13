@@ -1,0 +1,41 @@
+{
+  "songId": "gr-the-motans-inainte-sa-ne-fi-nascut",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 53.62,
+      "end": 68.61,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        }
+      ],
+      "summary": "First time the hook arrives"
+    },
+    {
+      "rank": 2,
+      "start": 62.86,
+      "end": 77.86,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 79% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    },
+    {
+      "rank": 3,
+      "start": 72.1,
+      "end": 87.1,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    }
+  ]
+}

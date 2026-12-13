@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { hitRankOf, LABEL_TAG_RO, labelTag, spikeNote, top3Hit } from "@/lib/hit";
 import { getBacktest, getImportedIds, getSongs } from "@/lib/api";
 import type { Backtest, BacktestRow, DataSource, Song } from "@/lib/types";
 
@@ -26,12 +27,29 @@ export type Catalogue = {
 
 export type CatalogueState = { status: "loading" } | { status: "error"; error: string } | { status: "ok"; value: Catalogue };
 
-export type Verdict = { k: "est" | "hit" | "miss" | "none"; t: string; d: string };
+export type Verdict = { k: "est" | "hit" | "miss" | "none"; t: string; d: string; rank?: number; tag?: string };
 
-export function verdict(s: Song, imported: Set<string>): Verdict {
+/** top3: the test-set rate (GET /backtest top3), shown as the estimate for songs with no fan data at all. */
+export function verdict(s: Song, imported: Set<string>, top3?: number | null): Verdict {
   if (imported.has(s.id)) return { k: "est", t: "Est.", d: "Local estimate — imported track, no fan data yet" };
-  if (s.hit === true) return { k: "hit", t: "Hit", d: "First pick matched the fans’ replay peak" };
-  if (s.hit === false) return { k: "miss", t: "Miss", d: "First pick missed the fans’ replay peak" };
+  // No fan graph anywhere: never HIT/MISS, never counted. The only honest rating is the test-set rate
+  // (the model's own confidence doesn't predict hits).
+  if (s.labelQuality?.startsWith("estimate")) {
+    const p = top3 != null ? Math.round(top3 * 100) : null;
+    return {
+      k: "est",
+      t: p != null ? `Est. ~${p}%` : "Est.",
+      tag: s.labelQuality.includes("spike") ? "doar un vârf anormal" : "fără date de la fani",
+      d: `${s.labelQuality.includes("spike") ? "The fans' graph has nothing but an abnormal edge spike, so there is no grade." : "No fan replay data exists for this song."}${p != null ? ` ~${p}% = how often one of our 3 proposals hit on the test songs.` : ""}`,
+    };
+  }
+  const h = top3Hit(s);
+  const r = hitRankOf(s);
+  // Graded outside the 144-song test set: shown, tagged, never counted in the headline numbers.
+  const tag = labelTag(s.labelQuality);
+  const note = tag === "abnormal spike ignored" ? `. ${spikeNote(s.labelQuality!)}` : tag ? " (outside the test set)" : "";
+  if (h === true) return { k: "hit", t: "Hit", rank: r ?? undefined, tag: tag ? LABEL_TAG_RO[tag] : undefined, d: `Proposal #${r ?? 1} of 3 matched the fans’ replay peak${note}` };
+  if (h === false) return { k: "miss", t: "Miss", tag: tag ? LABEL_TAG_RO[tag] : undefined, d: `None of the 3 proposals matched the fans’ replay peak${note}` };
   return { k: "none", t: "—", d: "Not in the scored test set" };
 }
 

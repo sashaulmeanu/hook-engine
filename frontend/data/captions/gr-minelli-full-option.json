@@ -1,0 +1,28 @@
+{
+  "songId": "gr-minelli-full-option",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T22:51:07.926821Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Când vrei totul, fără compromisuri",
+      "pov": "POV: ai ieșit să cucerești orașul",
+      "beat": "Dă-i play și dansează"
+    },
+    "pl": {
+      "lyrics": "Kiedy chcesz wszystkiego, bez kompromisów",
+      "pov": "POV: wychodzisz podbić miasto",
+      "beat": "Włącz i tańcz"
+    },
+    "tr": {
+      "lyrics": "Her şeyi istediğinde, tavizsiz",
+      "pov": "POV: şehri fethetmeye çıktın",
+      "beat": "Aç ve dans et"
+    },
+    "bg": {
+      "lyrics": "Когато искаш всичко, без компромиси",
+      "pov": "POV: излезе да превземеш града",
+      "beat": "Пусни и танцувай"
+    }
+  }
+}

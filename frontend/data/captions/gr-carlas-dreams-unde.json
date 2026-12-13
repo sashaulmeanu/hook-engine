@@ -1,0 +1,28 @@
+{
+  "songId": "gr-carlas-dreams-unde",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Te caut în fiecare colț al orașului",
+      "pov": "POV: treci pe lângă locul vostru preferat",
+      "beat": "Închide ochii și simte"
+    },
+    "pl": {
+      "lyrics": "Szukam cię w każdym zakątku miasta",
+      "pov": "POV: mijasz wasze ulubione miejsce",
+      "beat": "Zamknij oczy i poczuj"
+    },
+    "tr": {
+      "lyrics": "Seni şehrin her köşesinde arıyorum",
+      "pov": "POV: en sevdiğiniz mekanın yanından geçiyorsun",
+      "beat": "Gözlerini kapat ve hisset"
+    },
+    "bg": {
+      "lyrics": "Търся те във всеки ъгъл на града",
+      "pov": "POV: минаваш покрай любимото ви място",
+      "beat": "Затвори очи и почувствай"
+    }
+  }
+}

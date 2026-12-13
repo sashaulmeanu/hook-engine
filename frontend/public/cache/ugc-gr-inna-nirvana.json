@@ -1,0 +1,69 @@
+{
+  "songId": "gr-inna-nirvana",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:45:02Z",
+  "items": [
+    {
+      "videoId": "z8v8TtmzOLU",
+      "title": "INNA - Nirvana (Choreography by Andra Gogan)",
+      "channel": "Andra Gogan",
+      "views": 885929,
+      "duration": 69,
+      "url": "https://www.youtube.com/watch?v=z8v8TtmzOLU"
+    },
+    {
+      "videoId": "AMwEXw0C8VE",
+      "title": "Inna Nirvana DANCE COVER",
+      "channel": "Mary SaMa",
+      "views": 25861,
+      "duration": 65,
+      "url": "https://www.youtube.com/watch?v=AMwEXw0C8VE"
+    },
+    {
+      "videoId": "mX1iOdZigl8",
+      "title": "INNA - Nirvana dance cover",
+      "channel": "Ilaria",
+      "views": 8932,
+      "duration": 87,
+      "url": "https://www.youtube.com/watch?v=mX1iOdZigl8"
+    },
+    {
+      "videoId": "Js4Zyl-1fl8",
+      "title": "Inna - Nirvana. Танец. Хореограф Шота Заркуа.",
+      "channel": "Shota Zarqua",
+      "views": 8878,
+      "duration": 67,
+      "url": "https://www.youtube.com/watch?v=Js4Zyl-1fl8"
+    },
+    {
+      "videoId": "Bmgni97IlRI",
+      "title": "Inna - Nirvana (Choreography by Plop Alex)",
+      "channel": "Alexxmax95",
+      "views": 6472,
+      "duration": 78,
+      "url": "https://www.youtube.com/watch?v=Bmgni97IlRI"
+    },
+    {
+      "videoId": "nt5RScLOraA",
+      "title": "INNA: Nirvana - Kizomba Fusion with Razvan & Oana (Magic Dance Academy)",
+      "channel": "MagicDanceChannel",
+      "views": 3378,
+      "duration": 83,
+      "url": "https://www.youtube.com/watch?v=nt5RScLOraA"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "dance",
+        "views": 930572
+      },
+      {
+        "format": "cover",
+        "views": 34793
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

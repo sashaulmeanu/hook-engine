@@ -15,11 +15,11 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: "#f1ebe0" };
 
 /**
- * Projector screens (/demo, /vote…, /clips, /markets/…) are designed for 1920×1080: on a smaller (or larger) window
+ * Projector screens (/demo, /vote/present, /clips, /markets/…) are designed for 1920×1080: on a smaller (or larger) window
  * the whole stage is zoomed to fit, so a laptop shows exactly what the room will see. Phones (< 800 px) are left
  * alone. The redesigned pages are fluid and never zoomed. Must match isStagePath() in components/press/StageMode.tsx.
  */
-const FIT_STAGE = `(function(){var d=document.documentElement;function s(p){return p==="/demo"||p.indexOf("/vote")===0||p==="/clips"||p.indexOf("/markets/")===0}d.classList.toggle("stage",s(location.pathname));function f(){var w=innerWidth,h=innerHeight,z=(!d.classList.contains("stage")||w<800)?1:Math.min(w/1920,h/1080);d.style.zoom=String(z);d.style.setProperty("--z",String(z))}window.__fitStage=f;f();addEventListener("resize",f)})()`;
+const FIT_STAGE = `(function(){var d=document.documentElement;function s(p){return p==="/demo"||p==="/vote/present"||p==="/clips"||p.indexOf("/markets/")===0}d.classList.toggle("stage",s(location.pathname));function f(){var w=innerWidth,h=innerHeight,z=(!d.classList.contains("stage")||w<800)?1:Math.min(w/1920,h/1080);d.style.zoom=String(z);d.style.setProperty("--z",String(z))}window.__fitStage=f;f();addEventListener("resize",f)})()`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

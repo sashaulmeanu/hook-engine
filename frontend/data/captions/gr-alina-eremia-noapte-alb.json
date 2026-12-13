@@ -1,0 +1,28 @@
+{
+  "songId": "gr-alina-eremia-noapte-alb",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Nu dorm, mă gândesc doar la tine",
+      "pov": "POV: e 4 dimineața și tot nu adormi",
+      "beat": "Pune-o pe repeat"
+    },
+    "pl": {
+      "lyrics": "Nie śpię, myślę tylko o tobie",
+      "pov": "POV: jest 4 rano, a ty wciąż nie śpisz",
+      "beat": "Puść to w pętli"
+    },
+    "tr": {
+      "lyrics": "Uyuyamıyorum, sadece seni düşünüyorum",
+      "pov": "POV: saat sabahın 4'ü ve hâlâ uyuyamadın",
+      "beat": "Tekrar tekrar çal"
+    },
+    "bg": {
+      "lyrics": "Не спя, мисля само за теб",
+      "pov": "POV: 4 сутринта е, а още не си заспала",
+      "beat": "Пусни я на повторение"
+    }
+  }
+}

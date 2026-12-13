@@ -1,0 +1,53 @@
+{
+  "songId": "gr-dj-project-lumea-ta",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 48,
+      "end": 63,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 87% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 86% of the song, easy to lip-sync."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "One of the loudest parts + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 39.1,
+      "end": 54.1,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 95% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Voice-forward"
+    },
+    {
+      "rank": 3,
+      "start": 76.44,
+      "end": 91.44,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "First time the hook arrives + starts on a section change"
+    }
+  ]
+}

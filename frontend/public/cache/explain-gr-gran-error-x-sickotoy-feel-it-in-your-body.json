@@ -1,0 +1,41 @@
+{
+  "songId": "gr-gran-error-x-sickotoy-feel-it-in-your-body",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 53.8,
+      "end": 68.8,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 90% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 34.46,
+      "end": 49.46,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 3,
+      "start": 26.7,
+      "end": 41.7,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 81% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Voice-forward"
+    }
+  ]
+}

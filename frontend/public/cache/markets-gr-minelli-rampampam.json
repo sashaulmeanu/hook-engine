@@ -1,0 +1,186 @@
+{
+  "songId": "gr-minelli-rampampam",
+  "markets": [
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "language": "bg",
+      "scriptLabel": "Cyrillic (BG / RU / UA)",
+      "fanVideos": 5,
+      "fanViews": 2755195,
+      "formats": [
+        {
+          "format": "cover",
+          "views": 2725420
+        },
+        {
+          "format": "live / reaction",
+          "views": 130643
+        },
+        {
+          "format": "dance",
+          "views": 29775
+        }
+      ],
+      "topVideos": [
+        {
+          "title": "Баянист СуХой ( Minelli ) - Rampampam (Cover) // Кавер на баяне",
+          "channel": "СуХой official",
+          "views": 2257449,
+          "duration": 118,
+          "url": "https://www.youtube.com/watch?v=W7J3jRDuNns"
+        },
+        {
+          "title": "Minelli – Rampampam ( зачётный cover – Ксения Левчик )",
+          "channel": "Ксения Левчик",
+          "views": 250062,
+          "duration": 195,
+          "url": "https://www.youtube.com/watch?v=9cwFMXWnVIA"
+        },
+        {
+          "title": "Minelli – Rampampam - ( live russian cover Олеся Зима)",
+          "channel": "Олеся Зима",
+          "views": 130643,
+          "duration": 204,
+          "url": "https://www.youtube.com/watch?v=nyMdcDhJh8s"
+        }
+      ],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "fans in Bulgaria mostly post cover clips",
+        "captionLanguage": "bg",
+        "hashtags": [
+          "#rampampam",
+          "#minelli",
+          "#monro",
+          "#танцы",
+          "#заинск"
+        ]
+      }
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "language": "pl",
+      "scriptLabel": "Polish",
+      "fanVideos": 2,
+      "fanViews": 18394,
+      "formats": [
+        {
+          "format": "dance",
+          "views": 18394
+        }
+      ],
+      "topVideos": [
+        {
+          "title": "High Heels - Minelli  Rampampam - Alldance.pl",
+          "channel": "Ola Grzegorczyk",
+          "views": 10317,
+          "duration": 85,
+          "url": "https://www.youtube.com/watch?v=v5pFCKRCWas"
+        },
+        {
+          "title": "choreo High Heels - Minelli Rampampam - Alldance.pl",
+          "channel": "Ola Grzegorczyk",
+          "views": 8077,
+          "duration": 107,
+          "url": "https://www.youtube.com/watch?v=J-uD7uPwyUU"
+        }
+      ],
+      "recommendation": {
+        "template": "beat",
+        "why": "fans in Poland mostly post dance clips",
+        "captionLanguage": "pl",
+        "hashtags": [
+          "#rampampam",
+          "#minelli"
+        ]
+      }
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
+      "language": "ro",
+      "scriptLabel": "Romanian",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Romania yet; fans elsewhere mostly post cover clips",
+        "captionLanguage": "ro",
+        "hashtags": [
+          "#rampampam",
+          "#minelli"
+        ]
+      }
+    },
+    {
+      "code": "TR",
+      "name": "Turkey",
+      "language": "tr",
+      "scriptLabel": "Turkish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Turkey yet; fans elsewhere mostly post cover clips",
+        "captionLanguage": "tr",
+        "hashtags": [
+          "#rampampam",
+          "#minelli"
+        ]
+      }
+    }
+  ],
+  "global": {
+    "fanVideos": 33,
+    "fanViews": 4504545,
+    "formats": [
+      {
+        "format": "cover",
+        "views": 2796385
+      },
+      {
+        "format": "live / reaction",
+        "views": 1357546
+      },
+      {
+        "format": "dance",
+        "views": 481122
+      },
+      {
+        "format": "fitness",
+        "views": 47195
+      }
+    ],
+    "topVideos": [
+      {
+        "title": "Баянист СуХой ( Minelli ) - Rampampam (Cover) // Кавер на баяне",
+        "channel": "СуХой official",
+        "views": 2257449,
+        "duration": 118,
+        "url": "https://www.youtube.com/watch?v=W7J3jRDuNns"
+      },
+      {
+        "title": "MINELLI - Rampampam | PROFM LIVE Session",
+        "channel": "ProFM Romania",
+        "views": 1226903,
+        "duration": 211,
+        "url": "https://www.youtube.com/watch?v=LPK6YujlUfE"
+      },
+      {
+        "title": "Minelli - Rampampam - Dance (vernikov_grisha & jeny_miki)",
+        "channel": "jeny_miki",
+        "views": 254682,
+        "duration": 200,
+        "url": "https://www.youtube.com/watch?v=2yiqjwjSxuI"
+      }
+    ]
+  },
+  "unattributed": 26,
+  "note": "Market = letters in the fan video's title; Cyrillic covers BG, RU and UA."
+}

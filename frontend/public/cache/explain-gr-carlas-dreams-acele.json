@@ -1,0 +1,49 @@
+{
+  "songId": "gr-carlas-dreams-acele",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 87.1,
+      "end": 102.1,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    },
+    {
+      "rank": 2,
+      "start": 46.3,
+      "end": 61.3,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 49% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "First time the hook arrives + energy jumps in"
+    },
+    {
+      "rank": 3,
+      "start": 95.5,
+      "end": 110.5,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 76% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 78% of the song."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    }
+  ]
+}

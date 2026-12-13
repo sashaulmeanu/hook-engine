@@ -1,0 +1,61 @@
+{
+  "songId": "gr-alina-eremia-noapte-alb",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 25.17,
+      "end": 40.17,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 97% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 85% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 91% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    },
+    {
+      "rank": 2,
+      "start": 16.86,
+      "end": 31.86,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 72% of it)."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "It comes back later + starts on a section change"
+    },
+    {
+      "rank": 3,
+      "start": 33.37,
+      "end": 48.37,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 86% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 86% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 82% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    }
+  ]
+}

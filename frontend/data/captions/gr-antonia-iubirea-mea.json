@@ -1,0 +1,28 @@
+{
+  "songId": "gr-antonia-iubirea-mea",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Ești acasă oriunde m-aș afla",
+      "pov": "POV: el îți ține mâna fără motiv",
+      "beat": "Pune-o pentru el"
+    },
+    "pl": {
+      "lyrics": "Jesteś domem, gdziekolwiek jestem",
+      "pov": "POV: trzyma cię za rękę bez powodu",
+      "beat": "Puść to dla niego"
+    },
+    "tr": {
+      "lyrics": "Nerede olursam olayım evimsin",
+      "pov": "POV: sebepsiz yere elini tutuyor",
+      "beat": "Onun için çal"
+    },
+    "bg": {
+      "lyrics": "Ти си моят дом, където и да съм",
+      "pov": "POV: държи ръката ти без причина",
+      "beat": "Пусни я за него"
+    }
+  }
+}

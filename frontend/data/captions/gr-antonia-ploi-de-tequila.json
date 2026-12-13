@@ -1,0 +1,28 @@
+{
+  "songId": "gr-antonia-ploi-de-tequila",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Vara asta nu ne mai oprește nimeni",
+      "pov": "POV: ultima seară de vacanță la mare",
+      "beat": "Ridică paharul sus"
+    },
+    "pl": {
+      "lyrics": "Tego lata nikt nas nie zatrzyma",
+      "pov": "POV: ostatni wieczór wakacji nad morzem",
+      "beat": "Podnieś kieliszek wysoko"
+    },
+    "tr": {
+      "lyrics": "Bu yaz kimse bizi durduramaz",
+      "pov": "POV: deniz kenarında tatilin son gecesi",
+      "beat": "Kadehini havaya kaldır"
+    },
+    "bg": {
+      "lyrics": "Това лято никой не може да ни спре",
+      "pov": "POV: последната вечер от ваканцията на море",
+      "beat": "Вдигни чашата високо"
+    }
+  }
+}

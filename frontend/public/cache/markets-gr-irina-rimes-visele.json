@@ -1,0 +1,152 @@
+{
+  "songId": "gr-irina-rimes-visele",
+  "markets": [
+    {
+      "code": "RO",
+      "name": "Romania",
+      "language": "ro",
+      "scriptLabel": "Romanian",
+      "fanVideos": 3,
+      "fanViews": 5471773,
+      "formats": [
+        {
+          "format": "cover",
+          "views": 5410142
+        }
+      ],
+      "topVideos": [
+        {
+          "title": "CRIZELE #NoapteaTârziu (Cover Irina Rimes - Visele)",
+          "channel": "Noaptea Târziu",
+          "views": 5408401,
+          "duration": 200,
+          "url": "https://www.youtube.com/watch?v=iyw1uWfxDOo"
+        },
+        {
+          "title": "Irina Rimes, interpretare incendiară a piesei \"Visele\"  | PROTEVELION 2023",
+          "channel": "PRO TV",
+          "views": 61631,
+          "duration": 328,
+          "url": "https://www.youtube.com/watch?v=wLIUzF8q6oY"
+        },
+        {
+          "title": "Iulia Șerban-Visele 🌟cover- Irina Rimes",
+          "channel": "Iulia Şerban Band",
+          "views": 1741,
+          "duration": 200,
+          "url": "https://www.youtube.com/watch?v=E_nwkaFC6D8"
+        }
+      ],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "fans in Romania mostly post cover clips",
+        "captionLanguage": "ro",
+        "hashtags": [
+          "#visele",
+          "#irinarimes",
+          "#noapteatârziu"
+        ]
+      }
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "language": "pl",
+      "scriptLabel": "Polish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "beat",
+        "why": "no local fan clips found for Poland yet; fans elsewhere mostly post lip-sync / edit clips",
+        "captionLanguage": "pl",
+        "hashtags": [
+          "#visele",
+          "#irinarimes"
+        ]
+      }
+    },
+    {
+      "code": "TR",
+      "name": "Turkey",
+      "language": "tr",
+      "scriptLabel": "Turkish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "beat",
+        "why": "no local fan clips found for Turkey yet; fans elsewhere mostly post lip-sync / edit clips",
+        "captionLanguage": "tr",
+        "hashtags": [
+          "#visele",
+          "#irinarimes"
+        ]
+      }
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "language": "bg",
+      "scriptLabel": "Cyrillic (BG / RU / UA)",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "beat",
+        "why": "no local fan clips found for Bulgaria yet; fans elsewhere mostly post lip-sync / edit clips",
+        "captionLanguage": "bg",
+        "hashtags": [
+          "#visele",
+          "#irinarimes"
+        ]
+      }
+    }
+  ],
+  "global": {
+    "fanVideos": 12,
+    "fanViews": 40163698,
+    "formats": [
+      {
+        "format": "lip-sync / edit",
+        "views": 33111585
+      },
+      {
+        "format": "cover",
+        "views": 5480252
+      },
+      {
+        "format": "live / reaction",
+        "views": 139
+      }
+    ],
+    "topVideos": [
+      {
+        "title": "Irina Rimes - Visele (Videoclip Oficial)",
+        "channel": "Quantum Music",
+        "views": 33111585,
+        "duration": 199,
+        "url": "https://www.youtube.com/watch?v=UJ5b99IqF-E"
+      },
+      {
+        "title": "CRIZELE #NoapteaTârziu (Cover Irina Rimes - Visele)",
+        "channel": "Noaptea Târziu",
+        "views": 5408401,
+        "duration": 200,
+        "url": "https://www.youtube.com/watch?v=iyw1uWfxDOo"
+      },
+      {
+        "title": "Irina Rimes & Alex Calancea Band - Visele",
+        "channel": "ADVAHOV",
+        "views": 1413224,
+        "duration": 290,
+        "url": "https://www.youtube.com/watch?v=oe5ln7diY0k"
+      }
+    ]
+  },
+  "unattributed": 9,
+  "note": "Market = letters in the fan video's title; Cyrillic covers BG, RU and UA."
+}

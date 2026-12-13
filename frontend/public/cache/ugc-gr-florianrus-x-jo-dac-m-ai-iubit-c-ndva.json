@@ -1,0 +1,25 @@
+{
+  "songId": "gr-florianrus-x-jo-dac-m-ai-iubit-c-ndva",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T18:30:57Z",
+  "items": [
+    {
+      "videoId": "-S0J7fNgI_Q",
+      "title": "florianrus feat. Jo - Dacă m-ai iubit cândva | short cover",
+      "channel": "Ionela",
+      "views": 340,
+      "duration": 44,
+      "url": "https://www.youtube.com/watch?v=-S0J7fNgI_Q"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 340
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

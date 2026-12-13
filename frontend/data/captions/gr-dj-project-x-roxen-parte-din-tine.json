@@ -1,0 +1,28 @@
+{
+  "songId": "gr-dj-project-x-roxen-parte-din-tine",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Te port cu mine oriunde merg",
+      "pov": "POV: îi găsești hanoracul în dulap",
+      "beat": "Cântă refrenul"
+    },
+    "pl": {
+      "lyrics": "Noszę cię ze sobą, gdziekolwiek idę",
+      "pov": "POV: znajdujesz jego bluzę w szafie",
+      "beat": "Zaśpiewaj refren"
+    },
+    "tr": {
+      "lyrics": "Nereye gitsem seni de götürürüm",
+      "pov": "POV: dolabında onun kapüşonlusunu buluyorsun",
+      "beat": "Nakaratı söyle"
+    },
+    "bg": {
+      "lyrics": "Нося те със себе си, където и да отида",
+      "pov": "POV: намираш суитшърта му в гардероба",
+      "beat": "Запей припева"
+    }
+  }
+}

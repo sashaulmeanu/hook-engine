@@ -1,0 +1,28 @@
+{
+  "songId": "gr-irina-rimes-cosmos",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Te caut printre stele în fiecare noapte",
+      "pov": "POV: priviți cerul de pe capota mașinii",
+      "beat": "Zboară cu muzica"
+    },
+    "pl": {
+      "lyrics": "Szukam cię wśród gwiazd każdej nocy",
+      "pov": "POV: patrzycie w niebo z maski samochodu",
+      "beat": "Leć z muzyką"
+    },
+    "tr": {
+      "lyrics": "Her gece seni yıldızlar arasında arıyorum",
+      "pov": "POV: arabanın kaputundan gökyüzünü izliyorsunuz",
+      "beat": "Müzikle uç"
+    },
+    "bg": {
+      "lyrics": "Търся те сред звездите всяка нощ",
+      "pov": "POV: гледате небето от капака на колата",
+      "beat": "Полети с музиката"
+    }
+  }
+}

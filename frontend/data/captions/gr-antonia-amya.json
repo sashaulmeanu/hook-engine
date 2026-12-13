@@ -1,0 +1,28 @@
+{
+  "songId": "gr-antonia-amya",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Noaptea asta strălucesc doar pentru mine",
+      "pov": "POV: îți iei inima înapoi și ieși în oraș",
+      "beat": "Mișcă-te liber"
+    },
+    "pl": {
+      "lyrics": "Tej nocy błyszczę tylko dla siebie",
+      "pov": "POV: odzyskujesz serce i wychodzisz na miasto",
+      "beat": "Ruszaj się swobodnie"
+    },
+    "tr": {
+      "lyrics": "Bu gece sadece kendim için parlıyorum",
+      "pov": "POV: kalbini geri alıp şehre çıkıyorsun",
+      "beat": "Özgürce hareket et"
+    },
+    "bg": {
+      "lyrics": "Тази нощ блестя само за себе си",
+      "pov": "POV: връщаш си сърцето и излизаш в града",
+      "beat": "Движи се свободно"
+    }
+  }
+}

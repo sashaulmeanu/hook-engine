@@ -1,0 +1,41 @@
+{
+  "songId": "gr-carlas-dreams-feat-inna-p-o-h-u-i",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 59.35,
+      "end": 74.35,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 2,
+      "start": 49.16,
+      "end": 64.16,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        }
+      ],
+      "summary": "First time the hook arrives"
+    },
+    {
+      "rank": 3,
+      "start": 71.54,
+      "end": 86.54,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    }
+  ]
+}

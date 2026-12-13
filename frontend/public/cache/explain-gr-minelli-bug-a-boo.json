@@ -1,0 +1,45 @@
+{
+  "songId": "gr-minelli-bug-a-boo",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 44.21,
+      "end": 59.21,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    },
+    {
+      "rank": 2,
+      "start": 55.7,
+      "end": 70.7,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 74% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    },
+    {
+      "rank": 3,
+      "start": 132.7,
+      "end": 147.7,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 89% of the song, easy to lip-sync."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Voice-forward + starts on a section change"
+    }
+  ]
+}

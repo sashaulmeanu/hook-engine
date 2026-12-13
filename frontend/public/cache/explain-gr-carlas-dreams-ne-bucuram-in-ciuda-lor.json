@@ -1,0 +1,41 @@
+{
+  "songId": "gr-carlas-dreams-ne-bucuram-in-ciuda-lor",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 141.5,
+      "end": 156.5,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 2,
+      "start": 50.83,
+      "end": 65.83,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 3,
+      "start": 37.5,
+      "end": 52.5,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    }
+  ]
+}

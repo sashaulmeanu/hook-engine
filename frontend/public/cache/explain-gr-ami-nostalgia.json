@@ -1,0 +1,41 @@
+{
+  "songId": "gr-ami-nostalgia",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 43.38,
+      "end": 58.38,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    },
+    {
+      "rank": 2,
+      "start": 34.97,
+      "end": 49.97,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    },
+    {
+      "rank": 3,
+      "start": 51.85,
+      "end": 66.85,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 91% of the song."
+        }
+      ],
+      "summary": "One of the loudest parts"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "songId": "gr-minelli-x-busta-rhymes-azucar",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 28.3,
+      "end": 43.3,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 84% of the song, easy to lip-sync."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Voice-forward + starts on a section change"
+    },
+    {
+      "rank": 2,
+      "start": 64.53,
+      "end": 79.53,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 3,
+      "start": 38.24,
+      "end": 53.24,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 91% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 86% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    }
+  ]
+}

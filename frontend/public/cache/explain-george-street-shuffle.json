@@ -1,0 +1,45 @@
+{
+  "songId": "george-street-shuffle",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 43.61,
+      "end": 58.61,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 81% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 68.71,
+      "end": 83.71,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 98% of it)."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "It comes back later + starts on a section change"
+    },
+    {
+      "rank": 3,
+      "start": 202.04,
+      "end": 217.04,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 76% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Voice-forward"
+    }
+  ]
+}

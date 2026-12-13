@@ -1,0 +1,49 @@
+{
+  "songId": "gr-alina-eremia-pune-m-la-loc",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 34.78,
+      "end": 49.78,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 85% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "First time the hook arrives + energy jumps in"
+    },
+    {
+      "rank": 2,
+      "start": 44.49,
+      "end": 59.49,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 95% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 76% of the song."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    },
+    {
+      "rank": 3,
+      "start": 55.59,
+      "end": 70.59,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    }
+  ]
+}

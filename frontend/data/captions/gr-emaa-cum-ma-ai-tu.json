@@ -1,0 +1,28 @@
+{
+  "songId": "gr-emaa-cum-ma-ai-tu",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Nimeni nu mă înțelege mai bine",
+      "pov": "POV: el știe exact ce cafea bei",
+      "beat": "Dă-i volum"
+    },
+    "pl": {
+      "lyrics": "Nikt nie rozumie mnie lepiej",
+      "pov": "POV: on wie dokładnie, jaką kawę pijesz",
+      "beat": "Podkręć głośność"
+    },
+    "tr": {
+      "lyrics": "Kimse beni daha iyi anlamıyor",
+      "pov": "POV: hangi kahveyi içtiğini tam biliyor",
+      "beat": "Sesi aç"
+    },
+    "bg": {
+      "lyrics": "Никой не ме разбира по-добре",
+      "pov": "POV: той знае точно какво кафе пиеш",
+      "beat": "Усили звука"
+    }
+  }
+}

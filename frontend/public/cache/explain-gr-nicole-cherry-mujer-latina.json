@@ -1,0 +1,57 @@
+{
+  "songId": "gr-nicole-cherry-mujer-latina",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 35.46,
+      "end": 50.46,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 83% of the song."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 61% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "One of the loudest parts + starts on a section change"
+    },
+    {
+      "rank": 2,
+      "start": 45.05,
+      "end": 60.05,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 93% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 80% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "First time the hook arrives + one of the loudest parts"
+    },
+    {
+      "rank": 3,
+      "start": 75.47,
+      "end": 90.47,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    }
+  ]
+}

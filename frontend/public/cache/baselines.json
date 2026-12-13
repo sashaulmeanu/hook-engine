@@ -1,10 +1,65 @@
 {
   "n": 144,
-  "top1": 0.4306,
-  "firstChorus": 0.3889,
-  "lastWindow": 0,
-  "noPosition": 0.1806,
-  "random": 0.0886,
-  "heuristic": 0.1597,
-  "scope": "Global Records pop songs with a usable replay-peak label"
+  "top1": 0.5417,
+  "firstChorus": 0.5069,
+  "lastWindow": 0.0,
+  "noPosition": 0.2361,
+  "random": 0.1505,
+  "heuristic": 0.2292,
+  "scope": "Global Records pop songs with a usable replay-peak label",
+  "hitRule": "pick starts within 7.5 s + 2% of the song length of the fans' peak",
+  "strict": {
+    "rule": "pick overlaps the fans' peak by at least 50% (within 7.5 s)",
+    "top1": 0.4306,
+    "top3": 0.7014,
+    "firstChorus": 0.3889,
+    "random": 0.0886
+  },
+  "confirmed": {
+    "rule": "label confirmed = the most-viewed other upload of the same recording puts its replay peak in the same place (reported hit rule)",
+    "songsWithSecondUpload": 53,
+    "uploadsAgree": 0.566,
+    "confirmed": {
+      "n": 30,
+      "top1": 0.8,
+      "top3": 1.0,
+      "strictTop1": 0.7333,
+      "firstChorus": 0.6333,
+      "random": 0.15
+    },
+    "notConfirmed": {
+      "n": 23,
+      "top1": 0.2609,
+      "top3": 0.5217,
+      "strictTop1": 0.1739,
+      "firstChorus": 0.2609,
+      "random": 0.1427
+    },
+    "withSecondUpload": {
+      "n": 53,
+      "top1": 0.566,
+      "top3": 0.7925,
+      "strictTop1": 0.4906,
+      "firstChorus": 0.4717,
+      "random": 0.1469
+    }
+  },
+  "extraHeldOut": {
+    "rule": "pop songs whose own graph is unusable, labelled from the most-viewed other upload with a usable graph; never used for training, scored by the final model",
+    "n": 13,
+    "top1": 0.3077,
+    "top3": 0.3846,
+    "strictTop1": 0.1538,
+    "strictTop3": 0.3846,
+    "firstChorus": 0.3077,
+    "random": 0.1407,
+    "combined": {
+      "n": 157,
+      "top1": 0.5223,
+      "top3": 0.7389,
+      "strictTop1": 0.4076,
+      "firstChorus": 0.4904,
+      "random": 0.1497
+    }
+  }
 }

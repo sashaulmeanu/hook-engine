@@ -1,0 +1,41 @@
+{
+  "songId": "life-of-riley",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 43.61,
+      "end": 58.61,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 71% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    },
+    {
+      "rank": 2,
+      "start": 34.18,
+      "end": 49.18,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 3,
+      "start": 53.01,
+      "end": 68.01,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 80% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Voice-forward"
+    }
+  ]
+}

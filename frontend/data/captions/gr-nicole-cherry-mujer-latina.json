@@ -1,0 +1,28 @@
+{
+  "songId": "gr-nicole-cherry-mujer-latina",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Foc în priviri și ritm în sânge",
+      "pov": "POV: ai intrat în club și ai luat ringul",
+      "beat": "Arată-ne mișcările"
+    },
+    "pl": {
+      "lyrics": "Ogień w oczach i rytm we krwi",
+      "pov": "POV: weszłaś do klubu i przejęłaś parkiet",
+      "beat": "Pokaż nam swoje ruchy"
+    },
+    "tr": {
+      "lyrics": "Gözlerde ateş, kanda ritim",
+      "pov": "POV: kulübe girdin ve pisti ele geçirdin",
+      "beat": "Hareketlerini göster"
+    },
+    "bg": {
+      "lyrics": "Огън в очите и ритъм в кръвта",
+      "pov": "POV: влезе в клуба и превзе дансинга",
+      "beat": "Покажи ни движенията си"
+    }
+  }
+}

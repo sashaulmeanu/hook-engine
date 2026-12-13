@@ -1,0 +1,28 @@
+{
+  "songId": "gr-dj-project-inca-o-noapte",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Nu vreau să se termine petrecerea",
+      "pov": "POV: e 5 dimineața și ceri ultima piesă",
+      "beat": "Mai rămânem puțin"
+    },
+    "pl": {
+      "lyrics": "Nie chcę, żeby ta impreza się kończyła",
+      "pov": "POV: jest 5 rano, a ty prosisz o ostatni kawałek",
+      "beat": "Zostańmy jeszcze trochę"
+    },
+    "tr": {
+      "lyrics": "Bu partinin bitmesini istemiyorum",
+      "pov": "POV: sabahın 5'i ve son bir şarkı istiyorsun",
+      "beat": "Biraz daha kalalım"
+    },
+    "bg": {
+      "lyrics": "Не искам купонът да свършва",
+      "pov": "POV: 5 сутринта е, а искаш последна песен",
+      "beat": "Да останем още малко"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "songId": "gr-the-motans-feat-irina-rimes-poem",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Te descriu în cele mai frumoase cuvinte",
+      "pov": "POV: îi scrii ce n-ai avut curaj să spui",
+      "beat": "Cântați în duet"
+    },
+    "pl": {
+      "lyrics": "Opisuję cię najpiękniejszymi słowami",
+      "pov": "POV: piszesz to, czego bałeś się powiedzieć",
+      "beat": "Zaśpiewajcie w duecie"
+    },
+    "tr": {
+      "lyrics": "Seni en güzel kelimelerle anlatıyorum",
+      "pov": "POV: söylemeye cesaret edemediğini yazıyorsun",
+      "beat": "Düet yapın"
+    },
+    "bg": {
+      "lyrics": "Описвам те с най-красивите думи",
+      "pov": "POV: пишеш това, което не посмя да кажеш",
+      "beat": "Пейте в дует"
+    }
+  }
+}

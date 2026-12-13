@@ -1,0 +1,113 @@
+{
+  "songId": "gr-emaa-noaptea",
+  "markets": [
+    {
+      "code": "RO",
+      "name": "Romania",
+      "language": "ro",
+      "scriptLabel": "Romanian",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Romania yet; fans elsewhere mostly post cover clips",
+        "captionLanguage": "ro",
+        "hashtags": [
+          "#noaptea",
+          "#emaa"
+        ]
+      }
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "language": "pl",
+      "scriptLabel": "Polish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Poland yet; fans elsewhere mostly post cover clips",
+        "captionLanguage": "pl",
+        "hashtags": [
+          "#noaptea",
+          "#emaa"
+        ]
+      }
+    },
+    {
+      "code": "TR",
+      "name": "Turkey",
+      "language": "tr",
+      "scriptLabel": "Turkish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Turkey yet; fans elsewhere mostly post cover clips",
+        "captionLanguage": "tr",
+        "hashtags": [
+          "#noaptea",
+          "#emaa"
+        ]
+      }
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "language": "bg",
+      "scriptLabel": "Cyrillic (BG / RU / UA)",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Bulgaria yet; fans elsewhere mostly post cover clips",
+        "captionLanguage": "bg",
+        "hashtags": [
+          "#noaptea",
+          "#emaa"
+        ]
+      }
+    }
+  ],
+  "global": {
+    "fanVideos": 2,
+    "fanViews": 281100,
+    "formats": [
+      {
+        "format": "cover",
+        "views": 281100
+      },
+      {
+        "format": "lip-sync / edit",
+        "views": 277949
+      }
+    ],
+    "topVideos": [
+      {
+        "title": "Dj Kala, EMAA - Noaptea (Cover Afroboot Edit)",
+        "channel": "Dj Kala",
+        "views": 277949,
+        "duration": 258,
+        "url": "https://www.youtube.com/watch?v=TnUaMoFy78I"
+      },
+      {
+        "title": "EMAA - Noaptea (RP Music Cover)",
+        "channel": "RP Music",
+        "views": 3151,
+        "duration": 209,
+        "url": "https://www.youtube.com/watch?v=hWOuGjdtNgk"
+      }
+    ]
+  },
+  "unattributed": 2,
+  "note": "Market = letters in the fan video's title; Cyrillic covers BG, RU and UA."
+}

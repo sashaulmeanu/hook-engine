@@ -1,0 +1,28 @@
+{
+  "songId": "gr-irina-rimes-iubirea-noastra-muta",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Ce simțim, dar nu spunem niciodată",
+      "pov": "POV: vă priviți și tăceți amândoi",
+      "beat": "Pune-o pe repeat"
+    },
+    "pl": {
+      "lyrics": "To, co czujemy, ale nigdy nie mówimy",
+      "pov": "POV: patrzycie na siebie i oboje milczycie",
+      "beat": "Włącz ją na repeat"
+    },
+    "tr": {
+      "lyrics": "Hissettiğimiz ama hiç söylemediğimiz",
+      "pov": "POV: birbirinize bakıp ikiniz de susuyorsunuz",
+      "beat": "Tekrar tekrar dinle"
+    },
+    "bg": {
+      "lyrics": "Това, което чувстваме, но не казваме",
+      "pov": "POV: гледате се и двамата мълчите",
+      "beat": "Пусни я на повторение"
+    }
+  }
+}

@@ -6,6 +6,8 @@ export const OPTIONS = ["A", "B", "C"] as const;
 export type Option = (typeof OPTIONS)[number];
 
 export const VoteStateSchema = z.object({
+  /** Server start id (rounds restart at 1 on every boot). */
+  boot: z.string().optional(),
   round: z.number().int(),
   songId: z.string().nullable(),
   revealed: z.boolean(),
@@ -19,7 +21,8 @@ export const VoteStateSchema = z.object({
 export type VoteState = z.infer<typeof VoteStateSchema>;
 
 export const VoteActionSchema = z.discriminatedUnion("action", [
-  z.object({ action: z.literal("vote"), option: z.enum(OPTIONS), voterId: z.string().min(8).max(64) }),
+  // voterId is ignored by the server (it issues its own in a cookie); kept optional for older phone pages.
+  z.object({ action: z.literal("vote"), option: z.enum(OPTIONS), voterId: z.string().min(8).max(64).optional() }),
   z.object({ action: z.literal("reveal") }),
   z.object({ action: z.literal("reset") }),
   z.object({ action: z.literal("setSong"), songId: z.string(), options: z.number().int().min(2).max(3).optional() }),

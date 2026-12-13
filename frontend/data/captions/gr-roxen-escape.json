@@ -1,0 +1,28 @@
+{
+  "songId": "gr-roxen-escape",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Fug de tot și de toți, măcar o noapte",
+      "pov": "POV: ai lăsat totul și ai plecat la mare",
+      "beat": "Pierde-te în ritm"
+    },
+    "pl": {
+      "lyrics": "Uciekam od wszystkiego, choć na jedną noc",
+      "pov": "POV: rzuciłaś wszystko i pojechałaś nad morze",
+      "beat": "Zatrać się w rytmie"
+    },
+    "tr": {
+      "lyrics": "Her şeyden kaçıyorum, bir geceliğine de olsa",
+      "pov": "POV: her şeyi bırakıp denize gittin",
+      "beat": "Ritimde kaybol"
+    },
+    "bg": {
+      "lyrics": "Бягам от всичко, поне за една нощ",
+      "pov": "POV: заряза всичко и замина на морето",
+      "beat": "Изгуби се в ритъма"
+    }
+  }
+}

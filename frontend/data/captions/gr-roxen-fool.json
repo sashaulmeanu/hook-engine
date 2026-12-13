@@ -1,0 +1,28 @@
+{
+  "songId": "gr-roxen-fool",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Am crezut în tine prea mult",
+      "pov": "POV: ți-ai dat seama că ai fost păcălită",
+      "beat": "Dă-i play și dansează"
+    },
+    "pl": {
+      "lyrics": "Za długo w ciebie wierzyłam",
+      "pov": "POV: zrozumiałaś, że cię oszukał",
+      "beat": "Daj play i tańcz"
+    },
+    "tr": {
+      "lyrics": "Sana çok uzun süre inandım",
+      "pov": "POV: kandırıldığını anladın",
+      "beat": "Play'e bas ve dans et"
+    },
+    "bg": {
+      "lyrics": "Вярвах ти твърде дълго",
+      "pov": "POV: осъзна, че са те измамили",
+      "beat": "Пусни я и танцувай"
+    }
+  }
+}

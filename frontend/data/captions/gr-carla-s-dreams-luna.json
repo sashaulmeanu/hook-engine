@@ -1,0 +1,28 @@
+{
+  "songId": "gr-carla-s-dreams-luna",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Sub cerul nopții, doar tu și eu",
+      "pov": "POV: vorbiți ore în șir pe acoperiș",
+      "beat": "Plutește pe melodie"
+    },
+    "pl": {
+      "lyrics": "Pod nocnym niebem tylko ty i ja",
+      "pov": "POV: rozmawiacie godzinami na dachu",
+      "beat": "Płyń z melodią"
+    },
+    "tr": {
+      "lyrics": "Gece göğünün altında sadece sen ve ben",
+      "pov": "POV: çatıda saatlerce konuşuyorsunuz",
+      "beat": "Melodiyle süzül"
+    },
+    "bg": {
+      "lyrics": "Под нощното небе само ти и аз",
+      "pov": "POV: говорите с часове на покрива",
+      "beat": "Понеси се с мелодията"
+    }
+  }
+}

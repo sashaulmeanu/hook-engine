@@ -1,0 +1,61 @@
+{
+  "songId": "gr-ursaru-boca",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 31.28,
+      "end": 46.28,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 93% of the song."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 33% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "One of the loudest parts + starts on a section change"
+    },
+    {
+      "rank": 2,
+      "start": 16.88,
+      "end": 31.88,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 83% of the song, easy to lip-sync."
+        },
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Voice-forward + has the loudest bar"
+    },
+    {
+      "rank": 3,
+      "start": 48.02,
+      "end": 63.02,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 76% of it)."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "It comes back later + starts on a section change"
+    }
+  ]
+}

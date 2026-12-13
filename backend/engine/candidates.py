@@ -97,6 +97,13 @@ def load_cached(song_id: str) -> Tuple[dict, pd.DataFrame]:
     return json.loads(js.read_text()), pd.read_parquet(pq)
 
 
+def save_cached(song_id: str, meta: dict, df: pd.DataFrame) -> None:
+    config.CACHE_FEATURES.mkdir(parents=True, exist_ok=True)
+    pq, js = _paths(song_id)
+    df.to_parquet(pq, index=False)
+    js.write_text(json.dumps(meta))
+
+
 def analyze_song(song_id: str, path: Path, force: bool = False) -> Tuple[dict, pd.DataFrame]:
     """Analyse one song and cache it; served from cache unless force=True."""
     if is_cached(song_id) and not force:

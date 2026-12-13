@@ -1,0 +1,57 @@
+{
+  "songId": "gr-antonia-rebound",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 26.68,
+      "end": 41.68,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 75% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 80% of the song, easy to lip-sync."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 35.25,
+      "end": 50.25,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 89% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 83% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "First time the hook arrives + one of the loudest parts"
+    },
+    {
+      "rank": 3,
+      "start": 67.83,
+      "end": 82.83,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    }
+  ]
+}

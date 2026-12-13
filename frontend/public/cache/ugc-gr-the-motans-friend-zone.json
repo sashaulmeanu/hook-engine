@@ -1,0 +1,33 @@
+{
+  "songId": "gr-the-motans-friend-zone",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T18:16:20Z",
+  "items": [
+    {
+      "videoId": "g2KQkKJCPnQ",
+      "title": "The Motans - Friend Zone | Teaser",
+      "channel": "Global Records",
+      "views": 13693,
+      "duration": 16,
+      "url": "https://www.youtube.com/watch?v=g2KQkKJCPnQ"
+    },
+    {
+      "videoId": "EcP-oo4pTXY",
+      "title": "The Motans - Friend Zone (TIKTOK VERSION)",
+      "channel": "Music Snacks",
+      "views": 220,
+      "duration": 63,
+      "url": "https://www.youtube.com/watch?v=EcP-oo4pTXY"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "challenge",
+        "views": 220
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

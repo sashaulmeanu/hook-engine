@@ -1,0 +1,28 @@
+{
+  "songId": "gr-inna-deja-vu",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Parcă am mai trăit clipa asta",
+      "pov": "POV: îl recunoști dintr-un vis",
+      "beat": "Rulează-l încă o dată"
+    },
+    "pl": {
+      "lyrics": "Jakbym już przeżyła tę chwilę",
+      "pov": "POV: rozpoznajesz go ze snu",
+      "beat": "Puść jeszcze raz"
+    },
+    "tr": {
+      "lyrics": "Sanki bu anı daha önce yaşadım",
+      "pov": "POV: onu bir rüyadan tanıyorsun",
+      "beat": "Bir kez daha çal"
+    },
+    "bg": {
+      "lyrics": "Сякаш вече съм преживяла този миг",
+      "pov": "POV: разпознаваш го от сън",
+      "beat": "Пусни го още веднъж"
+    }
+  }
+}

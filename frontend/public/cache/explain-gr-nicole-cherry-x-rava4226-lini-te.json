@@ -1,0 +1,49 @@
+{
+  "songId": "gr-nicole-cherry-x-rava4226-lini-te",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 35.97,
+      "end": 50.97,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 2,
+      "start": 46.88,
+      "end": 61.88,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 77% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    },
+    {
+      "rank": 3,
+      "start": 73.26,
+      "end": 88.26,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 78% of the song."
+        },
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "One of the loudest parts + has the loudest bar"
+    }
+  ]
+}

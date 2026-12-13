@@ -1,0 +1,28 @@
+{
+  "songId": "gr-alina-eremia-de-ce-ne-indragostim",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Inima nu ascultă niciodată de minte",
+      "pov": "POV: îți promiți că nu te mai atașezi",
+      "beat": "Ascult-o până la capăt"
+    },
+    "pl": {
+      "lyrics": "Serce nigdy nie słucha rozumu",
+      "pov": "POV: obiecujesz sobie, że już się nie przywiążesz",
+      "beat": "Posłuchaj do końca"
+    },
+    "tr": {
+      "lyrics": "Kalp asla aklı dinlemez",
+      "pov": "POV: bir daha bağlanmayacağına söz veriyorsun",
+      "beat": "Sonuna kadar dinle"
+    },
+    "bg": {
+      "lyrics": "Сърцето никога не слуша разума",
+      "pov": "POV: обещаваш си, че няма да се привързваш",
+      "beat": "Слушай до края"
+    }
+  }
+}

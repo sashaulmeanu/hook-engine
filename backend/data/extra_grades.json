@@ -1,0 +1,642 @@
+{
+ "bossa-antigua": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 18.5,
+  "labelQuality": "spike ignored: peak pinned to the start",
+  "predStart": 51.48,
+  "distanceSec": 32.98
+ },
+ "call-to-adventure": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 120.5,
+  "labelQuality": "spike ignored: peak pinned to the end",
+  "predStart": 94.44,
+  "distanceSec": 26.06
+ },
+ "carefree": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 94.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 53.5,
+  "distanceSec": 41.0
+ },
+ "cipher": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 169.5,
+  "labelQuality": "spike ignored: peak pinned to the end",
+  "predStart": 163.26,
+  "distanceSec": 6.24
+ },
+ "digital-lemonade": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 67.0,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 38.06,
+  "distanceSec": 28.94
+ },
+ "fig-leaf-rag": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 151.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 47.86,
+  "distanceSec": 103.64
+ },
+ "george-street-shuffle": {
+  "hit": false,
+  "hitRank": 2,
+  "trueStart": 68.0,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 43.61,
+  "distanceSec": 24.39
+ },
+ "gr-alina-eremia-a-fost-mai-simplu-sa-pleci": {
+  "hit": false,
+  "hitRank": 2,
+  "trueStart": 39.5,
+  "labelQuality": "usable (second upload)",
+  "predStart": 54.89,
+  "distanceSec": 15.39
+ },
+ "gr-alina-eremia-de-ce-ne-indragostim": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 84.5,
+  "labelQuality": "usable (second upload)",
+  "predStart": 36.73,
+  "distanceSec": 47.77
+ },
+ "gr-alina-eremia-de-sticla": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 18.0,
+  "labelQuality": "usable (second upload)",
+  "predStart": 35.27,
+  "distanceSec": 17.27
+ },
+ "gr-alina-eremia-mark-stam-doar-noi": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 121.0,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 61.6,
+  "distanceSec": 59.4
+ },
+ "gr-alina-eremia-x-noua-unspe-ceva-gen": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 93.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 28.79,
+  "distanceSec": 64.71
+ },
+ "gr-ami-doar-un-om-pe-acest-pamant": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 153.0,
+  "labelQuality": "usable (second upload)",
+  "predStart": 54.29,
+  "distanceSec": 98.71
+ },
+ "gr-antonia-amya": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 75.0,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 42.03,
+  "distanceSec": 32.97
+ },
+ "gr-antonia-ploi-de-tequila": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 83.5,
+  "labelQuality": "usable (second upload)",
+  "predStart": 29.75,
+  "distanceSec": 53.75
+ },
+ "gr-antonia-tango": {
+  "hit": false,
+  "hitRank": 2,
+  "trueStart": 52.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 37.99,
+  "distanceSec": 14.51
+ },
+ "gr-carla-s-dreams-luna": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 85.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 45.09,
+  "distanceSec": 40.41
+ },
+ "gr-carlas-dreams-anti-csd": {
+  "hit": false,
+  "hitRank": 2,
+  "trueStart": 63.0,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 38.62,
+  "distanceSec": 24.38
+ },
+ "gr-carlas-dreams-x-emaa-n-aud": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 41.0,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 44.02,
+  "distanceSec": 3.02
+ },
+ "gr-dj-project-feat-andia-slabiciuni": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 97.5,
+  "labelQuality": "usable (second upload)",
+  "predStart": 55.84,
+  "distanceSec": 41.66
+ },
+ "gr-emaa-n-fiecare-sear": {
+  "hit": false,
+  "hitRank": 3,
+  "trueStart": 60.0,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 42.59,
+  "distanceSec": 17.41
+ },
+ "gr-emaa-ultima-data": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 56.0,
+  "labelQuality": "usable (second upload)",
+  "predStart": 43.33,
+  "distanceSec": 12.67
+ },
+ "gr-emaa-zburatorul": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 51.5,
+  "labelQuality": "usable (second upload)",
+  "predStart": 55.61,
+  "distanceSec": 4.11
+ },
+ "gr-erika-isac-4-str-zi": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 114.0,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 56.03,
+  "distanceSec": 57.97
+ },
+ "gr-erika-isac-alint-m": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 71.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 39.15,
+  "distanceSec": 32.35
+ },
+ "gr-erika-isac-femei": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 32.0,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 28.54,
+  "distanceSec": 3.46
+ },
+ "gr-erika-isac-tupeista": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 25.0,
+  "labelQuality": "spike ignored: peak pinned to the start",
+  "predStart": 20.39,
+  "distanceSec": 4.61
+ },
+ "gr-florianrus-doar-o-stare": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 45.0,
+  "labelQuality": "usable (second upload)",
+  "predStart": 54.94,
+  "distanceSec": 9.94
+ },
+ "gr-florianrus-mira-strazile-din-bucuresti": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 70.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 33.53,
+  "distanceSec": 36.97
+ },
+ "gr-florianrus-n-am-mai-iubit-asa-pe-nimeni": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 67.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 34.04,
+  "distanceSec": 33.46
+ },
+ "gr-florianrus-partea-mea-de-vin": {
+  "hit": false,
+  "hitRank": 3,
+  "trueStart": 94.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 32.16,
+  "distanceSec": 62.34
+ },
+ "gr-florianrus-pur-fic-iune": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 78.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 34.27,
+  "distanceSec": 44.23
+ },
+ "gr-florianrus-ultima-decizie": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 34.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 43.1,
+  "distanceSec": 8.6
+ },
+ "gr-florianrus-x-inna-7-zile": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 50.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 51.13,
+  "distanceSec": 0.63
+ },
+ "gr-florianrus-x-jo-dac-m-ai-iubit-c-ndva": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 101.0,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 41.03,
+  "distanceSec": 59.97
+ },
+ "gr-gran-error-x-the-mot-ns-unde-mi-am-dorit": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 113.0,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 42.91,
+  "distanceSec": 70.09
+ },
+ "gr-inna-caliente": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 14.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 43.4,
+  "distanceSec": 28.9
+ },
+ "gr-inna-deja-vu": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 59.0,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 46.67,
+  "distanceSec": 12.33
+ },
+ "gr-inna-nirvana": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 49.5,
+  "labelQuality": "usable (second upload)",
+  "predStart": 45.09,
+  "distanceSec": 4.41
+ },
+ "gr-irina-rimes-bolnavi-amandoi": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 50.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 54.66,
+  "distanceSec": 4.16
+ },
+ "gr-irina-rimes-ce-s-a-intamplat-cu-noi": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 45.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 47.44,
+  "distanceSec": 1.94
+ },
+ "gr-irina-rimes-cosmos": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 148.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 47.21,
+  "distanceSec": 101.29
+ },
+ "gr-irina-rimes-n-avem-timp": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 53.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 47.21,
+  "distanceSec": 6.29
+ },
+ "gr-irina-rimes-picatura-chinezeasca": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 138.0,
+  "labelQuality": "usable (second upload)",
+  "predStart": 77.02,
+  "distanceSec": 60.98
+ },
+ "gr-minelli-mariola": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 44.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 43.24,
+  "distanceSec": 1.26
+ },
+ "gr-minelli-mmm": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 44.0,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 47.6,
+  "distanceSec": 3.6
+ },
+ "gr-minelli-rampampam": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 112.5,
+  "labelQuality": "usable (second upload)",
+  "predStart": 52.31,
+  "distanceSec": 60.19
+ },
+ "gr-nicole-cherry-cine-sunt-eu": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 38.0,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 43.79,
+  "distanceSec": 5.79
+ },
+ "gr-nicole-cherry-numai-una": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 89.0,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 47.86,
+  "distanceSec": 41.14
+ },
+ "gr-nicole-cherry-scrie-mi-pe-suflet": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 33.0,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 34.78,
+  "distanceSec": 1.78
+ },
+ "gr-olivia-addams-gura-lumii": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 31.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 36.9,
+  "distanceSec": 5.4
+ },
+ "gr-olivia-addams-im-lost": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 18.0,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 31.32,
+  "distanceSec": 13.32
+ },
+ "gr-roxen-ce-ti-canta-dragostea": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 77.5,
+  "labelQuality": "usable (second upload)",
+  "predStart": 38.2,
+  "distanceSec": 39.3
+ },
+ "gr-roxen-favourite-type": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 62.0,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 54.01,
+  "distanceSec": 7.99
+ },
+ "gr-roxen-printre-stele": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 88.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 35.78,
+  "distanceSec": 52.72
+ },
+ "gr-the-motans-august": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 100.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 52.59,
+  "distanceSec": 47.91
+ },
+ "gr-the-motans-feat-irina-rimes-poem": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 162.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 52.08,
+  "distanceSec": 110.42
+ },
+ "gr-the-motans-la-nesf-r-it": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 46.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 50.48,
+  "distanceSec": 3.98
+ },
+ "gr-ursaru-boca": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 40.0,
+  "labelQuality": "spike ignored: peak pinned to the start",
+  "predStart": 31.28,
+  "distanceSec": 8.72
+ },
+ "gr-ursaru-hai-tu-maria": {
+  "hit": false,
+  "hitRank": 3,
+  "trueStart": 66.0,
+  "labelQuality": "spike ignored: peak pinned to the start",
+  "predStart": 16.7,
+  "distanceSec": 49.3
+ },
+ "gr-ursaru-nebun-de-legat": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 70.5,
+  "labelQuality": "spike ignored: peak pinned to the start",
+  "predStart": 59.7,
+  "distanceSec": 10.8
+ },
+ "gr-ursaru-ponte-pa-mi": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 18.5,
+  "labelQuality": "spike ignored: peak pinned to the start",
+  "predStart": 23.61,
+  "distanceSec": 5.11
+ },
+ "gr-ursaru-x-gya-ciumi-ciumi": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 41.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 43.58,
+  "distanceSec": 2.08
+ },
+ "happy-bee": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 121.5,
+  "labelQuality": "usable",
+  "predStart": 52.69,
+  "distanceSec": 68.81
+ },
+ "hitman": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 46.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 45.56,
+  "distanceSec": 0.94
+ },
+ "hyperfun": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 167.0,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 61.56,
+  "distanceSec": 105.44
+ },
+ "itty-bitty-8-bit": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 82.0,
+  "labelQuality": "usable",
+  "predStart": 69.4,
+  "distanceSec": 12.6
+ },
+ "jw-home-improvement": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 7.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 50.92,
+  "distanceSec": 43.42
+ },
+ "jw-ill-be-right-behind-you-josephine": {
+  "hit": false,
+  "hitRank": 2,
+  "trueStart": 190.5,
+  "labelQuality": "spike ignored: peak pinned to the end",
+  "predStart": 119.05,
+  "distanceSec": 71.45
+ },
+ "jw-learn-to-fly": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 45.5,
+  "labelQuality": "usable",
+  "predStart": 100.8,
+  "distanceSec": 55.3
+ },
+ "jw-let-it-in": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 205.5,
+  "labelQuality": "usable",
+  "predStart": 30.56,
+  "distanceSec": 174.94
+ },
+ "killing-time": {
+  "hit": false,
+  "hitRank": 2,
+  "trueStart": 76.0,
+  "labelQuality": "usable",
+  "predStart": 57.08,
+  "distanceSec": 18.92
+ },
+ "km-loutro": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 150.5,
+  "labelQuality": "usable",
+  "predStart": 48.65,
+  "distanceSec": 101.85
+ },
+ "life-of-riley": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 133.5,
+  "labelQuality": "usable",
+  "predStart": 43.61,
+  "distanceSec": 89.89
+ },
+ "merry-go": {
+  "hit": false,
+  "hitRank": 3,
+  "trueStart": 47.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 21.55,
+  "distanceSec": 25.95
+ },
+ "ouroboros": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 93.5,
+  "labelQuality": "usable",
+  "predStart": 53.89,
+  "distanceSec": 39.61
+ },
+ "sincerely": {
+  "hit": false,
+  "hitRank": 3,
+  "trueStart": 280.0,
+  "labelQuality": "spike ignored: peak pinned to the end",
+  "predStart": 250.91,
+  "distanceSec": 29.09
+ },
+ "thatched-villagers": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 125.5,
+  "labelQuality": "spike ignored: graph is a ramp",
+  "predStart": 48.55,
+  "distanceSec": 76.95
+ },
+ "volatile-reaction": {
+  "hit": true,
+  "hitRank": 1,
+  "trueStart": 30.5,
+  "labelQuality": "spike ignored: peak pinned to the end",
+  "predStart": 27.93,
+  "distanceSec": 2.57
+ },
+ "wallpaper": {
+  "hit": false,
+  "hitRank": null,
+  "trueStart": 82.0,
+  "labelQuality": "usable",
+  "predStart": 40.7,
+  "distanceSec": 41.3
+ }
+}

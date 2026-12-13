@@ -1,0 +1,57 @@
+{
+  "songId": "gr-erika-isac-tupeista",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 20.39,
+      "end": 35.39,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 90% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 100% of the song, easy to lip-sync."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "One of the loudest parts + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 37.62,
+      "end": 52.62,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 94% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 76% of the song."
+        },
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    },
+    {
+      "rank": 3,
+      "start": 67.2,
+      "end": 82.2,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    }
+  ]
+}

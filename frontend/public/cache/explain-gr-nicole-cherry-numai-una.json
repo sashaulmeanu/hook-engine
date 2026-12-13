@@ -1,0 +1,57 @@
+{
+  "songId": "gr-nicole-cherry-numai-una",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 47.86,
+      "end": 62.86,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 75% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 76% of the song, easy to lip-sync."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 38.01,
+      "end": 53.01,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    },
+    {
+      "rank": 3,
+      "start": 57.61,
+      "end": 72.61,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 92% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 89% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 95% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    }
+  ]
+}

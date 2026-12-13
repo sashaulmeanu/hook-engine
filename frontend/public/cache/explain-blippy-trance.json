@@ -1,0 +1,49 @@
+{
+  "songId": "blippy-trance",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 31.23,
+      "end": 46.23,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 2,
+      "start": 21.62,
+      "end": 36.62,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 3,
+      "start": 40.82,
+      "end": 55.82,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 88% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 86% of the song, easy to lip-sync."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "One of the loudest parts + voice-forward"
+    }
+  ]
+}

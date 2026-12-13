@@ -1,0 +1,49 @@
+{
+  "songId": "gr-irina-rimes-cel-mai-bun-prieten",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:46:59Z",
+  "items": [
+    {
+      "videoId": "ibHVcFmWGDM",
+      "title": "Just Dance 2019 Swaps - Cel Mai Bun Prieten by Irina Rimes",
+      "channel": "Adrian",
+      "views": 1479,
+      "duration": 69,
+      "url": "https://www.youtube.com/watch?v=ibHVcFmWGDM"
+    },
+    {
+      "videoId": "dnVXLxWPw2k",
+      "title": "Irina Rimes - Cel mai bun prieten (COVER)",
+      "channel": "Geanina Pohrib",
+      "views": 1208,
+      "duration": 85,
+      "url": "https://www.youtube.com/watch?v=dnVXLxWPw2k"
+    },
+    {
+      "videoId": "hPxhDGdnF0M",
+      "title": "Irina Rimes - Cel Mai Bun Prieten (TIKTOK VERSION)",
+      "channel": "Music Snacks",
+      "views": 385,
+      "duration": 35,
+      "url": "https://www.youtube.com/watch?v=hPxhDGdnF0M"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "dance",
+        "views": 1479
+      },
+      {
+        "format": "cover",
+        "views": 1208
+      },
+      {
+        "format": "challenge",
+        "views": 385
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

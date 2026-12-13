@@ -1,0 +1,49 @@
+{
+  "songId": "gr-nicole-cherry-x-iamtatavlad-nu-mai-consum",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 48.04,
+      "end": 63.04,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 89% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 91% of the song, easy to lip-sync."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 78% of the song."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 39.06,
+      "end": 54.06,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 74% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    },
+    {
+      "rank": 3,
+      "start": 63.6,
+      "end": 78.6,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+ "songId": "gr-minelli-rampampam",
+ "source": "automatic transcript (Whisper)",
+ "model": "faster-whisper small",
+ "language": "en",
+ "generatedAt": "2026-12-13T00:59:00+00:00",
+ "lines": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "You shot me so damn long"
+  },
+  {
+   "start": 2.0,
+   "end": 5.0,
+   "text": "You shot me then you caught me"
+  },
+  {
+   "start": 5.0,
+   "end": 7.0,
+   "text": "I'm like, yeah, I'm like, boom, boom"
+  },
+  {
+   "start": 7.0,
+   "end": 10.0,
+   "text": "I feel this satisfaction in your eyes"
+  },
+  {
+   "start": 10.0,
+   "end": 14.0,
+   "text": "I love you and I trusted you so well"
+  },
+  {
+   "start": 14.0,
+   "end": 16.0,
+   "text": "So I owe, I owe, I owe"
+  },
+  {
+   "start": 16.0,
+   "end": 19.0,
+   "text": "Baby, I see what's on your mind"
+  },
+  {
+   "start": 19.0,
+   "end": 23.0,
+   "text": "I see you try to find another life"
+  },
+  {
+   "start": 23.0,
+   "end": 26.0,
+   "text": "For me, and when I ask a fadden"
+  },
+  {
+   "start": 26.0,
+   "end": 36.0,
+   "text": "When I ask you, hide it from me Confusing thoughts and mystery"
+  },
+  {
+   "start": 36.0,
+   "end": 43.0,
+   "text": "I see our love was just a fantasy For me, you play me like nobody"
+  },
+  {
+   "start": 43.0,
+   "end": 51.0,
+   "text": "When you were everything for me You shot me so damn well"
+  },
+  {
+   "start": 51.0,
+   "end": 55.0,
+   "text": "You don't pump pump You shot me then you got me and I'm like them"
+  },
+  {
+   "start": 55.0,
+   "end": 59.18,
+   "text": "I see the satisfaction in your eyes"
+  },
+  {
+   "start": 59.18,
+   "end": 63.18,
+   "text": "I'm from when I trusted you so well"
+  },
+  {
+   "start": 63.18,
+   "end": 118.15,
+   "text": "You would shot me so then would've shot me"
+  },
+  {
+   "start": 118.15,
+   "end": 120.15,
+   "text": "Then you got me and I'm like damn"
+  },
+  {
+   "start": 120.15,
+   "end": 153.85,
+   "text": "You don't hide it from me, maybe tomorrow"
+  },
+  {
+   "start": 153.85,
+   "end": 156.25,
+   "text": "I'll see what you want me to see"
+  }
+ ]
+}

@@ -7,7 +7,7 @@ import type { TimeWindow } from "@/lib/types";
 import { toast } from "./Toast";
 
 /**
- * The proof sheet: loudness, our three picks (#1 solid, #2/#3 dashed), the fans' replay peak (blue hatch)
+ * The proof sheet: loudness, our three picks (solid = the one that hit, else #1; the others dashed), the fans' replay peak (blue hatch)
  * and YouTube's "Most replayed" curve. Click a marked window to hear it; the playhead follows playback.
  */
 export function ProofSheet({

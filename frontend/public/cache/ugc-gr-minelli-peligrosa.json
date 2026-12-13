@@ -1,0 +1,25 @@
+{
+  "songId": "gr-minelli-peligrosa",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:53:08Z",
+  "items": [
+    {
+      "videoId": "nGYufdTqanI",
+      "title": "Minelli - Peligrosa (TIKTOK VERSION)",
+      "channel": "Music Snacks",
+      "views": 160,
+      "duration": 43,
+      "url": "https://www.youtube.com/watch?v=nGYufdTqanI"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "challenge",
+        "views": 160
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

@@ -15,7 +15,12 @@ class Song(Strict):
     title: str
     artist: str
     duration: float
-    hit: Optional[bool] = None  # null = no label
+    hit: Optional[bool] = None  # null = no label; True = proposal #1 is within the hit margin
+    hitRank: Optional[int] = Field(default=None, ge=1, le=3)  # first of the 3 proposals within the margin (null = none / no label)
+    # null/"test set" = scored in the backtest; otherwise graded by the final model (scripts/grade_extra.py):
+    # "usable", "usable (second upload)" or "weak: <reason>" (shown, never counted in the headline numbers);
+    # "estimate: no fan data" = no graph anywhere, rated only by the test-set rate
+    labelQuality: Optional[str] = None
 
 
 class HeatPoint(Strict):
@@ -35,12 +40,21 @@ class Candidate(Strict):
     score: float
 
 
+class Recognised(Strict):
+    songId: str
+    title: str
+    artist: str
+    score: float
+    margin: float
+
+
 class SongDetail(Song):
     peaks: List[float]
     heatmap: Optional[List[HeatPoint]] = None
     replayPeak: Optional[Window] = None
     candidates: List[Candidate]
     beats: List[float]
+    recognised: Optional[Recognised] = None  # set when an upload matched a catalogue song
 
 
 class BacktestSong(Strict):
@@ -49,6 +63,7 @@ class BacktestSong(Strict):
     predStart: float
     trueStart: Optional[float] = None
     hit: bool
+    hitRank: Optional[int] = Field(default=None, ge=1, le=3)
     distanceSec: Optional[float] = None
 
 

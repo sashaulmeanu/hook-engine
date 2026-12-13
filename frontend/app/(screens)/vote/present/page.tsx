@@ -17,6 +17,8 @@ import { BigNumber } from "@/components/BigNumber";
 import { VoteBars, type VoteRow } from "@/components/VoteBars";
 import { Empty, ErrorState, Loading } from "@/components/States";
 import { burstConfetti } from "@/components/Confetti";
+import { hitRankOf, isHit, top3Hit } from "@/lib/hit";
+import { fmtTime } from "@/lib/format";
 
 export default function PresentPage() {
   return (
@@ -59,6 +61,72 @@ function Present() {
 }
 
 // ---------------------------------------------------------------------------
+// Room vs Engine: a running score across rounds, kept on the presenter laptop (localStorage).
+
+const SCORE_KEY = "hookEngine.scoreboard";
+type RoundResult = { title: string; room: boolean; engine: boolean; engine1?: boolean };
+type Score = Record<string, RoundResult>;
+
+function readScore(): Score {
+  try {
+    return (JSON.parse(localStorage.getItem(SCORE_KEY) ?? "{}") as Score) ?? {};
+  } catch {
+    return {};
+  }
+}
+
+/** Rounds are keyed `${boot}:${song}#${round}`; only the current server boot counts (rounds restart at 1 on boot). */
+function useScoreboard(boot: string | undefined) {
+  const [all, setScore] = useState<Score>({});
+  useEffect(() => setScore(readScore()), []);
+  const score = Object.fromEntries(Object.entries(all).filter(([k]) => boot !== undefined && k.startsWith(`${boot}:`)));
+  const record = (key: string, r: RoundResult) => {
+    const next = { ...readScore(), [key]: r };
+    localStorage.setItem(SCORE_KEY, JSON.stringify(next));
+    setScore(next);
+  };
+  const clear = () => {
+    localStorage.removeItem(SCORE_KEY);
+    setScore({});
+  };
+  const rounds = Object.values(score);
+  return {
+    rounds: rounds.length,
+    room: rounds.filter((r) => r.room).length,
+    engine: rounds.filter((r) => r.engine).length,
+    engine1: rounds.filter((r) => r.engine1).length,
+    record,
+    clear,
+  };
+}
+
+/** Who matched the fans this round? null when the song has no replay data (nothing to grade against). */
+function grade(song: SongDetail, rows: VoteRow[], options: { option: Option; candidate: { start: number; end: number } }[]) {
+  const fp = song.replayPeak;
+  if (!fp) return null;
+  const total = rows.reduce((n, r) => n + r.count, 0);
+  const hitOf = (o: Option) => {
+    const c = options.find((x) => x.option === o)?.candidate;
+    return !!c && isHit(c, fp, song.duration) === true;
+  };
+  const winners = rows.filter((r) => r.crowdWinner);
+  // The engine side is graded on its 3 proposals (the site-wide rule); the room still makes one pick. Labelled on screen.
+  const engineRank = hitRankOf(song) ?? ([...song.candidates].sort((a, b) => a.rank - b.rank).find((c) => isHit(c, fp, song.duration) === true)?.rank ?? null);
+  return {
+    fp,
+    // A tie only counts for the room if every tied option matches the fans.
+    room: total > 0 && winners.length > 0 && winners.every((w) => hitOf(w.option)),
+    engine: top3Hit(song) ?? engineRank !== null,
+    engineRank,
+    // Kept next to the 3-pick result so nobody can say we hid it: was the engine's #1 alone inside the margin?
+    engine1: (() => {
+      const c1 = song.candidates.find((c) => c.rank === 1);
+      return !!c1 && isHit(c1, fp, song.duration) === true;
+    })(),
+    fansOption: options.find((o) => hitOf(o.option))?.option ?? null,
+    total,
+  };
+}
 
 /** lan=false: this laptop has no network address phones can reach (Wi-Fi off, no hotspot). */
 function useJoinUrl(): { url: string | null; lan: boolean } {
@@ -110,6 +178,19 @@ function VoteStage({ song }: { song: SongDetail }) {
   const { url: joinUrl, lan } = useJoinUrl();
   const player = useWindowPlayer(song.id);
   const { rows, options } = useMemo(() => buildRows(song, state), [song, state]);
+  const board = useScoreboard(state?.boot);
+  // Reveal / reset / song switch are refused (403) unless this page is opened on localhost.
+  const [denied, setDenied] = useState(false);
+  useEffect(() => {
+    const h = window.location.hostname;
+    if (!["localhost", "127.0.0.1", "::1", "[::1]"].includes(h)) setDenied(true);
+  }, []);
+  const ctl = async (a: Parameters<typeof send>[0]) => {
+    const r = await send(a);
+    if (!r.ok) setDenied(true);
+    return r;
+  };
+  const result = useMemo(() => grade(song, rows, options), [song, rows, options]);
   const revealed = state?.revealed ?? false;
   const engineTop = rows.find((r) => r.engineRank === 1);
   const agrees = engineTop?.crowdWinner && rows.filter((r) => r.crowdWinner).length === 1;
@@ -124,13 +205,22 @@ function VoteStage({ song }: { song: SongDetail }) {
     wasRevealed.current = revealed;
   }, [revealed, agrees, state?.total]);
 
+  // Each revealed round with votes and fan data is scored once (keyed by song + round, so a reload doesn't double count).
+  const recordRef = useRef(board.record);
+  recordRef.current = board.record;
+  useEffect(() => {
+    if (!revealed || !state || !result || result.total === 0) return;
+    recordRef.current(`${state.boot ?? "0"}:${song.id}#${state.round}`, { title: song.title, room: result.room, engine: result.engine, engine1: result.engine1 });
+  }, [revealed, state, result, song.id, song.title]);
+
   // Point the hub at this song once per mount (no-op server-side if it already is, so a reload keeps the votes).
   // Only once: two presenter tabs on different songs must not keep resetting each other.
   const pointed = useRef<string | null>(null);
   useEffect(() => {
     if (!state || pointed.current === song.id) return;
     pointed.current = song.id;
-    if (state.songId !== song.id || state.options !== options.length) void send({ action: "setSong", songId: song.id, options: options.length });
+    if (state.songId !== song.id || state.options !== options.length) void ctl({ action: "setSong", songId: song.id, options: options.length });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state, song.id, send, options.length]);
 
   const play = (o: Option) => {
@@ -144,12 +234,17 @@ function VoteStage({ song }: { song: SongDetail }) {
   // Keys: a/b/c play · Enter reveal · Esc stop audio · Shift+R reset.
   // Registered once (latest handlers via ref). Ignores modifier combos (Cmd+C, Ctrl+Shift+R reload) and
   // swallows Enter so a focused button (e.g. Reset, clicked earlier) can't also fire.
-  const keyRef = useRef({ play, send, stop: player.stop });
-  keyRef.current = { play, send, stop: player.stop };
+  const playFans = () => {
+    if (!song.replayPeak) return;
+    if (player.activeKey === "fans") player.stop();
+    else void player.play(song.replayPeak, "fans");
+  };
+  const keyRef = useRef({ play, send: ctl, stop: player.stop, playFans, clear: board.clear });
+  keyRef.current = { play, send: ctl, stop: player.stop, playFans, clear: board.clear };
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.metaKey || e.ctrlKey || e.altKey || isTyping(e)) return;
-      const { play: p, send: s, stop } = keyRef.current;
+      const { play: p, send: s, stop, playFans: f, clear } = keyRef.current;
       const k = e.key.toLowerCase();
       if (k === "a" || k === "b" || k === "c") p(k.toUpperCase() as Option);
       else if (e.key === "Enter") {
@@ -157,13 +252,24 @@ function VoteStage({ song }: { song: SongDetail }) {
         (document.activeElement as HTMLElement | null)?.blur();
         void s({ action: "reveal" });
       } else if (e.key === "Escape") stop();
-      else if (e.key === "R" && e.shiftKey) void s({ action: "reset" });
+      else if (e.key === "R" && e.shiftKey) {
+        stop(); // same as the Reset button: no audio left playing into the next round
+        void s({ action: "reset" });
+      }
+      else if (e.key === "S" && e.shiftKey) clear();
+      else if (k === "f") f();
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
   return (
+    <>
+    {denied && (
+      <p className="mt-2 border-2 border-hook px-4 py-2 text-lead font-bold text-hook" role="alert">
+        Controls only work on localhost: open http://localhost:3000/vote/present on this laptop
+      </p>
+    )}
     <div className="mt-4 grid min-h-0 flex-1 grid-cols-[400px_1fr] gap-20">
       {/* ---------- join ---------- */}
       <aside className="flex flex-col items-start">
@@ -199,6 +305,30 @@ function VoteStage({ song }: { song: SongDetail }) {
             tone="replay"
           />
         </div>
+        {board.rounds > 0 && (
+          <div className="mt-8 w-full" data-testid="scoreboard">
+            <p className="text-body font-semibold uppercase tracking-wider text-muted">
+              Matched the fans · room 1 pick vs engine 3 · {board.rounds} {board.rounds === 1 ? "round" : "rounds"}
+            </p>
+            <div className="mt-2 grid grid-cols-3 gap-4 font-display font-extrabold">
+              <p>
+                <span className="block text-6xl tabular-nums">{board.room}</span>
+                <span className="text-lead text-muted">The room</span>
+              </p>
+              <p>
+                <span className="glow-hook block text-6xl tabular-nums text-hook">{board.engine}</span>
+                <span className="text-lead text-muted">Hook Engine (3 propuneri)</span>
+              </p>
+              <p>
+                <span className="block text-6xl tabular-nums">{board.engine1}</span>
+                <span className="text-lead text-muted">Hook Engine #1 only</span>
+              </p>
+            </div>
+            <button type="button" onClick={board.clear} className="mt-2 text-body text-muted underline hover:text-white">
+              Clear scoreboard
+            </button>
+          </div>
+        )}
         <p className="mt-auto flex h-[76px] items-center text-body text-muted">
           {mode === "push" ? <span className="text-replay">● live</span> : mode === "poll" ? "● polling every 2 s" : "● connecting…"}
         </p>
@@ -254,10 +384,31 @@ function VoteStage({ song }: { song: SongDetail }) {
         >
           {revealed ? verdict(rows) : " "}
         </p>
+        <p
+          className={`min-h-[40px] text-lead font-bold transition-opacity delay-700 duration-700 ${revealed && result ? "opacity-100" : "opacity-0"}`}
+          data-testid="fans-truth"
+        >
+          {revealed && result ? (
+            <>
+              <button onClick={playFans} className="text-replay underline decoration-2 underline-offset-4">
+                {player.activeKey === "fans" ? "■" : "▶"} Fans hit replay at {fmtTime(result.fp.start)}
+              </button>
+              {result.fansOption ? ` — that's ${result.fansOption}. ` : " — none of the three. "}
+              {result.total > 0 && (
+                <span className="text-muted">
+                  Room (1 pick) {result.room ? "✓" : "✗"} · Hook Engine (3 propuneri){" "}
+                  {result.engine ? `✓ HIT #${result.engineRank ?? "?"}` : "✗"} · Hook Engine #1 only {result.engine1 ? "✓" : "✗"}
+                </span>
+              )}
+            </>
+          ) : (
+            " "
+          )}
+        </p>
 
         <div className="mt-6 flex items-center gap-4">
           <button
-            onClick={() => void send({ action: "reveal" })}
+            onClick={() => void ctl({ action: "reveal" })}
             disabled={revealed}
             className="btn-hot rounded-2xl bg-hook px-12 py-4 font-display text-4xl font-extrabold text-black hover:bg-hook/85 disabled:opacity-30 disabled:shadow-none"
           >
@@ -266,7 +417,7 @@ function VoteStage({ song }: { song: SongDetail }) {
           <button
             onClick={() => {
               player.stop();
-              void send({ action: "reset" });
+              void ctl({ action: "reset" });
             }}
             className="btn-ghost px-8 py-4 text-lead font-bold text-muted hover:text-white"
           >
@@ -275,5 +426,6 @@ function VoteStage({ song }: { song: SongDetail }) {
         </div>
       </section>
     </div>
+    </>
   );
 }

@@ -1,0 +1,25 @@
+{
+  "songId": "gr-irina-rimes-s-nu-ui-i-c-t-te-am-iubit",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:49:26Z",
+  "items": [
+    {
+      "videoId": "kZSoKiQTjl8",
+      "title": "Irina Rimes - Să nu uiți cât te-am iubit (cover)",
+      "channel": "Dante",
+      "views": 412,
+      "duration": 33,
+      "url": "https://www.youtube.com/watch?v=kZSoKiQTjl8"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 412
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

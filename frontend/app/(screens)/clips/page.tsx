@@ -1,10 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { Suspense, useEffect, useRef, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import { getClipIndex, getClipManifest, LANG_LABEL, TEMPLATE_LABEL, type Clip, type ClipManifest } from "@/lib/clips";
 import { getSongs, getUgc } from "@/lib/api";
-import type { Ugc } from "@/lib/types";
+import type { DataSource, Ugc } from "@/lib/types";
 import { useLoad } from "@/lib/useLoad";
 import { fmtRange } from "@/lib/format";
 import { SourceBadge } from "@/components/SourceBadge";
@@ -13,13 +14,26 @@ import { Empty, ErrorState, Loading } from "@/components/States";
 type State = { status: "loading" } | { status: "error"; error: string } | { status: "ok"; manifest: ClipManifest | null };
 
 export default function ClipsPage() {
+  return (
+    <Suspense fallback={<Loading what="Loading clips" />}>
+      <ClipsScreen />
+    </Suspense>
+  );
+}
+
+function ClipsScreen() {
   const [state, setState] = useState<State>({ status: "loading" });
   const [nonce, setNonce] = useState(0);
-  // ?song=<id> opens that song's clips (used by /demo); otherwise the latest render.
-  const [songId, setSongId] = useState<string | null>(() =>
-    typeof window === "undefined" ? null : new URLSearchParams(window.location.search).get("song")
-  );
-  const [rendered, setRendered] = useState<string[]>([]);
+  // ?song=<id> opens that song's clips (used by /demo); otherwise the first song with footage.
+  // Read through the router so client-side navigation (← from a report, ← Clips) picks up the new song.
+  const wanted = useSearchParams().get("song");
+  const [songId, setSongId] = useState<string | null>(wanted);
+  const [rendered, setRenderedList] = useState<string[]>([]);
+  useEffect(() => {
+    setSongId(wanted ?? rendered[0] ?? null);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [wanted]);
+  const setRendered = setRenderedList;
   const songs = useLoad(getSongs, []);
   const titles = new Map(songs.status === "ok" ? songs.value.data.map((x) => [x.id, x.title] as const) : []);
 
@@ -30,9 +44,17 @@ export default function ClipsPage() {
         // Creative Commons and generated SAMPLE songs leave the picker.
         const gr = ix.songs.filter((id) => id.startsWith("gr-"));
         const real = ix.songs.filter((id) => !id.startsWith("sample-"));
-        const list = gr.length > 0 ? gr : real.length > 0 ? real : ix.songs;
-        setRendered(list);
-        setSongId((cur) => cur ?? (gr.length > 0 && !(ix.latest && gr.includes(ix.latest)) ? (gr[0] ?? null) : null));
+        return gr.length > 0 ? gr : real.length > 0 ? real : ix.songs;
+      })
+      // Only songs whose clips are cut from real footage (manifest.footage set); gradient-only songs
+      // leave the chips but still open by direct link (?song=<id>).
+      .then(async (list) => {
+        const withVideo = (
+          await Promise.all(list.map(async (id) => ((await getClipManifest(id).catch(() => null))?.footage ? id : null)))
+        ).filter((id): id is string => id !== null);
+        const shown = withVideo.length > 0 ? withVideo : list;
+        setRendered(shown);
+        setSongId((cur) => cur ?? shown[0] ?? null);
       })
       .catch(() => setRendered([]));
   }, []);
@@ -43,7 +65,7 @@ export default function ClipsPage() {
     if (songId === null && rendered.length === 0) return; // wait for the index to pick a default
     // No song asked for: try the latest render, then every other rendered song, so the page is never
     // empty because one folder isn't served yet (files added after `next start` 404 until a restart).
-    const tryIds: (string | undefined)[] = songId ? [songId] : [undefined, ...rendered];
+    const tryIds: (string | undefined)[] = songId ? [songId] : [...rendered];
     (async () => {
       for (const id of tryIds) {
         const m = await getClipManifest(id).catch(() => null);
@@ -71,6 +93,13 @@ export default function ClipsPage() {
           <ClipGrid
             key={state.manifest.songId}
             m={state.manifest}
+            onClipsChanged={async () => {
+              // Silent reload (no loading screen): the lyrics panel keeps its result; new generatedAt busts the video cache.
+              const id = state.manifest!.songId;
+              const fresh = await getClipManifest(id).catch(() => null);
+              if (fresh) setState((cur) => (cur.status === "ok" && cur.manifest?.songId === id ? { status: "ok", manifest: fresh } : cur));
+            }}
+            fallbackSource={songs.status === "ok" ? songs.value.source : null}
             picker={
               rendered.length > 1 ? (
                 <div className="no-scrollbar flex gap-2 overflow-x-auto pb-1" role="tablist" aria-label="Song">
@@ -121,7 +150,17 @@ function fanInsight(ugc: Ugc | null): { phrase: string; suggested: Group } {
   };
 }
 
-function ClipGrid({ m, picker }: { m: ClipManifest; picker: React.ReactNode }) {
+function ClipGrid({
+  m,
+  picker,
+  fallbackSource,
+  onClipsChanged,
+}: {
+  m: ClipManifest;
+  picker: React.ReactNode;
+  fallbackSource: DataSource | null;
+  onClipsChanged: () => void | Promise<void>;
+}) {
   const ugc = useLoad(() => getUgc(m.songId), [m.songId]);
   const insight = fanInsight(ugc.status === "ok" ? ugc.value.data : null);
   // The template that matches what fans already make goes first.
@@ -176,18 +215,23 @@ function ClipGrid({ m, picker }: { m: ClipManifest; picker: React.ReactNode }) {
   return (
     <>
       {/* The window and the fan insight come from the backend (LIVE when it answers); the clip files are rendered on this laptop. */}
-      <SourceBadge source={ugc.status === "ok" ? ugc.value.source : "cache"} sample={m.sampleData || m.captionSource === "sample"} />
+      {/* Wait for the UGC call to settle: showing OFFLINE while it is still loading would be wrong. */}
+      {ugc.status !== "loading" && (ugc.status === "ok" || fallbackSource) && (
+        <SourceBadge source={ugc.status === "ok" ? ugc.value.source : fallbackSource!} sample={m.sampleData || m.captionSource === "sample"} />
+      )}
       <header className="mt-2 flex items-end justify-between gap-8 pr-56">
         <div className="min-w-0">
           <h1 className="rise whitespace-nowrap font-display text-[54px] font-extrabold leading-tight">
             <span className="glow-white">{total} clips</span> <span className="text-muted">·</span>{" "}
             <span className="brand-gradient">one hook</span>
             <span className="ml-4 align-middle text-body font-bold text-white/80">made by Hook Engine</span>
-            <span className="ml-5 align-middle text-body font-semibold text-muted">
-              {m.artist} · {fmtRange(m.window.start, m.window.end)} · {m.captionSource === "claude" ? "captions by Claude" : "SAMPLE captions"} ·{" "}
+          </h1>
+          <p className="rise truncate text-body font-semibold text-muted">
+            <span>
+              {m.artist} · Propunerea #{m.rank ?? 1} · {fmtRange(m.window.start, m.window.end)} · {m.captionSource === "claude" ? "captions by Claude" : "SAMPLE captions"} ·{" "}
               <span className="text-white">{insight.phrase}</span>
             </span>
-          </h1>
+          </p>
 
         </div>
         <button
@@ -200,7 +244,9 @@ function ClipGrid({ m, picker }: { m: ClipManifest; picker: React.ReactNode }) {
 
       {picker && <div className="rise mt-3" style={{ "--d": "80ms" } as React.CSSProperties}>{picker}</div>}
 
-      <div className="mt-4 grid grid-cols-[1fr_1fr_1fr_330px] gap-6">
+      {m.clips.some((c) => c.template === "lyrics") && <LyricsPanel songId={m.songId} onDone={onClipsChanged} />}
+
+      <div className="mt-4 grid grid-cols-3 gap-6">
         {groups.map((g, gi) => {
           const clips = m.clips.filter((c) => c.template === g);
           return (
@@ -226,50 +272,8 @@ function ClipGrid({ m, picker }: { m: ClipManifest; picker: React.ReactNode }) {
             </section>
           );
         })}
-        <FanColumn ugc={ugc.status === "ok" ? ugc.value.data : null} loading={ugc.status === "loading"} />
       </div>
     </>
-  );
-}
-
-const fmtViews = (n: number | null) =>
-  n === null ? "" : n >= 1e6 ? `${(n / 1e6).toFixed(1)}M views` : n >= 1e3 ? `${Math.round(n / 1e3)}K views` : `${n} views`;
-const fmtDur = (s: number | null) => (s === null ? "" : `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, "0")}`);
-
-/** The fans' own videos: YouTube search metadata only, linked out. Never mixed up with our clips. */
-function FanColumn({ ugc, loading }: { ugc: Ugc | null; loading: boolean }) {
-  const items = (ugc?.items ?? []).slice().sort((a, b) => (b.views ?? 0) - (a.views ?? 0)).slice(0, 3);
-  return (
-    <section className="glass flex min-w-0 flex-col rounded-3xl px-5 pb-4 pt-3" aria-label="What fans post on YouTube">
-      <h2 className="whitespace-nowrap font-display text-3xl font-bold">What fans post</h2>
-      <p className="text-body text-muted">YouTube search, not TikTok · not made by us</p>
-      {ugc && (
-        <Link href={`/markets/${encodeURIComponent(ugc.songId)}`} className="mt-1 text-body font-bold text-hook hover:text-white">
-          Per country (RO · PL · TR · BG) →
-        </Link>
-      )}
-      {loading ? (
-        <p className="mt-4 text-body text-muted">Loading…</p>
-      ) : items.length === 0 ? (
-        <p className="mt-4 text-body text-white/80">No fan videos found on YouTube for this song.</p>
-      ) : (
-        <ul className="mt-3 flex flex-col gap-3">
-          {items.map((v) => (
-            <li key={v.videoId}>
-              <a href={v.url} target="_blank" rel="noreferrer" className="group block" title={`${v.title} — ${v.channel}`}>
-                <div className="relative aspect-video w-full overflow-hidden rounded-xl bg-panel ring-1 ring-line group-hover:ring-white">
-                  {/* Thumbnail served by YouTube; offline it just stays empty. */}
-                  <img src={`https://i.ytimg.com/vi/${encodeURIComponent(v.videoId)}/hqdefault.jpg`} alt="" loading="lazy" className="h-full w-full object-cover" />
-                  <span className="absolute bottom-2 right-2 rounded-md bg-black/75 px-2 text-body font-bold text-white">↗ YouTube</span>
-                </div>
-                <p className="mt-1 truncate text-body font-bold">{v.title}</p>
-                <p className="truncate text-body text-muted">{[v.channel, fmtViews(v.views), fmtDur(v.duration)].filter(Boolean).join(" · ")}</p>
-              </a>
-            </li>
-          ))}
-        </ul>
-      )}
-    </section>
   );
 }
 
@@ -287,7 +291,7 @@ function ClipCard({
   videoRef: (el: HTMLVideoElement | null) => void;
 }) {
   return (
-    <figure className="pop flex flex-col" style={{ "--d": `${delay}ms` } as React.CSSProperties}>
+    <figure className="pop flex min-w-0 flex-col" style={{ "--d": `${delay}ms` } as React.CSSProperties}>
       <button
         onClick={onToggle}
         className={`lift relative mx-auto aspect-[9/16] h-[306px] overflow-hidden rounded-xl bg-panel ${
@@ -306,9 +310,115 @@ function ClipCard({
           </span>
         )}
       </button>
-      <figcaption className="mx-auto mt-1 line-clamp-2 h-[56px] w-[220px] text-center text-body leading-tight text-muted" lang={clip.lang}>
+      <figcaption className="mx-auto mt-1 line-clamp-2 h-[56px] w-full max-w-[220px] text-center text-body leading-tight text-muted" lang={clip.lang}>
         {clip.caption}
       </figcaption>
     </figure>
+  );
+}
+
+type LyricsJob = {
+  state: "none" | "running" | "done" | "error";
+  done?: number;
+  total?: number;
+  secs?: number;
+  mode?: "lyrics" | null;
+  lyrics?: { ok: boolean; words: number; matched: number | null } | null;
+  error?: string;
+  log?: string[];
+};
+
+/**
+ * Lyrics for the Lyrics clips: paste the song's words, then re-render only the 4 Lyrics clips (ro/pl/tr/bg) so each
+ * word appears exactly when it is sung. Same proposal and background as the current clips; POV and beat stay.
+ */
+function LyricsPanel({ songId, onDone }: { songId: string; onDone: () => void | Promise<void> }) {
+  const [text, setText] = useState("");
+  const [job, setJob] = useState<LyricsJob>({ state: "none" });
+  const [result, setResult] = useState<LyricsJob["lyrics"] | "unknown" | null>(null);
+  const [err, setErr] = useState<string | null>(null);
+  const status = (id: string) => fetch(`/api/clips?id=${encodeURIComponent(id)}`, { cache: "no-store" }).then((r) => r.json() as Promise<LyricsJob>);
+
+  // Prefill from data/lyrics/<id>.txt; pick up a lyrics render already running (e.g. after a reload).
+  useEffect(() => {
+    let alive = true;
+    setResult(null);
+    setErr(null);
+    fetch(`/api/lyrics?id=${encodeURIComponent(songId)}`, { cache: "no-store" })
+      .then((r) => (r.ok ? (r.json() as Promise<{ text?: string }>) : { text: "" }))
+      .then((j) => alive && setText(j.text ?? ""))
+      .catch(() => {});
+    status(songId)
+      .then((s) => alive && s.state === "running" && s.mode === "lyrics" && setJob(s))
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, [songId]);
+
+  useEffect(() => {
+    if (job.state !== "running") return;
+    const t = window.setInterval(async () => {
+      try {
+        const s = await status(songId);
+        setJob(s);
+        if (s.state === "done") {
+          setResult(s.lyrics ?? "unknown");
+          await onDone();
+        } else if (s.state === "error") setErr(s.error ?? s.log?.slice(-2).join(" · ") ?? "eroare necunoscută");
+      } catch {
+        /* keep polling */
+      }
+    }, 1500);
+    return () => window.clearInterval(t);
+  }, [job.state, songId, onDone]);
+
+  const start = async () => {
+    setErr(null);
+    setResult(null);
+    try {
+      const save = await fetch("/api/lyrics", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id: songId, text }) });
+      if (!save.ok) throw new Error(((await save.json().catch(() => ({}))) as { error?: string }).error ?? `versuri: ${save.status}`);
+      setJob({ state: "running", done: 0, total: 4, secs: 0, mode: "lyrics" });
+      const r = await fetch("/api/clips", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id: songId, mode: "lyrics" }) });
+      const s = (await r.json()) as LyricsJob;
+      if (!r.ok) throw new Error(s.error ?? r.statusText);
+      setJob(s);
+    } catch (e) {
+      setJob({ state: "none" });
+      setErr(e instanceof Error ? e.message : String(e));
+    }
+  };
+
+  const running = job.state === "running";
+  return (
+    <section className="lyr-panel rise mt-4" aria-labelledby="lyr-title">
+      <h2 id="lyr-title">Versuri</h2>
+      <p className="lyr-hint">
+        Lipește versurile piesei (măcar strofa/refrenul din jurul momentului ales). Cuvintele apar pe ecran exact când sunt cântate, în toate cele 4 limbi.
+      </p>
+      <textarea value={text} onChange={(e) => setText(e.target.value)} rows={5} disabled={running} spellCheck={false} aria-label="Versuri" />
+      <div className="lyr-row">
+        <button type="button" className="btn primary" onClick={() => void start()} disabled={running || !text.trim()}>
+          Generează clipurile lyrics
+        </button>
+        {running && (
+          <p className="mk-empty mk-running" role="status" aria-live="polite">
+            Sincronizez versurile cu vocea… {job.done ?? 0}/{job.total ?? 4} gata · {job.secs ?? 0} s
+          </p>
+        )}
+      </div>
+      {!running && result && result !== "unknown" && result.ok && <p className="lyr-ok">✓ {result.words} cuvinte sincronizate</p>}
+      {!running && result && (result === "unknown" || !result.ok) && (
+        <p className="lyr-warn" role="alert">
+          Versurile nu s-au potrivit cu vocea din fragmentul ales: verifică că ai lipit partea cântată în acest fragment. Clipurile au rămas cu textul pe măsură.
+        </p>
+      )}
+      {err && (
+        <p className="lyr-warn" role="alert">
+          Nu am putut genera clipurile lyrics: {err}
+        </p>
+      )}
+    </section>
   );
 }

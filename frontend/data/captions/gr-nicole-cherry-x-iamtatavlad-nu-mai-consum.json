@@ -1,0 +1,28 @@
+{
+  "songId": "gr-nicole-cherry-x-iamtatavlad-nu-mai-consum",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Am închis capitolul, fără regrete",
+      "pov": "POV: ai terminat cu dramele lui",
+      "beat": "Dansează liberă"
+    },
+    "pl": {
+      "lyrics": "Zamknęłam ten rozdział, bez żalu",
+      "pov": "POV: skończyłaś z jego dramami",
+      "beat": "Tańcz wolna"
+    },
+    "tr": {
+      "lyrics": "O sayfayı kapattım, pişmanlık yok",
+      "pov": "POV: onun dramlarıyla işin bitti",
+      "beat": "Özgürce dans et"
+    },
+    "bg": {
+      "lyrics": "Затворих главата, без съжаления",
+      "pov": "POV: приключи с неговите драми",
+      "beat": "Танцувай свободна"
+    }
+  }
+}

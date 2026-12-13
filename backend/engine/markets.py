@@ -16,6 +16,7 @@ Output: data/cache/markets/{song_id}.json, served by GET /songs/{id}/markets.
 from __future__ import annotations
 
 import json
+import os
 import random
 import re
 import sys
@@ -48,6 +49,11 @@ FAN_MAX_SECONDS = 360   # market analysis counts every fan video (Zumba / line-d
 UNIQUE_WORDS = {"PL": ("taniec", "tańcz", "układ", "piosenk", ".pl"), "TR": ("koreografi", "şarkı", "sarki"),
                 "RO": ("coregrafie", "melodie", "piesa"), "BG": ()}
 
+
+
+def _frontend() -> Path:
+    """The Next.js app: frontend/ in the repo; FRONTEND_DIR overrides (e.g. a separate checkout)."""
+    return Path(os.environ.get("FRONTEND_DIR", config.BACKEND.parent / "frontend"))
 
 def market_of(title: str) -> str:
     """Market a video title most likely comes from, by its letters or a word only that language uses."""
@@ -181,8 +187,7 @@ def fetch_song(song_id: str, artist: str, title: str) -> dict:
 
 def default_ids() -> List[str]:
     """Songs that have clip captions in the frontend (the ones we make content for), else all gr- songs."""
-    import os
-    caps = Path(os.environ.get("CAPTIONS_DIR", config.BACKEND.parents[1] / "scratch-2026-12-12-52ef20" / "data" / "captions"))
+    caps = Path(os.environ.get("CAPTIONS_DIR", _frontend() / "data" / "captions"))
     ids = sorted(p.stem for p in caps.glob("gr-*.json")) if caps.exists() else []
     return ids or [s for s in config.load_songs()["song_id"] if s.startswith("gr-")]
 

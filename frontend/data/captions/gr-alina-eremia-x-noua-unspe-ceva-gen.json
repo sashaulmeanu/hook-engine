@@ -1,0 +1,28 @@
+{
+  "songId": "gr-alina-eremia-x-noua-unspe-ceva-gen",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Nu suntem împreună, dar nici separat",
+      "pov": "POV: nu știți ce sunteți unul pentru altul",
+      "beat": "Relaxează-te și mișcă"
+    },
+    "pl": {
+      "lyrics": "Nie jesteśmy razem, ale nie osobno",
+      "pov": "POV: nie wiecie, kim dla siebie jesteście",
+      "beat": "Wyluzuj i się ruszaj"
+    },
+    "tr": {
+      "lyrics": "Birlikte değiliz ama ayrı da değiliz",
+      "pov": "POV: birbiriniz için ne olduğunuzu bilmiyorsunuz",
+      "beat": "Rahatla ve hareket et"
+    },
+    "bg": {
+      "lyrics": "Не сме заедно, но не сме и поотделно",
+      "pov": "POV: не знаете какви сте един за друг",
+      "beat": "Отпусни се и се движи"
+    }
+  }
+}

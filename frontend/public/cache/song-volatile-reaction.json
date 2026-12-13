@@ -3,7 +3,9 @@
   "title": "Volatile Reaction",
   "artist": "Kevin MacLeod",
   "duration": 165.355,
-  "hit": null,
+  "hit": true,
+  "hitRank": 1,
+  "labelQuality": "spike ignored: peak pinned to the end",
   "peaks": [
     0.258,
     0.334,
@@ -1847,7 +1849,7 @@
     0.655,
     0.904,
     0.938,
-    1,
+    1.0,
     0.93,
     0.848,
     0.888,
@@ -2009,19 +2011,19 @@
   "heatmap": [
     {
       "t": 0.83,
-      "v": 0
+      "v": 0.0
     },
     {
       "t": 2.49,
-      "v": 0
+      "v": 0.0
     },
     {
       "t": 4.15,
-      "v": 0
+      "v": 0.0
     },
     {
       "t": 5.81,
-      "v": 0
+      "v": 0.0
     },
     {
       "t": 7.47,
@@ -2365,7 +2367,7 @@
     },
     {
       "t": 148.57,
-      "v": 1
+      "v": 1.0
     },
     {
       "t": 150.23,
@@ -2409,15 +2411,15 @@
     }
   ],
   "replayPeak": {
-    "start": 135,
-    "end": 150
+    "start": 30.5,
+    "end": 45.5
   },
   "candidates": [
     {
       "rank": 1,
       "start": 27.93,
       "end": 42.93,
-      "score": 1
+      "score": 1.0
     },
     {
       "rank": 2,
@@ -2842,5 +2844,6 @@
     157.803,
     158.198,
     158.592
-  ]
+  ],
+  "recognised": null
 }

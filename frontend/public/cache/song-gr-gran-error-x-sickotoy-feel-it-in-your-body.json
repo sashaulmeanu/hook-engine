@@ -4,6 +4,8 @@
   "artist": "Gran Error x Sickotoy",
   "duration": 149.049,
   "hit": null,
+  "hitRank": null,
+  "labelQuality": "estimate: no fan data",
   "peaks": [
     0.001,
     0.006,
@@ -921,7 +923,7 @@
     0.715,
     0.622,
     0.4,
-    1,
+    1.0,
     0.825,
     0.651,
     0.839,
@@ -2013,7 +2015,7 @@
       "rank": 1,
       "start": 53.8,
       "end": 68.8,
-      "score": 1
+      "score": 1.0
     },
     {
       "rank": 2,
@@ -2325,5 +2327,6 @@
     143.801,
     144.289,
     144.776
-  ]
+  ],
+  "recognised": null
 }

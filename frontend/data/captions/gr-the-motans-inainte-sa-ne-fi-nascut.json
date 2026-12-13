@@ -1,0 +1,28 @@
+{
+  "songId": "gr-the-motans-inainte-sa-ne-fi-nascut",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Parcă ne știm de o viață întreagă",
+      "pov": "POV: ai găsit pe cineva care te înțelege",
+      "beat": "Dansați strâns îmbrățișați"
+    },
+    "pl": {
+      "lyrics": "Jakbyśmy znali się całe życie",
+      "pov": "POV: znalazłaś kogoś, kto cię rozumie",
+      "beat": "Tańczcie mocno przytuleni"
+    },
+    "tr": {
+      "lyrics": "Sanki bir ömürdür tanışıyoruz",
+      "pov": "POV: seni anlayan birini buldun",
+      "beat": "Sarılarak dans edin"
+    },
+    "bg": {
+      "lyrics": "Сякаш се познаваме цял живот",
+      "pov": "POV: намери някой, който те разбира",
+      "beat": "Танцувайте прегърнати"
+    }
+  }
+}

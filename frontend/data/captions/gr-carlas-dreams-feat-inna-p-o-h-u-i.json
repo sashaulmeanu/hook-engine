@@ -1,0 +1,28 @@
+{
+  "songId": "gr-carlas-dreams-feat-inna-p-o-h-u-i",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Nu-mi pasă ce zice lumea, trăiesc acum",
+      "pov": "POV: ai decis să nu-ți mai pese de nimic",
+      "beat": "Sari fără griji"
+    },
+    "pl": {
+      "lyrics": "Nie obchodzi mnie, co mówią, żyję teraz",
+      "pov": "POV: postanowiłaś mieć wszystko gdzieś",
+      "beat": "Skacz bez zmartwień"
+    },
+    "tr": {
+      "lyrics": "Kim ne derse desin, şimdi yaşıyorum",
+      "pov": "POV: hiçbir şeyi umursamamaya karar verdin",
+      "beat": "Kaygısızca zıpla"
+    },
+    "bg": {
+      "lyrics": "Не ме интересува какво говорят, живея сега",
+      "pov": "POV: реши да не ти пука за нищо",
+      "beat": "Скачай без грижи"
+    }
+  }
+}

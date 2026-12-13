@@ -1,0 +1,28 @@
+{
+  "songId": "gr-gran-error-x-elvana-gjata-x-antonia-clap-clap",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Toată sala vibrează pe același ritm",
+      "pov": "POV: DJ-ul pune piesa ta preferată",
+      "beat": "Aplaudă pe ritm"
+    },
+    "pl": {
+      "lyrics": "Cała sala drga w tym samym rytmie",
+      "pov": "POV: DJ puszcza twój ulubiony kawałek",
+      "beat": "Oklaskuj w rytm"
+    },
+    "tr": {
+      "lyrics": "Bütün salon aynı ritimle titriyor",
+      "pov": "POV: DJ en sevdiğin şarkıyı çalıyor",
+      "beat": "Ritimle alkışla"
+    },
+    "bg": {
+      "lyrics": "Цялата зала трепти в един ритъм",
+      "pov": "POV: диджеят пуска любимата ти песен",
+      "beat": "Ръкопляскай в ритъм"
+    }
+  }
+}

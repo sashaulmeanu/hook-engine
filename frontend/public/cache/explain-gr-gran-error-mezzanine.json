@@ -1,0 +1,53 @@
+{
+  "songId": "gr-gran-error-mezzanine",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 30.6,
+      "end": 45.6,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 77% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 89% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 38.59,
+      "end": 53.59,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 3,
+      "start": 76.58,
+      "end": 91.58,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 95% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 95% of the song, easy to lip-sync."
+        },
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        }
+      ],
+      "summary": "One of the loudest parts + voice-forward"
+    }
+  ]
+}

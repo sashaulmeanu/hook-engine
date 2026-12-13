@@ -1,0 +1,28 @@
+{
+  "songId": "gr-carlas-dreams-acele",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Dragostea ta mă înțeapă fin, dar adânc",
+      "pov": "POV: te doare, dar tot nu pleci",
+      "beat": "Simte durerea pe ritm"
+    },
+    "pl": {
+      "lyrics": "Twoja miłość kłuje lekko, ale głęboko",
+      "pov": "POV: boli, a ty i tak nie odchodzisz",
+      "beat": "Poczuj ból w rytmie"
+    },
+    "tr": {
+      "lyrics": "Aşkın hafifçe ama derinden batıyor",
+      "pov": "POV: acıtıyor ama yine de gitmiyorsun",
+      "beat": "Acıyı ritimde hisset"
+    },
+    "bg": {
+      "lyrics": "Любовта ти боде леко, но дълбоко",
+      "pov": "POV: боли, но пак не си тръгваш",
+      "beat": "Почувствай болката в ритъма"
+    }
+  }
+}

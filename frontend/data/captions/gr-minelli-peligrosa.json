@@ -1,0 +1,28 @@
+{
+  "songId": "gr-minelli-peligrosa",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Știi că e foc, dar tot te apropii",
+      "pov": "POV: te-ai îndrăgostit de cine nu trebuia",
+      "beat": "Mișcă șoldurile"
+    },
+    "pl": {
+      "lyrics": "Wiesz, że to ogień, a i tak podchodzisz",
+      "pov": "POV: zakochałaś się w niewłaściwej osobie",
+      "beat": "Rusz biodrami"
+    },
+    "tr": {
+      "lyrics": "Ateş olduğunu biliyorsun ama yine yaklaşıyorsun",
+      "pov": "POV: yanlış kişiye âşık oldun",
+      "beat": "Kalçalarını salla"
+    },
+    "bg": {
+      "lyrics": "Знаеш, че е огън, но пак се приближаваш",
+      "pov": "POV: влюби се в грешния човек",
+      "beat": "Раздвижи бедрата"
+    }
+  }
+}

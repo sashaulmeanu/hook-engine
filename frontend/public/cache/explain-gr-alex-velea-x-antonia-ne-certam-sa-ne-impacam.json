@@ -1,0 +1,57 @@
+{
+  "songId": "gr-alex-velea-x-antonia-ne-certam-sa-ne-impacam",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 41.45,
+      "end": 56.45,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 85% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 93% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 85% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    },
+    {
+      "rank": 2,
+      "start": 31.88,
+      "end": 46.88,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 80% of the song."
+        },
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        }
+      ],
+      "summary": "One of the loudest parts + has the loudest bar"
+    },
+    {
+      "rank": 3,
+      "start": 77.48,
+      "end": 92.48,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 76% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 93% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    }
+  ]
+}

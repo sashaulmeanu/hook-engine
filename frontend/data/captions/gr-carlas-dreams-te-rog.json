@@ -1,0 +1,28 @@
+{
+  "songId": "gr-carlas-dreams-te-rog",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Mai stai o clipă, nu pleca acum",
+      "pov": "POV: îl vezi cum își ia geaca să plece",
+      "beat": "Lasă-te purtat de voce"
+    },
+    "pl": {
+      "lyrics": "Zostań jeszcze chwilę, nie odchodź",
+      "pov": "POV: patrzysz, jak bierze kurtkę, by wyjść",
+      "beat": "Daj się ponieść głosowi"
+    },
+    "tr": {
+      "lyrics": "Bir an daha kal, şimdi gitme",
+      "pov": "POV: ceketini alıp gitmesini izliyorsun",
+      "beat": "Sesin seni götürsün"
+    },
+    "bg": {
+      "lyrics": "Остани още миг, не си тръгвай сега",
+      "pov": "POV: гледаш как взима якето си да си ходи",
+      "beat": "Остави се на гласа"
+    }
+  }
+}

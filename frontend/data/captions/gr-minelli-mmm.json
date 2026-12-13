@@ -1,0 +1,28 @@
+{
+  "songId": "gr-minelli-mmm",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Privirea ta mă lasă fără cuvinte",
+      "pov": "POV: intră și uiți ce voiai să spui",
+      "beat": "Dansează lent, aproape"
+    },
+    "pl": {
+      "lyrics": "Twoje spojrzenie odbiera mi słowa",
+      "pov": "POV: wchodzi, a ty zapominasz słów",
+      "beat": "Tańcz wolno, blisko"
+    },
+    "tr": {
+      "lyrics": "Bakışın beni sözsüz bırakıyor",
+      "pov": "POV: içeri giriyor, söyleyeceğini unutuyorsun",
+      "beat": "Yavaşça, yakın dans et"
+    },
+    "bg": {
+      "lyrics": "Погледът ти ме оставя без думи",
+      "pov": "POV: влиза и забравяш какво щеше да кажеш",
+      "beat": "Танцувай бавно, отблизо"
+    }
+  }
+}

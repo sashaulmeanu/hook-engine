@@ -1,0 +1,28 @@
+{
+  "songId": "gr-alex-velea-x-antonia-ne-certam-sa-ne-impacam",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Ne strigăm, apoi ne sărutăm din nou",
+      "pov": "POV: v-ați supărat pentru a zecea oară azi",
+      "beat": "Cântați-o în doi"
+    },
+    "pl": {
+      "lyrics": "Krzyczymy, a potem znów się całujemy",
+      "pov": "POV: obraziliście się dziś dziesiąty raz",
+      "beat": "Zaśpiewajcie we dwoje"
+    },
+    "tr": {
+      "lyrics": "Bağırıyoruz, sonra yine öpüşüyoruz",
+      "pov": "POV: bugün onuncu kez birbirinize küstünüz",
+      "beat": "İkiniz birlikte söyleyin"
+    },
+    "bg": {
+      "lyrics": "Крещим си, после пак се целуваме",
+      "pov": "POV: сърдите се за десети път днес",
+      "beat": "Изпейте я двамата"
+    }
+  }
+}

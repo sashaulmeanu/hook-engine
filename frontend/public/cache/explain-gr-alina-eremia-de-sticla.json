@@ -1,0 +1,49 @@
+{
+  "songId": "gr-alina-eremia-de-sticla",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 35.27,
+      "end": 50.27,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 85% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 90% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 42.93,
+      "end": 57.93,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 71% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 96% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    },
+    {
+      "rank": 3,
+      "start": 53.13,
+      "end": 68.13,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 90% of the song."
+        }
+      ],
+      "summary": "One of the loudest parts"
+    }
+  ]
+}

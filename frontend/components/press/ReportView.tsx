@@ -21,6 +21,10 @@ import { MarketClips, MUTE_CLIPS, type ClipsState } from "@/components/press/Mar
 import { SourceBadge } from "@/components/SourceBadge";
 import { Empty, ErrorState, Loading } from "@/components/States";
 import { burstConfetti } from "@/components/Confetti";
+import { WhyHook } from "@/components/press/WhyHook";
+import { HookLyrics } from "@/components/press/HookLyrics";
+import { TakeHome } from "@/components/press/TakeHome";
+import { hitRankOf, humanPick, isHit, labelTag, spikeNote, top3Hit } from "@/lib/hit";
 
 type Mode = "song" | "report";
 
@@ -28,17 +32,18 @@ type Mode = "song" | "report";
 export function ReportView({ id, mode }: { id: string; mode: Mode }) {
   const song = useLoad(() => getSong(id), [id]);
   const [clips, setClips] = useState<ClipsState>({ status: "loading" });
+  const [clipsRev, setClipsRev] = useState(0);
 
   useEffect(() => {
     let alive = true;
-    setClips({ status: "loading" });
+    if (clipsRev === 0) setClips({ status: "loading" });
     getClipManifest(id)
       .then((manifest) => alive && setClips({ status: "ok", manifest }))
       .catch((e: unknown) => alive && setClips({ status: "error", error: e instanceof Error ? e.message : String(e) }));
     return () => {
       alive = false;
     };
-  }, [id]);
+  }, [id, clipsRev]);
 
   const title = song.status === "ok" ? song.value.data.title : null;
   useEffect(() => {
@@ -59,20 +64,32 @@ export function ReportView({ id, mode }: { id: string; mode: Mode }) {
     );
 
   const { data, source, sample, estimate } = song.value;
-  const clipSample = clips.status === "ok" && !!clips.manifest && clips.manifest.captionSource === "sample";
   return (
     <main>
-      <SourceBadge source={source} sample={sample || clipSample} estimate={estimate} />
+      {/* SAMPLE DATA = the song data itself; sample captions are flagged next to the clips (MarketClips). */}
+      <SourceBadge source={source} sample={sample} estimate={estimate} />
       {data.candidates.length === 0 ? (
         <Empty message="No prediction for this song yet" />
       ) : (
-        <Report key={data.id} song={data} estimate={!!estimate} mode={mode} clips={clips} />
+        <Report key={data.id} song={data} estimate={!!estimate} mode={mode} clips={clips} onClipsMade={() => setClipsRev((n) => n + 1)} />
       )}
     </main>
   );
 }
 
-function Report({ song, estimate, mode, clips }: { song: SongDetail; estimate: boolean; mode: Mode; clips: ClipsState }) {
+function Report({
+  song,
+  estimate,
+  mode,
+  clips,
+  onClipsMade,
+}: {
+  song: SongDetail;
+  estimate: boolean;
+  mode: Mode;
+  clips: ClipsState;
+  onClipsMade: () => void;
+}) {
   const player = useWindowPlayer(song.id);
   const cat = useCatalogue();
   const catalogue: Catalogue | null = cat.status === "ok" ? cat.value : null;
@@ -86,8 +103,9 @@ function Report({ song, estimate, mode, clips }: { song: SongDetail; estimate: b
     const w: Record<string, TimeWindow> = {};
     cands.forEach((c) => (w[`c${c.rank}`] = c));
     if (fp) w.replay = fp;
+    w.human = humanPick(song);
     return w;
-  }, [cands, fp]);
+  }, [cands, fp, song]);
 
   const toggle = (w: TimeWindow, key: string) => {
     if (player.activeKey === key) return player.stop();
@@ -100,12 +118,27 @@ function Report({ song, estimate, mode, clips }: { song: SongDetail; estimate: b
     if (player.error) toast(`Audio unavailable: ${player.error}`);
   }, [player.error]);
 
+  // Arrived from /try with a fingerprint match: say which catalogue song the upload was.
+  const [recognisedScore, setRecognisedScore] = useState<string | null>(null);
+  const [videoUploaded, setVideoUploaded] = useState(false);
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search);
+    setRecognisedScore(q.get("recognised"));
+    setVideoUploaded(q.get("video") === "1");
+  }, [song.id]);
+
+  // Arrived from /try: say how long the live analysis took.
+  useEffect(() => {
+    const secs = new URLSearchParams(window.location.search).get("analysed");
+    if (secs) toast(`Analysed live in ${secs} s, from the audio alone`);
+  }, [song.id]);
+
   // A HIT report opens with a small celebration (once per song).
   useEffect(() => {
-    if (mode !== "report" || song.hit !== true) return;
+    if (mode !== "report" || top3Hit(song) !== true) return;
     const t = window.setTimeout(() => burstConfetti({ x: 0.78, y: 0.42, count: 110 }), 900);
     return () => window.clearTimeout(t);
-  }, [mode, song.id, song.hit]);
+  }, [mode, song.id, song.hit, song.hitRank]);
 
   // Keyboard, registered once.
   // song:   Space = #1, 1/2/3 = candidates, R = replay peak, Esc = stop.
@@ -127,6 +160,8 @@ function Report({ song, estimate, mode, clips }: { song: SongDetail; estimate: b
           if (w) toggle(w, `c${e.key}`);
         } else if ((e.key === "r" || e.key === "R") && wins.replay) {
           toggle(wins.replay, "replay");
+        } else if ((e.key === "h" || e.key === "H") && wins.human) {
+          toggle(wins.human, "human");
         } else if (e.key === "Escape") {
           stop();
         }
@@ -152,13 +187,25 @@ function Report({ song, estimate, mode, clips }: { song: SongDetail; estimate: b
     if (estimate) s.add(song.id); // local-estimate hooks = an imported track
     return s;
   }, [catalogue, estimate, song.id]);
-  const v = verdict(song, imported);
+  const v = verdict(song, imported, catalogue?.bt?.top3 ?? null);
   const dist = fp ? Math.abs(c1.start - fp.start) : null;
   const credit = creditFor(song.artist, song.id);
   const enc = encodeURIComponent(song.id);
 
+  // Songs graded outside the 144-song test set say how much to trust the grade; they never count in the headline.
+  const q = song.labelQuality ?? null;
+  const tag = labelTag(q);
+  const labelNote =
+    tag === "abnormal spike ignored"
+      ? spikeNote(q!)
+      : tag === "outside the test"
+        ? `Outside the test set${/second upload/.test(q!) ? ", labelled from a second upload" : ""}: graded by the final model, which never trained on it. Not counted in the headline numbers.`
+        : null;
+
   let verdictText: React.ReactNode;
-  if (v.k === "est") verdictText = "Local estimate. This track was imported without fan data, so there’s nothing to mark it against yet.";
+  if (song.labelQuality?.startsWith("estimate")) verdictText = v.d + " Not counted in any number.";
+  else if (v.k === "est") verdictText = "Local estimate. This track was imported without fan data, so there’s nothing to mark it against yet.";
+  else if ((dist == null || !fp) && labelNote) verdictText = labelNote;
   else if (dist == null || !fp) verdictText = "No “most replayed” data for this song, so this pick is ungraded.";
   else if (v.k === "none")
     verdictText = (
@@ -166,22 +213,52 @@ function Report({ song, estimate, mode, clips }: { song: SongDetail; estimate: b
         <b>{Math.round(dist)}&nbsp;s</b> from where fans hit replay ({fmtTime(fp.start)}–{fmtTime(fp.end)}). Outside the scored test set.
       </>
     );
-  else
-    verdictText = (
+  else {
+    // HIT means one of the 3 proposals is inside the margin: name it when it isn't #1.
+    const r = hitRankOf(song);
+    const cr = r && r > 1 ? cands.find((c) => c.rank === r) : undefined;
+    verdictText = cr ? (
+      <>
+        Proposal <b>#{r}</b> lands <b>{Math.round(Math.abs(cr.start - fp.start))}&nbsp;s</b> from where fans hit replay ({fmtTime(fp.start)}–{fmtTime(fp.end)}); #1
+        is {Math.round(dist)}&nbsp;s away.
+        {labelNote && <> {labelNote}</>}
+      </>
+    ) : (
       <>
         <b>{Math.round(dist)}&nbsp;s</b> between our pick and where fans hit replay ({fmtTime(fp.start)}–{fmtTime(fp.end)}).
+        {v.k === "miss" && " None of the 3 proposals is inside the margin."}
+        {labelNote && <> {labelNote}</>}
       </>
     );
+  }
 
   const idx = catalogue ? catalogue.songs.findIndex((x) => x.id === song.id) : -1;
   const prev = idx > 0 ? catalogue!.songs[idx - 1] : undefined;
   const next = idx >= 0 ? catalogue!.songs[idx + 1] : undefined;
   const bt = catalogue?.bt ?? null;
   const active = player.activeKey ? wins[player.activeKey] ?? null : null;
+  // The panels follow what is playing: a candidate → its reasons and words; the fans' peak → its words.
+  const activeRank = player.activeKey && /^c[123]$/.test(player.activeKey) ? Number(player.activeKey.slice(1)) : 1;
+  const lyricWin =
+    player.activeKey === "replay" && fp
+      ? { win: fp, label: "the fans’ peak" }
+      : player.activeKey === "human"
+        ? { win: wins.human!, label: "the usual pick" }
+        : { win: cands.find((c) => c.rank === activeRank) ?? c1, label: `pick #${activeRank}` };
   const icon = (key: string) => (player.activeKey === key && player.loading ? <span aria-hidden>…</span> : null);
 
   return (
     <article className="wrap report">
+      {recognisedScore && (
+        <p className="recognised-line" role="status">
+          Recunoscut din fișierul încărcat · potrivire {recognisedScore}
+        </p>
+      )}
+      {videoUploaded && (
+        <p className="recognised-line" role="status">
+          Videoclip primit · clipurile se fac din el
+        </p>
+      )}
       <div className="crumbs">
         <Link className="link" href="/">
           ← Catalogue
@@ -262,7 +339,19 @@ function Report({ song, estimate, mode, clips }: { song: SongDetail; estimate: b
                 {icon("replay")}
               </Button>
             )}
+            <Button
+              className="human"
+              pressed={player.activeKey === "human"}
+              aria-busy={player.activeKey === "human" && player.loading}
+              onClick={() => toggle(wins.human!, "human")}
+              title="What most labels post today: the first chorus, around 0:40"
+            >
+              The usual pick <span className="t">{fmtTime(wins.human!.start)}</span>
+              {mode === "song" && <kbd>H</kbd>}
+              {icon("human")}
+            </Button>
           </div>
+          <HumanVsEngine song={song} pick={c1} human={wins.human!} />
           <p className="scoreline">
             {estimate ? "Local estimate score" : "Engine confidence"} · {cands.map((c) => `#${c.rank} ${Math.round(c.score * 100)}`).join(" · ")}
           </p>
@@ -274,11 +363,18 @@ function Report({ song, estimate, mode, clips }: { song: SongDetail; estimate: b
         </div>
       </div>
 
+      <div className="why-row">
+        <WhyHook songId={song.id} rank={activeRank} />
+        <HookLyrics songId={song.id} win={lyricWin.win} label={lyricWin.label} title={song.title} />
+      </div>
+
       <ProofSheet song={song} title={song.title} playhead={player.playhead} onPlay={(w, key) => toggle(w, key)} />
 
-      <MarketClips songId={song.id} clips={clips} market={market} onMarket={setMarket} exportRef={exportRef} onPlayClip={player.stop} />
+      <MarketClips songId={song.id} clips={clips} market={market} onMarket={setMarket} exportRef={exportRef} onPlayClip={player.stop} onClipsMade={onClipsMade} proposals={song.candidates} defaultRank={hitRankOf(song) ?? 1} />
 
       <FanVideos songId={song.id} />
+
+      {mode === "report" && <TakeHome path={`/report/${enc}`} />}
 
       <nav className="next-track" aria-label="More songs">
         {prev ? (
@@ -344,5 +440,37 @@ function FanVideos({ songId }: { songId: string }) {
         </p>
       )}
     </section>
+  );
+}
+
+/** "The usual pick (first chorus, ~0:40) vs ours", graded with the backtest's hit rule when fan data exists. */
+function HumanVsEngine({ song, pick, human }: { song: SongDetail; pick: TimeWindow; human: TimeWindow }) {
+  const fp = song.replayPeak;
+  if (!fp) return null;
+  const same = Math.abs(human.start - pick.start) < 1;
+  // The engine's row is graded on its 3 proposals (same verdict as the stamp); the usual pick is one window.
+  const row = (label: string, w: TimeWindow, verdict?: boolean | null, rank?: number | null) => {
+    const hit = verdict ?? isHit(w, fp, song.duration);
+    return (
+      <li>
+        <span>{label}</span>
+        <span className="t">{fmtTime(w.start)}</span>
+        <span className="t">{Math.round(Math.abs(w.start - fp.start))} s from the fans</span>
+        <b className={hit ? "ok" : "no"}>{hit ? (rank ? `would have hit · HIT #${rank}` : "would have hit") : "would have missed"}</b>
+      </li>
+    );
+  };
+  const r = hitRankOf(song);
+  const engineWin = (r ? song.candidates.find((c) => c.rank === r) : undefined) ?? pick;
+  return (
+    <div className="hve">
+      <p className="eyebrow">
+        Alegerea obișnuită vs Hook Engine (3 propuneri){same ? " · here #1 is the usual pick" : ""}
+      </p>
+      <ul>
+        {row("The usual pick (~0:40) · 1 pick", human)}
+        {row("Hook Engine (3 propuneri)", engineWin, top3Hit(song), r)}
+      </ul>
+    </div>
   );
 }

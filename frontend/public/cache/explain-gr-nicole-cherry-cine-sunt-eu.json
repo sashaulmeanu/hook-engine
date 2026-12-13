@@ -1,0 +1,49 @@
+{
+  "songId": "gr-nicole-cherry-cine-sunt-eu",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 43.79,
+      "end": 58.79,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 77% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 91% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 36.13,
+      "end": 51.13,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 70% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    },
+    {
+      "rank": 3,
+      "start": 51.48,
+      "end": 66.48,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 92% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "First time the hook arrives + voice-forward"
+    }
+  ]
+}

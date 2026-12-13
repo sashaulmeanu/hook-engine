@@ -1,0 +1,49 @@
+{
+  "songId": "gr-ursaru-los-diamantes",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 60.07,
+      "end": 75.07,
+      "reasons": [
+        {
+          "key": "lift",
+          "text": "The energy jumps 70% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "Energy jumps in"
+    },
+    {
+      "rank": 2,
+      "start": 80.09,
+      "end": 95.09,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    },
+    {
+      "rank": 3,
+      "start": 105.23,
+      "end": 120.23,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 48% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "First time the hook arrives + starts on a section change"
+    }
+  ]
+}

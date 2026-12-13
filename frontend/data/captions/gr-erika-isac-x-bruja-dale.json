@@ -1,0 +1,28 @@
+{
+  "songId": "gr-erika-isac-x-bruja-dale",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Ritm latino și nopți fără sfârșit",
+      "pov": "POV: vacanță cu fetele la mare",
+      "beat": "Mișcă din șolduri"
+    },
+    "pl": {
+      "lyrics": "Latynoski rytm i noce bez końca",
+      "pov": "POV: wakacje z dziewczynami nad morzem",
+      "beat": "Rusz biodrami"
+    },
+    "tr": {
+      "lyrics": "Latin ritmi ve bitmeyen geceler",
+      "pov": "POV: kızlarla deniz tatili",
+      "beat": "Kalçalarını salla"
+    },
+    "bg": {
+      "lyrics": "Латино ритъм и безкрайни нощи",
+      "pov": "POV: ваканция с момичетата на морето",
+      "beat": "Раздвижи бедрата"
+    }
+  }
+}

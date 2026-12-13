@@ -1,0 +1,49 @@
+{
+  "songId": "gr-carlas-dreams-imperfect",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 52.55,
+      "end": 67.55,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 78% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    },
+    {
+      "rank": 2,
+      "start": 76.67,
+      "end": 91.67,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 3,
+      "start": 39.22,
+      "end": 54.22,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 77% of the song, easy to lip-sync."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 98% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "Voice-forward + starts on a section change"
+    }
+  ]
+}

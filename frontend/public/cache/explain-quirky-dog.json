@@ -1,0 +1,49 @@
+{
+  "songId": "quirky-dog",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 47.67,
+      "end": 62.67,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    },
+    {
+      "rank": 2,
+      "start": 19.32,
+      "end": 34.32,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 86% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 83% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "First time the hook arrives + one of the loudest parts"
+    },
+    {
+      "rank": 3,
+      "start": 39.68,
+      "end": 54.68,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    }
+  ]
+}

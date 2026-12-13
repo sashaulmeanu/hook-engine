@@ -1,6 +1,8 @@
 "use client";
 
 import Link from "next/link";
+import { getClipManifest } from "@/lib/clips";
+import { hitRankOf, top3Hit } from "@/lib/hit";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { audioKey, getSongs } from "@/lib/api";
@@ -17,7 +19,7 @@ type Check = { state: "idle" | "run" | "ok" | "slow" | "fail"; ms?: number; deta
 export default function DemoPage() {
   const songs = useLoad(getSongs, []);
   return (
-    <main className="mx-auto flex h-screen max-w-[1800px] flex-col overflow-hidden px-16 pb-10 pt-8">
+    <main className="mx-auto flex h-[calc(100vh-4rem)] max-w-[1800px] flex-col overflow-hidden px-16 pb-8 pt-6">
       <Link href="/" className="text-body text-muted hover:text-white">
         ← All songs
       </Link>
@@ -48,7 +50,7 @@ function DemoSetup({ songs }: { songs: Song[] }) {
       .then((r): Promise<{ song?: string }> | { song?: string } => (r.ok ? r.json() : {}))
       .catch((): { song?: string } => ({}))
       // Functional update: a chip clicked while this was loading wins.
-      .then((j) => setSong((cur) => cur ?? listed(readDemo()?.song) ?? listed(j.song) ?? songs.find((s) => s.hit === true)?.id ?? songs[0]!.id));
+      .then((j) => setSong((cur) => cur ?? listed(readDemo()?.song) ?? listed(j.song) ?? songs.find((s) => top3Hit(s) === true)?.id ?? songs[0]!.id));
   }, [song, songs]);
 
   useEffect(() => {
@@ -59,6 +61,7 @@ function DemoSetup({ songs }: { songs: Song[] }) {
   }, []);
 
   const steps = useMemo(() => (song ? demoSteps(song) : []), [song]);
+
 
   // Each run gets an id; results of an older run (other song, or R pressed again) are dropped.
   const runId = useRef(0);
@@ -127,7 +130,8 @@ function DemoSetup({ songs }: { songs: Song[] }) {
 
       <section className="rise mt-6" style={{ "--d": "80ms" } as React.CSSProperties}>
         <p className="text-body font-semibold text-muted">Song for the run</p>
-        <div className="mt-3 flex flex-wrap gap-3">
+        {/* Every song as a chip, as before; the box scrolls so the 6 step cards always stay on screen. */}
+        <div className="mt-3 flex max-h-[148px] flex-wrap items-center gap-3 overflow-y-auto pr-2">
           {songs.map((s) => {
             const on = s.id === song;
             return (
@@ -137,15 +141,15 @@ function DemoSetup({ songs }: { songs: Song[] }) {
                 className={`rounded-full px-6 py-2 text-lead font-semibold transition-colors ${on ? "bg-hook text-black" : "bg-black text-white/80 ring-1 ring-line hover:ring-white/30"}`}
               >
                 {s.title}
-                {s.hit === true && <span className={`ml-3 text-body ${on ? "text-black/80" : "text-hook"}`}>HIT</span>}
-                {s.hit === false && <span className={`ml-3 text-body ${on ? "text-black/80" : "text-white/60"}`}>MISS</span>}
+                {top3Hit(s) === true && <span className={`ml-3 text-body ${on ? "text-black/80" : "text-hook"}`}>HIT #{hitRankOf(s)}</span>}
+                {top3Hit(s) === false && <span className={`ml-3 text-body ${on ? "text-black/80" : "text-white/60"}`}>MISS</span>}
               </button>
             );
           })}
         </div>
       </section>
 
-      <ol className="mt-6 grid min-h-0 flex-1 grid-cols-5 gap-5">
+      <ol className="mt-6 grid min-h-0 flex-1 grid-cols-6 gap-4">
         {steps.map((st, k) => (
           <StepCard key={st.n} step={st} check={checks[k] ?? { state: "idle" }} index={k} />
         ))}
@@ -167,7 +171,7 @@ function DemoSetup({ songs }: { songs: Song[] }) {
           {!done && <p className="text-lead text-muted">Checking every step…</p>}
           {done && allOk && (
             <p className="text-lead font-bold">
-              <span className="text-emerald-600">✓ All 5 steps load from this laptop</span>{" "}
+              <span className="text-emerald-600">✓ All {steps.length} steps load from this laptop</span>{" "}
               <span className="text-muted">· slowest {slowest} ms · safe with Wi-Fi off</span>
             </p>
           )}
@@ -178,7 +182,7 @@ function DemoSetup({ songs }: { songs: Song[] }) {
             </p>
           )}
           {voteLan === false && (
-            <p className="mt-1 text-body text-hook">No network for phones: start a hotspot (or set NEXT_PUBLIC_VOTE_URL) before step 3.</p>
+            <p className="mt-1 text-body text-hook">No network for phones: start a hotspot (or set NEXT_PUBLIC_VOTE_URL) before step 4 (the vote).</p>
           )}
         </div>
       </footer>
@@ -194,9 +198,9 @@ function StepCard({ step, check, index }: { step: DemoStep; check: Check; index:
         ? "ring-hook"
         : "ring-line";
   return (
-    <li className={`pop glass flex flex-col rounded-3xl p-7 ring-2 ${tone}`} style={{ "--d": `${160 + index * 80}ms` } as React.CSSProperties}>
+    <li className={`pop glass flex min-w-0 flex-col rounded-3xl p-6 ring-2 ${tone}`} style={{ "--d": `${160 + index * 80}ms` } as React.CSSProperties}>
       <span className="grid h-16 w-16 place-items-center rounded-2xl bg-hook/10 font-display text-[32px] font-extrabold text-hook">{step.n}</span>
-      <h2 className="mt-6 font-display text-[30px] font-extrabold leading-tight">{step.title}</h2>
+      <h2 className="mt-6 font-display text-[28px] font-extrabold leading-tight">{step.title}</h2>
       <p className="mt-3 text-body leading-snug text-white/60">{step.say}</p>
       <div className="mt-auto border-t border-white/10 pt-5 text-lead font-bold tabular-nums">
         {check.state === "idle" && <span className="text-muted">—</span>}
@@ -225,15 +229,17 @@ async function stepUrls(songId: string): Promise<string[][]> {
   const [detail, index, manifest] = await Promise.all([
     get<{ candidates: { rank: number; start: number; end: number }[] }>(`/cache/song-${songId}.json`),
     get<Record<string, string>>("/cache/audio/index.json"),
-    get<{ clips: { file: string; poster: string }[] }>(`/clips/${id}/manifest.json`),
+    // Same loader the pages use: clip files are served through /api/clips/file/… (lib/clips.ts).
+    getClipManifest(songId).catch(() => null),
   ]);
   const top = detail?.candidates.find((c) => c.rank === 1);
   const audioFile = top && index ? index[audioKey(songId, top.start, top.end)] : undefined;
   const audio = audioFile ? [`/cache/audio/${audioFile}`] : [`/missing-audio-for-${id}`];
-  const clipFiles = manifest ? manifest.clips.flatMap((c) => [c.poster, c.file]) : [`/clips/${id}/manifest.json`];
+  const clipFiles = manifest ? manifest.clips.flatMap((c) => [c.poster, c.file]) : [`/api/clips/file/${id}/manifest.json`];
   return [
     [`/song/${id}`, `/cache/song-${songId}.json`, ...audio],
     ["/backtest", "/cache/backtest.json", "/cache/songs.json"],
+    ["/impact", "/cache/backtest.json", "/cache/baselines.json"],
     [`/vote/present?song=${id}`, `/cache/song-${songId}.json`, "/api/vote/join"],
     [`/clips?song=${id}`, "/clips/index.json", ...clipFiles],
     [`/report/${id}`, ...clipFiles.slice(0, 6)],

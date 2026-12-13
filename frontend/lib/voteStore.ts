@@ -8,6 +8,8 @@ const OPTION_INDEX: Record<Option, number> = { A: 0, B: 1, C: 2 };
  */
 
 type Store = {
+  /** Changes on every server start: rounds restart at 1, so the scoreboard keys on boot + round. */
+  boot: string;
   round: number;
   songId: string | null;
   revealed: boolean;
@@ -18,6 +20,7 @@ type Store = {
 
 const g = globalThis as unknown as { __hookVote?: Store };
 const store: Store = (g.__hookVote ??= {
+  boot: Date.now().toString(36),
   round: 1,
   songId: null,
   revealed: false,
@@ -30,6 +33,7 @@ export function snapshot(voterId?: string | null): VoteState {
   const counts = { A: 0, B: 0, C: 0 };
   for (const v of store.votes.values()) counts[v]++;
   return {
+    boot: store.boot,
     round: store.round,
     songId: store.songId,
     revealed: store.revealed,

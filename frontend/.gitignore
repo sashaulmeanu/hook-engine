@@ -22,3 +22,6 @@ public/cache/audio/dharia-*
 # Post packages contain Global Records audio: never committed
 exports/
 .next-check
+
+# rendered previews of Global Records clips contain the song audio: never committed
+preview/*.mp4

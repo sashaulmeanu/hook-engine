@@ -1,0 +1,49 @@
+{
+  "songId": "gr-ursaru-x-gya-ciumi-ciumi",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 43.58,
+      "end": 58.58,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 92% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 91% of the song, easy to lip-sync."
+        },
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        }
+      ],
+      "summary": "One of the loudest parts + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 31.58,
+      "end": 46.58,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 3,
+      "start": 66.08,
+      "end": 81.08,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    }
+  ]
+}

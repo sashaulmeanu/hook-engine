@@ -1,0 +1,28 @@
+{
+  "songId": "gr-nicole-cherry-cine-sunt-eu",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Mă regăsesc, bucată cu bucată",
+      "pov": "POV: nu te mai schimbi pentru nimeni",
+      "beat": "Cântă tare, din suflet"
+    },
+    "pl": {
+      "lyrics": "Odnajduję siebie, kawałek po kawałku",
+      "pov": "POV: już dla nikogo się nie zmieniasz",
+      "beat": "Śpiewaj głośno, z duszy"
+    },
+    "tr": {
+      "lyrics": "Kendimi parça parça yeniden buluyorum",
+      "pov": "POV: artık kimse için değişmiyorsun",
+      "beat": "Yüksek sesle, içten söyle"
+    },
+    "bg": {
+      "lyrics": "Намирам себе си, парче по парче",
+      "pov": "POV: вече не се променяш заради никого",
+      "beat": "Пей силно, от душа"
+    }
+  }
+}

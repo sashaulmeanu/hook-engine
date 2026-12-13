@@ -1,0 +1,57 @@
+{
+  "songId": "gr-dj-project-feat-andia-retrograd",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 45.51,
+      "end": 60.51,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 98% of the song, easy to lip-sync."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 44% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "First time the hook arrives + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 54.66,
+      "end": 69.66,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 88% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    },
+    {
+      "rank": 3,
+      "start": 36.11,
+      "end": 51.11,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 79% of the song, easy to lip-sync."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 43% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "Voice-forward + starts on a section change"
+    }
+  ]
+}

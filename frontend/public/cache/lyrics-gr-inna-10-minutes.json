@@ -1,0 +1,254 @@
+{
+ "songId": "gr-inna-10-minutes",
+ "source": "automatic transcript (Whisper)",
+ "model": "faster-whisper small",
+ "language": "en",
+ "generatedAt": "2026-12-13T01:12:58+00:00",
+ "lines": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "You"
+  },
+  {
+   "start": 30.0,
+   "end": 34.0,
+   "text": "Somebody stop me when I dance, I'm losing control"
+  },
+  {
+   "start": 34.0,
+   "end": 37.0,
+   "text": "You see me, y'all, this is every y'all"
+  },
+  {
+   "start": 37.0,
+   "end": 41.0,
+   "text": "I wanna hit myself one time on the radio"
+  },
+  {
+   "start": 41.0,
+   "end": 45.0,
+   "text": "Rock your body, come everybody"
+  },
+  {
+   "start": 45.0,
+   "end": 49.0,
+   "text": "Somebody stop me when I dance, I'm losing control"
+  },
+  {
+   "start": 49.0,
+   "end": 52.0,
+   "text": "You see me, y'all, this is every y'all"
+  },
+  {
+   "start": 52.0,
+   "end": 55.0,
+   "text": "I wanna hit myself one time on the radio"
+  },
+  {
+   "start": 55.0,
+   "end": 58.0,
+   "text": "I'm gonna do this step by step"
+  },
+  {
+   "start": 58.0,
+   "end": 62.32,
+   "text": "Do it anyway, got to feel your lovin'"
+  },
+  {
+   "start": 62.32,
+   "end": 66.88,
+   "text": "I'm gonna break even the law of the gravity"
+  },
+  {
+   "start": 66.88,
+   "end": 69.84,
+   "text": "To see you in the morning"
+  },
+  {
+   "start": 69.84,
+   "end": 73.2,
+   "text": "Let me see your body"
+  },
+  {
+   "start": 73.2,
+   "end": 76.88,
+   "text": "Move on the floor like ten minutes ago"
+  },
+  {
+   "start": 76.88,
+   "end": 80.56,
+   "text": "Oh, shake, shake, shake your body"
+  },
+  {
+   "start": 80.56,
+   "end": 84.56,
+   "text": "Move on the floor like ten minutes ago"
+  },
+  {
+   "start": 84.56,
+   "end": 86.56,
+   "text": "Waiting in every place"
+  },
+  {
+   "start": 86.56,
+   "end": 88.56,
+   "text": "Cause you're my lucky face"
+  },
+  {
+   "start": 88.56,
+   "end": 90.56,
+   "text": "Digital of the face"
+  },
+  {
+   "start": 90.56,
+   "end": 92.56,
+   "text": "Oh yeah"
+  },
+  {
+   "start": 92.56,
+   "end": 94.56,
+   "text": "Bringing every place"
+  },
+  {
+   "start": 94.56,
+   "end": 96.56,
+   "text": "Cause you're my lucky face"
+  },
+  {
+   "start": 96.56,
+   "end": 98.56,
+   "text": "Everybody do it on the floor"
+  },
+  {
+   "start": 98.56,
+   "end": 113.8,
+   "text": "Whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa..."
+  },
+  {
+   "start": 113.8,
+   "end": 121.36,
+   "text": "I'm gonna do this step by step, do it anyway, got to feel your loving"
+  },
+  {
+   "start": 121.36,
+   "end": 129.36,
+   "text": "I'm gonna break even the law of the gravity to see you in the morning"
+  },
+  {
+   "start": 129.36,
+   "end": 136.36,
+   "text": "Let me see your body, hold the floor like ten minutes ago"
+  },
+  {
+   "start": 136.36,
+   "end": 143.36,
+   "text": "Shake, shake, shake your body, hold the floor like ten minutes ago"
+  },
+  {
+   "start": 143.36,
+   "end": 147.36,
+   "text": "Waiting in every place, cause you're my lucky face"
+  },
+  {
+   "start": 147.36,
+   "end": 149.36,
+   "text": "Did you turn off the face?"
+  },
+  {
+   "start": 149.36,
+   "end": 151.36,
+   "text": "Oh, yeah"
+  },
+  {
+   "start": 151.36,
+   "end": 153.36,
+   "text": "Waiting in every place"
+  },
+  {
+   "start": 153.36,
+   "end": 155.36,
+   "text": "Cause you're my lucky face"
+  },
+  {
+   "start": 155.36,
+   "end": 157.36,
+   "text": "Everybody do it on the floor"
+  },
+  {
+   "start": 159.36,
+   "end": 161.36,
+   "text": "Rock your body"
+  },
+  {
+   "start": 161.36,
+   "end": 163.36,
+   "text": "Come on everybody"
+  },
+  {
+   "start": 163.36,
+   "end": 165.36,
+   "text": "Somebody stop me when I dance"
+  },
+  {
+   "start": 165.36,
+   "end": 167.36,
+   "text": "I'm losing control"
+  },
+  {
+   "start": 167.36,
+   "end": 169.36,
+   "text": "You see me y'all"
+  },
+  {
+   "start": 169.36,
+   "end": 171.36,
+   "text": "This is stereo"
+  },
+  {
+   "start": 171.36,
+   "end": 173.36,
+   "text": "I wanna hear my soul one time on the radio"
+  },
+  {
+   "start": 173.36,
+   "end": 175.36,
+   "text": "Let me see"
+  },
+  {
+   "start": 175.36,
+   "end": 181.36,
+   "text": "Your body will move on the floor like 10 minutes ago"
+  },
+  {
+   "start": 181.36,
+   "end": 188.36,
+   "text": "Shake, shake, shake, your body will move on the floor like 10 minutes ago"
+  },
+  {
+   "start": 188.36,
+   "end": 192.36,
+   "text": "Waiting in every place, cause you're my lucky face"
+  },
+  {
+   "start": 192.36,
+   "end": 195.36,
+   "text": "Did you turn up the pace, oh yeah"
+  },
+  {
+   "start": 195.36,
+   "end": 200.36,
+   "text": "Waiting in every place, cause you're my lucky face"
+  },
+  {
+   "start": 200.36,
+   "end": 202.36,
+   "text": "Everybody do it on the floor"
+  },
+  {
+   "start": 203.36,
+   "end": 204.36,
+   "text": "Yeah"
+  }
+ ]
+}

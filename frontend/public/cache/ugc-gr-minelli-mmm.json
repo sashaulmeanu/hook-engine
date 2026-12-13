@@ -1,0 +1,36 @@
+{
+  "songId": "gr-minelli-mmm",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:52:34Z",
+  "items": [
+    {
+      "videoId": "nlAF_48Hem0",
+      "title": "🌼✨ Minelli / mmm #mix #arrangement #musicedits #videoedits #dance #hiphop",
+      "channel": "Gülşen ALTAY",
+      "views": 1319,
+      "duration": 68,
+      "url": "https://www.youtube.com/watch?v=nlAF_48Hem0"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "dance",
+        "views": 1319
+      },
+      {
+        "format": "lip-sync / edit",
+        "views": 1319
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": [
+      "#mix",
+      "#arrangement",
+      "#musicedits",
+      "#videoedits",
+      "#dance",
+      "#hiphop"
+    ]
+  }
+}

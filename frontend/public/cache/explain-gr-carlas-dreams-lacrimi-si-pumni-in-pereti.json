@@ -1,0 +1,45 @@
+{
+  "songId": "gr-carlas-dreams-lacrimi-si-pumni-in-pereti",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 58.7,
+      "end": 73.7,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 75% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    },
+    {
+      "rank": 2,
+      "start": 68.03,
+      "end": 83.03,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 97% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 89% of the song."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    },
+    {
+      "rank": 3,
+      "start": 49.41,
+      "end": 64.41,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 92% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Voice-forward"
+    }
+  ]
+}

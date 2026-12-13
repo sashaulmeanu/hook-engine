@@ -1,0 +1,49 @@
+{
+  "songId": "marty-gots-a-plan",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 67.78,
+      "end": 82.78,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 72% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 92% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 78% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    },
+    {
+      "rank": 2,
+      "start": 57.49,
+      "end": 72.49,
+      "reasons": [
+        {
+          "key": "lift",
+          "text": "The energy jumps 36% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "Energy jumps in"
+    },
+    {
+      "rank": 3,
+      "start": 39.06,
+      "end": 54.06,
+      "reasons": [
+        {
+          "key": "lift",
+          "text": "The energy jumps 54% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "Energy jumps in"
+    }
+  ]
+}

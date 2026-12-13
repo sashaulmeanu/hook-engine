@@ -1,0 +1,28 @@
+{
+  "songId": "gr-olivia-addams-dor",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Te caut în fiecare colț al orașului",
+      "pov": "POV: e departe și numeri zilele",
+      "beat": "Ascult-o la apus"
+    },
+    "pl": {
+      "lyrics": "Szukam cię w każdym zakątku miasta",
+      "pov": "POV: jest daleko, a ty liczysz dni",
+      "beat": "Posłuchaj o zachodzie"
+    },
+    "tr": {
+      "lyrics": "Seni şehrin her köşesinde arıyorum",
+      "pov": "POV: o uzakta ve sen günleri sayıyorsun",
+      "beat": "Gün batımında dinle"
+    },
+    "bg": {
+      "lyrics": "Търся те във всеки ъгъл на града",
+      "pov": "POV: далеч е и броиш дните",
+      "beat": "Слушай я по залез"
+    }
+  }
+}

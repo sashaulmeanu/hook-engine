@@ -1,0 +1,28 @@
+{
+  "songId": "gr-ami-sa-danseze-fetele",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Toată seara e a noastră, fără griji",
+      "pov": "POV: tu și gașca ați preluat ringul",
+      "beat": "Toate pe ring acum"
+    },
+    "pl": {
+      "lyrics": "Cały wieczór należy do nas, bez trosk",
+      "pov": "POV: ty i ekipa przejęłyście parkiet",
+      "beat": "Wszystkie na parkiet"
+    },
+    "tr": {
+      "lyrics": "Bütün gece bizim, dertsiz tasasız",
+      "pov": "POV: ekiple pisti ele geçirdiniz",
+      "beat": "Hepiniz piste"
+    },
+    "bg": {
+      "lyrics": "Цялата вечер е наша, без грижи",
+      "pov": "POV: с приятелките превзехте клуба",
+      "beat": "Всички на пистата"
+    }
+  }
+}

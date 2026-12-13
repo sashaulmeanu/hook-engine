@@ -1,0 +1,53 @@
+{
+  "songId": "gr-alina-eremia-feat-grasu-xxl-imi-dai-curaj",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 65.04,
+      "end": 80.04,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "First time the hook arrives + starts on a section change"
+    },
+    {
+      "rank": 2,
+      "start": 74.65,
+      "end": 89.65,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 93% of it)."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 69% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "It comes back later + energy jumps in"
+    },
+    {
+      "rank": 3,
+      "start": 85.84,
+      "end": 100.84,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 97% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 80% of the song."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "songId": "gr-erika-isac-4-str-zi",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Orașul ăsta încă îmi vorbește de tine",
+      "pov": "POV: treci pe lângă blocul lui din greșeală",
+      "beat": "Mergi pe ritm"
+    },
+    "pl": {
+      "lyrics": "To miasto wciąż mówi mi o tobie",
+      "pov": "POV: przypadkiem mijasz jego blok",
+      "beat": "Idź w rytm"
+    },
+    "tr": {
+      "lyrics": "Bu şehir hâlâ bana seni anlatıyor",
+      "pov": "POV: yanlışlıkla onun binasının önünden geçiyorsun",
+      "beat": "Ritimle yürü"
+    },
+    "bg": {
+      "lyrics": "Този град още ми говори за теб",
+      "pov": "POV: случайно минаваш покрай блока му",
+      "beat": "Върви в ритъм"
+    }
+  }
+}

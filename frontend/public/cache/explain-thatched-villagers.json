@@ -1,0 +1,45 @@
+{
+  "songId": "thatched-villagers",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 48.55,
+      "end": 63.55,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 82% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    },
+    {
+      "rank": 2,
+      "start": 56.22,
+      "end": 71.22,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 88% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    },
+    {
+      "rank": 3,
+      "start": 38.36,
+      "end": 53.36,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 46% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "Starts on a section change + energy jumps in"
+    }
+  ]
+}

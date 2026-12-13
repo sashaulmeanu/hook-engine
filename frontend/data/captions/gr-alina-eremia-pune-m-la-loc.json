@@ -1,0 +1,28 @@
+{
+  "songId": "gr-alina-eremia-pune-m-la-loc",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Ai luat o parte din mine, dă-mi-o înapoi",
+      "pov": "POV: încerci să-ți aduni bucățile după el",
+      "beat": "Cântă tare cu noi"
+    },
+    "pl": {
+      "lyrics": "Zabrałeś część mnie, oddaj mi ją",
+      "pov": "POV: zbierasz się w całość po nim",
+      "beat": "Śpiewaj głośno z nami"
+    },
+    "tr": {
+      "lyrics": "Benden bir parça aldın, geri ver",
+      "pov": "POV: ondan sonra parçalarını topluyorsun",
+      "beat": "Bizimle yüksek sesle söyle"
+    },
+    "bg": {
+      "lyrics": "Взе част от мен, върни ми я",
+      "pov": "POV: събираш парчетата си след него",
+      "beat": "Пей силно с нас"
+    }
+  }
+}

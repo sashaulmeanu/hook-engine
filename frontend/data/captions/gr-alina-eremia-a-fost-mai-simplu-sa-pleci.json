@@ -1,0 +1,28 @@
+{
+  "songId": "gr-alina-eremia-a-fost-mai-simplu-sa-pleci",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T22:51:07.926821Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Unii pleacă, refrenul rămâne",
+      "pov": "POV: ai șters numărul, nu și piesa",
+      "beat": "Cântă cu noi"
+    },
+    "pl": {
+      "lyrics": "Niektórzy odchodzą, refren zostaje",
+      "pov": "POV: usunąłeś numer, ale nie piosenkę",
+      "beat": "Śpiewaj z nami"
+    },
+    "tr": {
+      "lyrics": "Bazıları gider, nakarat kalır",
+      "pov": "POV: numarayı sildin, şarkıyı değil",
+      "beat": "Bizimle söyle"
+    },
+    "bg": {
+      "lyrics": "Някои си тръгват, припевът остава",
+      "pov": "POV: изтри номера, но не и песента",
+      "beat": "Пей с нас"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "songId": "gr-nicole-cherry-pic-de-dragoste",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Un strop de tandrețe schimbă tot",
+      "pov": "POV: un simplu zâmbet ți-a făcut ziua",
+      "beat": "Pune-o tare în mașină"
+    },
+    "pl": {
+      "lyrics": "Odrobina czułości zmienia wszystko",
+      "pov": "POV: jeden uśmiech zrobił ci dzień",
+      "beat": "Puść głośno w aucie"
+    },
+    "tr": {
+      "lyrics": "Bir damla şefkat her şeyi değiştirir",
+      "pov": "POV: tek bir gülümseme gününü güzelleştirdi",
+      "beat": "Arabada sesi aç"
+    },
+    "bg": {
+      "lyrics": "Капка нежност променя всичко",
+      "pov": "POV: една усмивка ти оправи деня",
+      "beat": "Пусни я силно в колата"
+    }
+  }
+}

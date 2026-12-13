@@ -1,0 +1,28 @@
+{
+  "songId": "gr-antonia-touch-me",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Apropie-te, noaptea e doar a noastră",
+      "pov": "POV: muzica se oprește, dar rămâneți aproape",
+      "beat": "Mai aproape, pe ritm"
+    },
+    "pl": {
+      "lyrics": "Zbliż się, ta noc należy do nas",
+      "pov": "POV: muzyka cichnie, a wy wciąż blisko",
+      "beat": "Bliżej, w rytmie"
+    },
+    "tr": {
+      "lyrics": "Yaklaş, bu gece sadece bizim",
+      "pov": "POV: müzik duruyor ama birbirinize yakınsınız",
+      "beat": "Ritimle daha yakın"
+    },
+    "bg": {
+      "lyrics": "Приближи се, нощта е само наша",
+      "pov": "POV: музиката спира, а вие сте още близо",
+      "beat": "По-близо, в ритъм"
+    }
+  }
+}

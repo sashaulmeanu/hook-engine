@@ -1,0 +1,57 @@
+{
+  "songId": "gr-carlas-dreams-x-blacklist-baila-conmigo",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 39.15,
+      "end": 54.15,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 95% of the song, easy to lip-sync."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "First time the hook arrives + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 57.54,
+      "end": 72.54,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 79% of it)."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "It comes back later + starts on a section change"
+    },
+    {
+      "rank": 3,
+      "start": 48.41,
+      "end": 63.41,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 90% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 79% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    }
+  ]
+}

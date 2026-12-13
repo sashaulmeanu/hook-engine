@@ -1,0 +1,25 @@
+{
+  "songId": "gr-the-motans-keed-lilith",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T18:17:53Z",
+  "items": [
+    {
+      "videoId": "bYkX3gtnlqw",
+      "title": "The Motans & Keed - Lilith (TIKTOK VERSION)",
+      "channel": "Music Snacks",
+      "views": 1197,
+      "duration": 67,
+      "url": "https://www.youtube.com/watch?v=bYkX3gtnlqw"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "challenge",
+        "views": 1197
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

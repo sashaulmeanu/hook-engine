@@ -1,0 +1,28 @@
+{
+  "songId": "gr-minelli-x-busta-rhymes-azucar",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Gust de vară, căldură și ritm latino",
+      "pov": "POV: vacanța a început oficial",
+      "beat": "Dansează până la răsărit"
+    },
+    "pl": {
+      "lyrics": "Smak lata, upał i latynoski rytm",
+      "pov": "POV: wakacje oficjalnie się zaczęły",
+      "beat": "Tańcz do wschodu słońca"
+    },
+    "tr": {
+      "lyrics": "Yaz tadı, sıcaklık ve Latin ritmi",
+      "pov": "POV: tatil resmen başladı",
+      "beat": "Gün doğana kadar dans et"
+    },
+    "bg": {
+      "lyrics": "Вкус на лято, жега и латино ритъм",
+      "pov": "POV: ваканцията официално започна",
+      "beat": "Танцувай до изгрев"
+    }
+  }
+}

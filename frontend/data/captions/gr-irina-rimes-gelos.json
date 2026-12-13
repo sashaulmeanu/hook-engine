@@ -1,0 +1,28 @@
+{
+  "songId": "gr-irina-rimes-gelos",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Nu-mi place cum se uită alții la tine",
+      "pov": "POV: îi vezi like-ul la poza altcuiva",
+      "beat": "Arată-i ce pierde"
+    },
+    "pl": {
+      "lyrics": "Nie podoba mi się, jak inni na ciebie patrzą",
+      "pov": "POV: widzisz jego lajka pod cudzym zdjęciem",
+      "beat": "Pokaż mu, co traci"
+    },
+    "tr": {
+      "lyrics": "Başkalarının sana bakışı hoşuma gitmiyor",
+      "pov": "POV: başkasının fotoğrafına beğenisini görüyorsun",
+      "beat": "Ona ne kaybettiğini göster"
+    },
+    "bg": {
+      "lyrics": "Не ми харесва как другите те гледат",
+      "pov": "POV: виждаш лайка му под чужда снимка",
+      "beat": "Покажи му какво губи"
+    }
+  }
+}

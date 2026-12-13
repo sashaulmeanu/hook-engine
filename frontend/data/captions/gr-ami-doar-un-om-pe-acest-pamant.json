@@ -1,0 +1,28 @@
+{
+  "songId": "gr-ami-doar-un-om-pe-acest-pamant",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Printre miliarde, te-am ales pe tine",
+      "pov": "POV: ea e singura care te înțelege",
+      "beat": "Ascultă cu inima"
+    },
+    "pl": {
+      "lyrics": "Wśród miliardów wybrałem właśnie ciebie",
+      "pov": "POV: tylko ona cię naprawdę rozumie",
+      "beat": "Słuchaj sercem"
+    },
+    "tr": {
+      "lyrics": "Milyarlar arasından seni seçtim",
+      "pov": "POV: seni anlayan tek kişi o",
+      "beat": "Kalbinle dinle"
+    },
+    "bg": {
+      "lyrics": "Сред милиарди избрах точно теб",
+      "pov": "POV: само тя наистина те разбира",
+      "beat": "Слушай със сърцето"
+    }
+  }
+}

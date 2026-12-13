@@ -1,0 +1,49 @@
+{
+  "songId": "gr-florianrus-cu-dorul-meu-de-tine",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 46.72,
+      "end": 61.72,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        }
+      ],
+      "summary": "First time the hook arrives"
+    },
+    {
+      "rank": 2,
+      "start": 55.17,
+      "end": 70.17,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 92% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    },
+    {
+      "rank": 3,
+      "start": 16.3,
+      "end": 31.3,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 80% of the song."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 181% as it starts: a drop or a chorus coming in."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "One of the loudest parts + energy jumps in"
+    }
+  ]
+}

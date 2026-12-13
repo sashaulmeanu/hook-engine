@@ -1,0 +1,37 @@
+{
+  "songId": "gr-irina-rimes-feat-killa-fonic-bandana",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:49:48Z",
+  "items": [
+    {
+      "videoId": "oPez_7FQ3bg",
+      "title": "Irina Rimes feat. Killa Fonic - Bandana (Choreography) by Cyutz",
+      "channel": "Cyutz",
+      "views": 10455,
+      "duration": 72,
+      "url": "https://www.youtube.com/watch?v=oPez_7FQ3bg"
+    },
+    {
+      "videoId": "AIhmagw5nLU",
+      "title": "Irina Rimes feat. Killa Fonic - Bandana (TIKTOK VERSION)",
+      "channel": "Music Snacks",
+      "views": 133,
+      "duration": 36,
+      "url": "https://www.youtube.com/watch?v=AIhmagw5nLU"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "dance",
+        "views": 10455
+      },
+      {
+        "format": "challenge",
+        "views": 133
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "songId": "gr-dj-project-feat-emaasunt-la-timpul-lor",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 50.53,
+      "end": 65.53,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 78% of the song, easy to lip-sync."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "First time the hook arrives + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 42.84,
+      "end": 57.84,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 3,
+      "start": 58.21,
+      "end": 73.21,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 91% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 84% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    }
+  ]
+}

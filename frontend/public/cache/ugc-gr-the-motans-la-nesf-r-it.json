@@ -1,0 +1,37 @@
+{
+  "songId": "gr-the-motans-la-nesf-r-it",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T18:16:59Z",
+  "items": [
+    {
+      "videoId": "A5Lq9BE-Gk4",
+      "title": "The Motans - La Nesfârșit (TIKTOK VERSION)",
+      "channel": "Music Snacks",
+      "views": 2108,
+      "duration": 62,
+      "url": "https://www.youtube.com/watch?v=A5Lq9BE-Gk4"
+    },
+    {
+      "videoId": "9UbWLiQq8HY",
+      "title": "The Motans - La nesfârșit | cover",
+      "channel": "Ionela",
+      "views": 1723,
+      "duration": 27,
+      "url": "https://www.youtube.com/watch?v=9UbWLiQq8HY"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "challenge",
+        "views": 2108
+      },
+      {
+        "format": "cover",
+        "views": 1723
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

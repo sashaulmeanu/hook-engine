@@ -1,0 +1,124 @@
+{
+  "songId": "gr-olivia-addams-never-say-never",
+  "markets": [
+    {
+      "code": "PL",
+      "name": "Poland",
+      "language": "pl",
+      "scriptLabel": "Polish",
+      "fanVideos": 1,
+      "fanViews": 106,
+      "formats": [],
+      "topVideos": [
+        {
+          "title": "Śpiewające wiewiórki Olivia Addams - Never Say Never",
+          "channel": "Na Dobry Sen",
+          "views": 106,
+          "duration": 198,
+          "url": "https://www.youtube.com/watch?v=zmxGAu0Di90"
+        }
+      ],
+      "recommendation": {
+        "template": "beat",
+        "why": "no local fan clips found for Poland yet; fans elsewhere mostly post lip-sync / edit clips",
+        "captionLanguage": "pl",
+        "hashtags": [
+          "#neversaynever",
+          "#oliviaaddams"
+        ]
+      }
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
+      "language": "ro",
+      "scriptLabel": "Romanian",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "beat",
+        "why": "no local fan clips found for Romania yet; fans elsewhere mostly post lip-sync / edit clips",
+        "captionLanguage": "ro",
+        "hashtags": [
+          "#neversaynever",
+          "#oliviaaddams"
+        ]
+      }
+    },
+    {
+      "code": "TR",
+      "name": "Turkey",
+      "language": "tr",
+      "scriptLabel": "Turkish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "beat",
+        "why": "no local fan clips found for Turkey yet; fans elsewhere mostly post lip-sync / edit clips",
+        "captionLanguage": "tr",
+        "hashtags": [
+          "#neversaynever",
+          "#oliviaaddams"
+        ]
+      }
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "language": "bg",
+      "scriptLabel": "Cyrillic (BG / RU / UA)",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "beat",
+        "why": "no local fan clips found for Bulgaria yet; fans elsewhere mostly post lip-sync / edit clips",
+        "captionLanguage": "bg",
+        "hashtags": [
+          "#neversaynever",
+          "#oliviaaddams"
+        ]
+      }
+    }
+  ],
+  "global": {
+    "fanVideos": 7,
+    "fanViews": 19782,
+    "formats": [
+      {
+        "format": "lip-sync / edit",
+        "views": 666
+      }
+    ],
+    "topVideos": [
+      {
+        "title": "Olivia Addams   Never Say Never (Klimon & Creative Heads Bootleg 2022)",
+        "channel": "Klimon DJ",
+        "views": 16133,
+        "duration": 164,
+        "url": "https://www.youtube.com/watch?v=5QW8IzcQqVI"
+      },
+      {
+        "title": "Olivia Addams - Never Say Never ( bootleg Dj Messias 2022 )",
+        "channel": "Dj Messias",
+        "views": 1340,
+        "duration": 192,
+        "url": "https://www.youtube.com/watch?v=NfzyTdeByV8"
+      },
+      {
+        "title": "Olivia Addams - Never Say Never (Sub español)",
+        "channel": "Delsey",
+        "views": 760,
+        "duration": 201,
+        "url": "https://www.youtube.com/watch?v=Sx1QbhbbIpI"
+      }
+    ]
+  },
+  "unattributed": 6,
+  "note": "Market = letters in the fan video's title; Cyrillic covers BG, RU and UA."
+}

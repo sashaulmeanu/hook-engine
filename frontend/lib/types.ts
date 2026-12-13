@@ -8,7 +8,11 @@ export const SongSchema = z.object({
   title: z.string(),
   artist: z.string(),
   duration: z.number().positive(),
-  hit: z.boolean().nullable(),
+  hit: z.boolean().nullable(), // proposal #1 inside the hit margin
+  // First of the 3 proposals inside the hit margin (null = none, or no fan label). Optional: older cache files lack it.
+  hitRank: z.union([z.literal(1), z.literal(2), z.literal(3)]).nullish(),
+  // How trustworthy the fans' label is: "test set" (the 144 scored songs), "usable…" (graded, outside the test), "weak: …", null = no graph.
+  labelQuality: z.string().nullish(),
 });
 
 const WindowSchema = z.object({ start: z.number(), end: z.number() });
@@ -26,6 +30,10 @@ export const SongDetailSchema = SongSchema.extend({
   replayPeak: WindowSchema.nullable(),
   candidates: z.array(CandidateSchema),
   beats: z.array(z.number()),
+  // POST /analyze: set when the upload's audio fingerprint matched a catalogue song.
+  recognised: z
+    .object({ songId: z.string(), title: z.string(), artist: z.string(), score: z.number(), margin: z.number() })
+    .nullish(),
 });
 
 export const BacktestSchema = z.object({
@@ -41,6 +49,7 @@ export const BacktestSchema = z.object({
       predStart: z.number(),
       trueStart: z.number().nullable(),
       hit: z.boolean(),
+      hitRank: z.union([z.literal(1), z.literal(2), z.literal(3)]).nullish(),
       distanceSec: z.number().nullable(),
     })
   ),
@@ -126,6 +135,24 @@ export const BaselinesSchema = z.object({
   random: z.number(),
   heuristic: z.number(),
   scope: z.string(),
+  // What counts as a hit, in words; `strict` = the same scores under the older, tighter rule.
+  hitRule: z.string().nullish(),
+  strict: z
+    .object({ rule: z.string(), top1: z.number(), top3: z.number(), firstChorus: z.number().nullish(), random: z.number().nullish() })
+    .nullish(),
+  // Extra songs the model never trained on, labelled from a second YouTube upload; combined = with the main set.
+  extraHeldOut: z
+    .object({ n: z.number(), top1: z.number(), top3: z.number(), combined: z.object({ n: z.number(), top1: z.number(), top3: z.number() }) })
+    .nullish(),
+  // Songs whose fans' moment is confirmed by a second YouTube upload of the same recording.
+  confirmed: z
+    .object({
+      rule: z.string(),
+      songsWithSecondUpload: z.number(),
+      uploadsAgree: z.number(),
+      confirmed: z.object({ n: z.number(), top1: z.number(), top3: z.number(), firstChorus: z.number().nullish() }),
+    })
+    .nullish(),
 });
 export type Baselines = z.infer<typeof BaselinesSchema>;
 export type BacktestRow = Backtest["songs"][number];
@@ -142,3 +169,28 @@ export type Loaded<T> = {
   /** True when the hook windows come from scripts/ingest.ts (local heuristic), not the model. */
   estimate?: boolean;
 };
+
+/** GET /songs/{id}/explain: what the engine heard in each candidate window (read off the audio features). */
+export const ExplainSchema = z.object({
+  songId: z.string(),
+  windows: z.array(
+    z.object({
+      rank: z.number().int(),
+      start: z.number(),
+      end: z.number(),
+      reasons: z.array(z.object({ key: z.string(), text: z.string() })),
+      summary: z.string(),
+    })
+  ),
+});
+export type Explain = z.infer<typeof ExplainSchema>;
+
+/** public/cache/lyrics-<id>.json: automatic transcript with timestamps (scripts/transcribe.py). */
+export const LyricsSchema = z.object({
+  songId: z.string(),
+  source: z.string(),
+  model: z.string().nullish(),
+  language: z.string().nullish(),
+  lines: z.array(z.object({ start: z.number(), end: z.number(), text: z.string() })),
+});
+export type Lyrics = z.infer<typeof LyricsSchema>;

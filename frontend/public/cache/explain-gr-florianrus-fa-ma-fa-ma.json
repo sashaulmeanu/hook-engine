@@ -1,0 +1,45 @@
+{
+  "songId": "gr-florianrus-fa-ma-fa-ma",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 35.32,
+      "end": 50.32,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 73% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    },
+    {
+      "rank": 2,
+      "start": 45.3,
+      "end": 60.3,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 100% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "First time the hook arrives + voice-forward"
+    },
+    {
+      "rank": 3,
+      "start": 26.98,
+      "end": 41.98,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    }
+  ]
+}

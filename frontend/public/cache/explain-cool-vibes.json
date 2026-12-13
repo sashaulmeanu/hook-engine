@@ -1,0 +1,41 @@
+{
+  "songId": "cool-vibes",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 62.23,
+      "end": 77.23,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 2,
+      "start": 36.2,
+      "end": 51.2,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 3,
+      "start": 53.55,
+      "end": 68.55,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 76% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    }
+  ]
+}

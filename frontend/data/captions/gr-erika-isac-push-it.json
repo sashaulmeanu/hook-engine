@@ -1,0 +1,28 @@
+{
+  "songId": "gr-erika-isac-push-it",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Mai tare, mai sus, fără pauză",
+      "pov": "POV: ultimul set la sală",
+      "beat": "Dă tot ce ai"
+    },
+    "pl": {
+      "lyrics": "Mocniej, wyżej, bez przerwy",
+      "pov": "POV: ostatnia seria na siłowni",
+      "beat": "Daj z siebie wszystko"
+    },
+    "tr": {
+      "lyrics": "Daha sert, daha yüksek, mola yok",
+      "pov": "POV: spor salonunda son set",
+      "beat": "Her şeyini ver"
+    },
+    "bg": {
+      "lyrics": "По-силно, по-високо, без пауза",
+      "pov": "POV: последната серия във фитнеса",
+      "beat": "Дай всичко от себе си"
+    }
+  }
+}

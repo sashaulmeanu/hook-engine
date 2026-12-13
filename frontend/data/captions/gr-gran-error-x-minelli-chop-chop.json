@@ -1,0 +1,28 @@
+{
+  "songId": "gr-gran-error-x-minelli-chop-chop",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Hai, grăbește-te, noaptea nu așteaptă",
+      "pov": "POV: te pregătești în cinci minute",
+      "beat": "Hai, mișcă-te"
+    },
+    "pl": {
+      "lyrics": "Pospiesz się, noc nie czeka",
+      "pov": "POV: szykujesz się w pięć minut",
+      "beat": "No, ruszaj się"
+    },
+    "tr": {
+      "lyrics": "Hadi acele et, gece beklemez",
+      "pov": "POV: beş dakikada hazırlanıyorsun",
+      "beat": "Hadi, kıpırda"
+    },
+    "bg": {
+      "lyrics": "Хайде, побързай, нощта не чака",
+      "pov": "POV: приготвяш се за пет минути",
+      "beat": "Хайде, раздвижи се"
+    }
+  }
+}

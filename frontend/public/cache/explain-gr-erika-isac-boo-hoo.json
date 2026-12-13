@@ -1,0 +1,41 @@
+{
+  "songId": "gr-erika-isac-boo-hoo",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 28.28,
+      "end": 43.28,
+      "reasons": [
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        }
+      ],
+      "summary": "Has the loudest bar"
+    },
+    {
+      "rank": 2,
+      "start": 36.34,
+      "end": 51.34,
+      "reasons": [
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        }
+      ],
+      "summary": "Has the loudest bar"
+    },
+    {
+      "rank": 3,
+      "start": 62.11,
+      "end": 77.11,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "songId": "gr-antonia-rebound",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Ești doar un pansament pe inima mea",
+      "pov": "POV: ieși cu cineva nou doar ca să uiți",
+      "beat": "Uită tot și dansează"
+    },
+    "pl": {
+      "lyrics": "Jesteś tylko plastrem na moje serce",
+      "pov": "POV: spotykasz się z kimś nowym, by zapomnieć",
+      "beat": "Zapomnij i tańcz"
+    },
+    "tr": {
+      "lyrics": "Kalbimdeki yaraya sadece bir bantsın",
+      "pov": "POV: unutmak için yeni biriyle çıkıyorsun",
+      "beat": "Unut ve dans et"
+    },
+    "bg": {
+      "lyrics": "Ти си само лепенка на сърцето ми",
+      "pov": "POV: излизаш с някой нов, само за да забравиш",
+      "beat": "Забрави и танцувай"
+    }
+  }
+}

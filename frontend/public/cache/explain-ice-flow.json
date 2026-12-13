@@ -1,0 +1,45 @@
+{
+  "songId": "ice-flow",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 47.18,
+      "end": 62.18,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 2,
+      "start": 55.77,
+      "end": 70.77,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 78% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 86% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "One of the loudest parts + voice-forward"
+    },
+    {
+      "rank": 3,
+      "start": 38.64,
+      "end": 53.64,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    }
+  ]
+}

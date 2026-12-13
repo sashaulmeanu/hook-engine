@@ -1,0 +1,45 @@
+{
+  "songId": "gr-florianrus-pana-atunci",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 45.14,
+      "end": 60.14,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 58% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "First time the hook arrives + energy jumps in"
+    },
+    {
+      "rank": 2,
+      "start": 37.29,
+      "end": 52.29,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 3,
+      "start": 54.47,
+      "end": 69.47,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 92% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    }
+  ]
+}

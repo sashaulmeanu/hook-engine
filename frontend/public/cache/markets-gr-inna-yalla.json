@@ -1,0 +1,162 @@
+{
+  "songId": "gr-inna-yalla",
+  "markets": [
+    {
+      "code": "TR",
+      "name": "Turkey",
+      "language": "tr",
+      "scriptLabel": "Turkish",
+      "fanVideos": 1,
+      "fanViews": 53137,
+      "formats": [
+        {
+          "format": "cover",
+          "views": 53137
+        }
+      ],
+      "topVideos": [
+        {
+          "title": "INNA - Yalla (Bağlama Cover)",
+          "channel": "Serdar Coşkun",
+          "views": 53137,
+          "duration": 166,
+          "url": "https://www.youtube.com/watch?v=WmDKc204c_0"
+        }
+      ],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "fans in Turkey mostly post cover clips",
+        "captionLanguage": "tr",
+        "hashtags": [
+          "#yalla",
+          "#inna"
+        ]
+      }
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
+      "language": "ro",
+      "scriptLabel": "Romanian",
+      "fanVideos": 1,
+      "fanViews": 1979,
+      "formats": [
+        {
+          "format": "cover",
+          "views": 1979
+        }
+      ],
+      "topVideos": [
+        {
+          "title": "Iulia Șerban/Yalla..cover/Inna",
+          "channel": "Iulia Şerban Band",
+          "views": 1979,
+          "duration": 168,
+          "url": "https://www.youtube.com/watch?v=xrpf0V3A_7c"
+        }
+      ],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "fans in Romania mostly post cover clips",
+        "captionLanguage": "ro",
+        "hashtags": [
+          "#yalla",
+          "#inna"
+        ]
+      }
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "language": "pl",
+      "scriptLabel": "Polish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "beat",
+        "why": "no local fan clips found for Poland yet; fans elsewhere mostly post dance clips",
+        "captionLanguage": "pl",
+        "hashtags": [
+          "#yalla",
+          "#inna"
+        ]
+      }
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "language": "bg",
+      "scriptLabel": "Cyrillic (BG / RU / UA)",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "beat",
+        "why": "no local fan clips found for Bulgaria yet; fans elsewhere mostly post dance clips",
+        "captionLanguage": "bg",
+        "hashtags": [
+          "#yalla",
+          "#inna"
+        ]
+      }
+    }
+  ],
+  "global": {
+    "fanVideos": 55,
+    "fanViews": 5094584,
+    "formats": [
+      {
+        "format": "dance",
+        "views": 4361751
+      },
+      {
+        "format": "fitness",
+        "views": 4093202
+      },
+      {
+        "format": "live / reaction",
+        "views": 412895
+      },
+      {
+        "format": "lip-sync / edit",
+        "views": 171464
+      },
+      {
+        "format": "cover",
+        "views": 114100
+      },
+      {
+        "format": "challenge",
+        "views": 7870
+      }
+    ],
+    "topVideos": [
+      {
+        "title": "ZUMBA - INNA - Yalla",
+        "channel": "Zumba with Dovydas",
+        "views": 3384639,
+        "duration": 170,
+        "url": "https://www.youtube.com/watch?v=mKeK1VJ9sq4"
+      },
+      {
+        "title": "Inna-Yalla. Lavalina Sandeep Nair, Veronica Inkiko, Eden Golan. The Voice Kids Russia Battles",
+        "channel": "Free Spirit",
+        "views": 286769,
+        "duration": 191,
+        "url": "https://www.youtube.com/watch?v=a_IoBYbB2G4"
+      },
+      {
+        "title": "Yalla | INNA | Zumba® | Alfredo Jay Ft  Rana",
+        "channel": "Dubai Int'l all starZ TV",
+        "views": 244117,
+        "duration": 191,
+        "url": "https://www.youtube.com/watch?v=qAJFBO6v-5M"
+      }
+    ]
+  },
+  "unattributed": 53,
+  "note": "Market = letters in the fan video's title; Cyrillic covers BG, RU and UA."
+}

@@ -1,0 +1,28 @@
+{
+  "songId": "gr-olivia-addams-x-marko-glass-x-bvcovia-sa-nu-ma-poti-uita",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Vreau să rămân în fiecare amintire",
+      "pov": "POV: ultima vară împreună",
+      "beat": "Cântă-o cu gașca"
+    },
+    "pl": {
+      "lyrics": "Chcę zostać w każdym wspomnieniu",
+      "pov": "POV: ostatnie wspólne lato",
+      "beat": "Zaśpiewaj z ekipą"
+    },
+    "tr": {
+      "lyrics": "Her anıda kalmak istiyorum",
+      "pov": "POV: birlikte son yaz",
+      "beat": "Ekiple birlikte söyle"
+    },
+    "bg": {
+      "lyrics": "Искам да остана във всеки спомен",
+      "pov": "POV: последното ви лято заедно",
+      "beat": "Пей я с компанията"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "songId": "gr-olivia-addams-gura-lumii",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Vorbesc toți, dar eu trăiesc cum vreau",
+      "pov": "POV: bârfele nu te mai ating deloc",
+      "beat": "Dansează fără să-ți pese"
+    },
+    "pl": {
+      "lyrics": "Wszyscy gadają, a ja żyję po swojemu",
+      "pov": "POV: plotki już cię wcale nie ruszają",
+      "beat": "Tańcz i się nie przejmuj"
+    },
+    "tr": {
+      "lyrics": "Herkes konuşuyor, ben istediğim gibi yaşıyorum",
+      "pov": "POV: dedikodular artık seni hiç etkilemiyor",
+      "beat": "Umursamadan dans et"
+    },
+    "bg": {
+      "lyrics": "Всички говорят, а аз живея както искам",
+      "pov": "POV: клюките вече изобщо не те засягат",
+      "beat": "Танцувай без да ти пука"
+    }
+  }
+}

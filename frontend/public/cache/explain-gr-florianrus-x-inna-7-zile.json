@@ -1,0 +1,53 @@
+{
+  "songId": "gr-florianrus-x-inna-7-zile",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 51.13,
+      "end": 66.13,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 87% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 89% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "First time the hook arrives + one of the loudest parts"
+    },
+    {
+      "rank": 2,
+      "start": 38.03,
+      "end": 53.03,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 78% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Voice-forward"
+    },
+    {
+      "rank": 3,
+      "start": 60.86,
+      "end": 75.86,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 88% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 82% of the song."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    }
+  ]
+}

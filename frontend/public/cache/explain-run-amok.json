@@ -1,0 +1,45 @@
+{
+  "songId": "run-amok",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 35.34,
+      "end": 50.34,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 75% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    },
+    {
+      "rank": 2,
+      "start": 20.73,
+      "end": 35.73,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    },
+    {
+      "rank": 3,
+      "start": 58.05,
+      "end": 73.05,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 98% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 100% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "One of the loudest parts + voice-forward"
+    }
+  ]
+}

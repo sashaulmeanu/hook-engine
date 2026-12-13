@@ -1,0 +1,28 @@
+{
+  "songId": "gr-gran-error-x-alfie-arcuri-buona-sera",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "O vară italiană într-un singur refren",
+      "pov": "POV: cină pe terasă la apus",
+      "beat": "Ridică paharul"
+    },
+    "pl": {
+      "lyrics": "Włoskie lato w jednym refrenie",
+      "pov": "POV: kolacja na tarasie o zachodzie słońca",
+      "beat": "Wznieś toast"
+    },
+    "tr": {
+      "lyrics": "Tek bir nakaratta İtalyan yazı",
+      "pov": "POV: gün batımında terasta akşam yemeği",
+      "beat": "Kadehini kaldır"
+    },
+    "bg": {
+      "lyrics": "Италианско лято в един припев",
+      "pov": "POV: вечеря на терасата при залез",
+      "beat": "Вдигни чашата"
+    }
+  }
+}

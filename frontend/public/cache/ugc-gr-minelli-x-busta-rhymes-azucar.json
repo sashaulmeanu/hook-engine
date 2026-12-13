@@ -1,0 +1,37 @@
+{
+  "songId": "gr-minelli-x-busta-rhymes-azucar",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:53:28Z",
+  "items": [
+    {
+      "videoId": "s3KPKv8XrWE",
+      "title": "Minelli x Busta Rhymes - AZUCAR | MotionFade FLIP",
+      "channel": "MotionFade",
+      "views": 1270,
+      "duration": 75,
+      "url": "https://www.youtube.com/watch?v=s3KPKv8XrWE"
+    },
+    {
+      "videoId": "hYcJEmDpFgA",
+      "title": "Momo Koyama \" Azucar / Minelli x Busta Rhymes \" @En Dance Studio SHIBUYA",
+      "channel": "En Dance Studio",
+      "views": 291,
+      "duration": 40,
+      "url": "https://www.youtube.com/watch?v=hYcJEmDpFgA"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "lip-sync / edit",
+        "views": 1270
+      },
+      {
+        "format": "dance",
+        "views": 291
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

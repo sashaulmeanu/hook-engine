@@ -3,7 +3,9 @@
   "title": "Thatched Villagers",
   "artist": "Kevin MacLeod",
   "duration": 245.16,
-  "hit": null,
+  "hit": false,
+  "hitRank": null,
+  "labelQuality": "spike ignored: graph is a ramp",
   "peaks": [
     0.291,
     0.091,
@@ -1497,7 +1499,7 @@
     0.966,
     0.679,
     0.48,
-    1,
+    1.0,
     0.415,
     0.969,
     0.728,
@@ -2009,15 +2011,15 @@
   "heatmap": [
     {
       "t": 1.23,
-      "v": 0
+      "v": 0.0
     },
     {
       "t": 3.69,
-      "v": 0
+      "v": 0.0
     },
     {
       "t": 6.15,
-      "v": 0
+      "v": 0.0
     },
     {
       "t": 8.61,
@@ -2233,7 +2235,7 @@
     },
     {
       "t": 138.99,
-      "v": 1
+      "v": 1.0
     },
     {
       "t": 141.45,
@@ -2409,15 +2411,15 @@
     }
   ],
   "replayPeak": {
-    "start": 125,
-    "end": 140
+    "start": 125.5,
+    "end": 140.5
   },
   "candidates": [
     {
       "rank": 1,
       "start": 48.55,
       "end": 63.55,
-      "score": 1
+      "score": 1.0
     },
     {
       "rank": 2,
@@ -2816,5 +2818,6 @@
     243.252,
     243.879,
     244.529
-  ]
+  ],
+  "recognised": null
 }

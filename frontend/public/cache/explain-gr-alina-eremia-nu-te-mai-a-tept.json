@@ -1,0 +1,45 @@
+{
+  "songId": "gr-alina-eremia-nu-te-mai-a-tept",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 38.92,
+      "end": 53.92,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 90% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    },
+    {
+      "rank": 2,
+      "start": 47.11,
+      "end": 62.11,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 82% of it)."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "It comes back later + starts on a section change"
+    },
+    {
+      "rank": 3,
+      "start": 31,
+      "end": 46,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        }
+      ],
+      "summary": "First time the hook arrives"
+    }
+  ]
+}

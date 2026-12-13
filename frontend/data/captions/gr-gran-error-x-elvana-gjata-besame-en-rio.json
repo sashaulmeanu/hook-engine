@@ -1,0 +1,28 @@
+{
+  "songId": "gr-gran-error-x-elvana-gjata-besame-en-rio",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Plajă, soare și un dor de dragoste",
+      "pov": "POV: un flirt de vacanță care contează",
+      "beat": "Dansează pe nisip"
+    },
+    "pl": {
+      "lyrics": "Plaża, słońce i tęsknota za miłością",
+      "pov": "POV: wakacyjny flirt, który coś znaczy",
+      "beat": "Tańcz na piasku"
+    },
+    "tr": {
+      "lyrics": "Plaj, güneş ve aşk özlemi",
+      "pov": "POV: önemli hale gelen bir tatil flörtü",
+      "beat": "Kumda dans et"
+    },
+    "bg": {
+      "lyrics": "Плаж, слънце и копнеж по любов",
+      "pov": "POV: летен флирт, който има значение",
+      "beat": "Танцувай на пясъка"
+    }
+  }
+}

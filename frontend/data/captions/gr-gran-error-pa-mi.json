@@ -1,0 +1,28 @@
+{
+  "songId": "gr-gran-error-pa-mi",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Toată seara e pentru mine",
+      "pov": "POV: îți dedici ziua doar ție",
+      "beat": "Fă-ți loc pe ring"
+    },
+    "pl": {
+      "lyrics": "Cały wieczór jest dla mnie",
+      "pov": "POV: poświęcasz dzień tylko sobie",
+      "beat": "Zrób sobie miejsce na parkiecie"
+    },
+    "tr": {
+      "lyrics": "Bütün gece benim için",
+      "pov": "POV: günü sadece kendine ayırıyorsun",
+      "beat": "Pistte yerini al"
+    },
+    "bg": {
+      "lyrics": "Цялата вечер е за мен",
+      "pov": "POV: посвещаваш деня само на себе си",
+      "beat": "Направи си място на дансинга"
+    }
+  }
+}

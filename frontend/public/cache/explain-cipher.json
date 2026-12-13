@@ -1,0 +1,57 @@
+{
+  "songId": "cipher",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 163.26,
+      "end": 178.26,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 87% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 95% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "One of the loudest parts + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 152.07,
+      "end": 167.07,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 84% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 83% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "One of the loudest parts + voice-forward"
+    },
+    {
+      "rank": 3,
+      "start": 44.86,
+      "end": 59.86,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 94% of the song."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 59% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "First time the hook arrives + one of the loudest parts"
+    }
+  ]
+}

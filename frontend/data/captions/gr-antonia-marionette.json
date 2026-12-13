@@ -1,0 +1,28 @@
+{
+  "songId": "gr-antonia-marionette",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Am tăiat sforile, acum sunt liberă",
+      "pov": "POV: nu mai lași pe nimeni să te controleze",
+      "beat": "Mișcă-te cum vrei tu"
+    },
+    "pl": {
+      "lyrics": "Przecięłam sznurki, teraz jestem wolna",
+      "pov": "POV: już nikt tobą nie steruje",
+      "beat": "Ruszaj się po swojemu"
+    },
+    "tr": {
+      "lyrics": "İpleri kestim, artık özgürüm",
+      "pov": "POV: artık kimse seni yönetemiyor",
+      "beat": "İstediğin gibi hareket et"
+    },
+    "bg": {
+      "lyrics": "Срязах конците, вече съм свободна",
+      "pov": "POV: вече никой не те контролира",
+      "beat": "Движи се както искаш"
+    }
+  }
+}

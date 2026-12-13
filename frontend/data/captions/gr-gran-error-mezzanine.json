@@ -1,0 +1,28 @@
+{
+  "songId": "gr-gran-error-mezzanine",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Luminile se sting, petrecerea începe",
+      "pov": "POV: ai intrat pe listă la etaj",
+      "beat": "Urcă volumul"
+    },
+    "pl": {
+      "lyrics": "Światła gasną, impreza się zaczyna",
+      "pov": "POV: jesteś na liście na piętrze",
+      "beat": "Zrób głośniej"
+    },
+    "tr": {
+      "lyrics": "Işıklar sönüyor, parti başlıyor",
+      "pov": "POV: üst kattaki listeye girdin",
+      "beat": "Sesi yükselt"
+    },
+    "bg": {
+      "lyrics": "Светлините угасват, купонът започва",
+      "pov": "POV: в списъка си за горния етаж",
+      "beat": "Дай по-силно"
+    }
+  }
+}

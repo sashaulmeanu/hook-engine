@@ -1,0 +1,28 @@
+{
+  "songId": "gr-ursaru-x-tzanca-uraganu-eu-plec-cu-ea",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T22:51:07.926821Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul la care se ridică toată sala",
+      "pov": "POV: pleci de la petrecere cu ea",
+      "beat": "Toată sala pe ritm"
+    },
+    "pl": {
+      "lyrics": "Refren, przy którym wstaje cała sala",
+      "pov": "POV: wychodzisz z imprezy z nią",
+      "beat": "Cała sala w rytm"
+    },
+    "tr": {
+      "lyrics": "Bütün salonu ayağa kaldıran nakarat",
+      "pov": "POV: partiden onunla çıkıyorsun",
+      "beat": "Bütün salon ritme"
+    },
+    "bg": {
+      "lyrics": "Припевът, на който става цялата зала",
+      "pov": "POV: тръгваш си от купона с нея",
+      "beat": "Цялата зала в ритъм"
+    }
+  }
+}

@@ -3,6 +3,10 @@ import { creditFor } from "@/lib/credits";
 import {
   BacktestSchema,
   BaselinesSchema,
+  ExplainSchema,
+  type Explain,
+  LyricsSchema,
+  type Lyrics,
   MarketsSchema,
   type Markets,
   type Baselines,
@@ -52,7 +56,16 @@ function liveEnabled(): boolean {
   return API_URL !== "" && Date.now() >= liveDownUntil && backendReachable();
 }
 
-function markLiveDown(): void {
+/** The backend answered with an error status: it is up, so this must not switch the whole site to the cache. */
+class HttpError extends Error {
+  constructor(public status: number, message: string) {
+    super(message);
+  }
+}
+
+/** Only unreachable / timed-out / 5xx backends trip the breaker; a 404 (e.g. no UGC for a new upload) does not. */
+function markLiveDown(err?: unknown): void {
+  if (err instanceof HttpError && err.status < 500) return;
   liveDownUntil = Date.now() + BREAKER_MS;
 }
 
@@ -62,7 +75,7 @@ async function fetchWithTimeout<T>(url: string, read: (r: Response) => Promise<T
   const timer = setTimeout(() => ctrl.abort(), ms);
   try {
     const res = await fetch(url, { signal: ctrl.signal, cache: "no-store" });
-    if (!res.ok) throw new Error(`${res.status} ${res.statusText} for ${url}`);
+    if (!res.ok) throw new HttpError(res.status, `${res.status} ${res.statusText} for ${url}`);
     return await read(res);
   } finally {
     clearTimeout(timer);
@@ -79,7 +92,10 @@ function cacheMeta(): Promise<CacheMeta> {
   metaPromise ??= fetch("/cache/meta.json", { cache: "no-store" })
     .then((r): Promise<Partial<CacheMeta>> | Partial<CacheMeta> => (r.ok ? r.json() : {}))
     .then((m) => ({ sample: m.sample !== false, imported: m.imported ?? {} }))
-    .catch(() => ({ sample: true, imported: {} }));
+    .catch(() => {
+      metaPromise = null; // try again next time instead of keeping the failure for the whole session
+      return { sample: true, imported: {} };
+    });
   return metaPromise;
 }
 
@@ -99,7 +115,7 @@ async function load<T>(livePath: string, cacheFile: string, schema: ZodType<T>, 
       console.error(`[api] ${livePath} failed validation`, parsed.error.issues);
     } catch (err) {
       console.warn(`[api] live ${livePath} failed → cache`, err);
-      markLiveDown();
+      markLiveDown(err);
     }
   }
 
@@ -160,7 +176,7 @@ async function importedSongs(): Promise<Song[]> {
 }
 
 /** Songs picked for the showcase, listed first in this order; then the other Global Records songs, then the rest. */
-const FEATURED = ["gr-inna-x-sean-paul-up", "gr-minelli-rampampam", "dharia-sugar-brownies"];
+const FEATURED = ["gr-inna-x-sean-paul-up", "gr-minelli-rampampam"];
 function showcaseOrder(songs: Song[]): Song[] {
   const rank = (s: Song) => {
     const f = FEATURED.indexOf(s.id);
@@ -220,8 +236,14 @@ export function audioKey(id: string, start: number, end: number): string {
 let audioIndexPromise: Promise<Record<string, string>> | null = null;
 function audioIndex(): Promise<Record<string, string>> {
   audioIndexPromise ??= fetch("/cache/audio/index.json", { cache: "no-store" })
-    .then((r) => (r.ok ? (r.json() as Promise<Record<string, string>>) : {}))
-    .catch(() => ({}));
+    .then((r) => {
+      if (!r.ok) audioIndexPromise = null; // retry next time
+      return r.ok ? (r.json() as Promise<Record<string, string>>) : {};
+    })
+    .catch(() => {
+      audioIndexPromise = null;
+      return {};
+    });
   return audioIndexPromise;
 }
 
@@ -241,7 +263,7 @@ export async function getAudioWindow(id: string, start: number, end: number): Pr
       return { url, source: "live", revoke: () => URL.revokeObjectURL(url) };
     } catch (err) {
       console.warn("[api] live audio failed → cache", err);
-      markLiveDown();
+      markLiveDown(err);
     }
   }
   const file = (await audioIndex())[audioKey(id, start, end)];
@@ -251,4 +273,68 @@ export async function getAudioWindow(id: string, start: number, end: number): Pr
 
 function fmtKey(id: string, start: number, end: number): string {
   return `${id} ${start}s–${end}s`;
+}
+
+// ---- explanations ----------------------------------------------------------
+
+/** What the engine heard in each candidate window. Imported songs have no backend features, so none. */
+export function getExplain(id: string): Promise<Loaded<Explain>> {
+  return once(`explain:${id}`, async () => {
+    if (id in (await cacheMeta()).imported) throw new Error("No explanation for imported songs");
+    // Not load(): a missing explanation (404) must not mark the whole backend as down.
+    if (liveEnabled()) {
+      try {
+        const body = await fetchWithTimeout(`${API_URL}/songs/${encodeURIComponent(id)}/explain`, (r) => r.json() as Promise<unknown>, 4000);
+        const parsed = ExplainSchema.safeParse(body);
+        if (parsed.success) return { data: parsed.data, source: "live" as const, sample: false };
+      } catch {
+        /* fall through to the cache */
+      }
+    }
+    return loadCached(`explain-${id}.json`, ExplainSchema);
+  });
+}
+
+// ---- live upload -----------------------------------------------------------
+
+const ANALYZE_TIMEOUT_MS = 180_000; // a 300 MB video upload + audio extraction
+
+/** Can this browser reach the backend for a live upload? (Phones on the LAN can't reach "localhost".) */
+export function canAnalyze(): boolean {
+  return API_URL !== "" && backendReachable();
+}
+
+/**
+ * POST the file to the backend's /analyze. Uploads are cached by content hash on the backend, so the
+ * report page can then load /songs/<id> and its audio like any catalogue song.
+ */
+export async function analyzeUpload(file: File): Promise<SongDetail> {
+  if (!canAnalyze()) throw new Error("Live analysis needs the backend (NEXT_PUBLIC_API_URL) on this laptop");
+  const form = new FormData();
+  form.append("audio", file, file.name);
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), ANALYZE_TIMEOUT_MS);
+  try {
+    const res = await fetch(`${API_URL}/analyze`, { method: "POST", body: form, signal: ctrl.signal, cache: "no-store" });
+    const body = (await res.json().catch(() => null)) as unknown;
+    if (!res.ok) {
+      const detail = body && typeof body === "object" && "detail" in body ? String((body as { detail: unknown }).detail) : res.statusText;
+      throw new Error(detail);
+    }
+    const parsed = SongDetailSchema.safeParse(body);
+    if (!parsed.success) throw new Error("The backend's answer does not match the data contract");
+    liveDownUntil = 0; // it answered: make sure the report page asks it too
+    memo.set(`song:${parsed.data.id}`, Promise.resolve({ data: parsed.data, source: "live" as const, sample: false }));
+    return parsed.data;
+  } catch (e) {
+    if (e instanceof DOMException && e.name === "AbortError") throw new Error("Analysis took longer than 3 min");
+    throw e;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+/** Lyrics with timestamps for the demo songs: local cache only (scripts/transcribe.py). */
+export function getLyrics(id: string): Promise<Loaded<Lyrics>> {
+  return once(`lyrics:${id}`, () => loadCached(`lyrics-${id}.json`, LyricsSchema));
 }

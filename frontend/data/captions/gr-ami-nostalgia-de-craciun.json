@@ -1,0 +1,28 @@
+{
+  "songId": "gr-ami-nostalgia-de-craciun",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Miros de cozonac și dor de cei dragi",
+      "pov": "POV: împodobești bradul cu mama",
+      "beat": "Fulgi, lumini și play"
+    },
+    "pl": {
+      "lyrics": "Zapach ciasta i tęsknota za bliskimi",
+      "pov": "POV: ubierasz choinkę z mamą",
+      "beat": "Płatki, światła i play"
+    },
+    "tr": {
+      "lyrics": "Çörek kokusu ve sevdiklerime özlem",
+      "pov": "POV: annenle ağacı süslüyorsun",
+      "beat": "Kar, ışıklar ve play"
+    },
+    "bg": {
+      "lyrics": "Аромат на козунак и копнеж по близките",
+      "pov": "POV: украсяваш елхата с мама",
+      "beat": "Снежинки, светлини и play"
+    }
+  }
+}

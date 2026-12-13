@@ -1,0 +1,41 @@
+{
+  "songId": "gr-olivia-addams-im-lost",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 31.32,
+      "end": 46.32,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 89% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    },
+    {
+      "rank": 2,
+      "start": 50.5,
+      "end": 65.5,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 3,
+      "start": 39.98,
+      "end": 54.98,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 93% of the song."
+        }
+      ],
+      "summary": "One of the loudest parts"
+    }
+  ]
+}

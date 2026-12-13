@@ -1,0 +1,28 @@
+{
+  "songId": "gr-alina-eremia-tatuaj",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Te port pe piele, nu te pot șterge",
+      "pov": "POV: încă îi porți numele pe suflet",
+      "beat": "Arată-ți stilul"
+    },
+    "pl": {
+      "lyrics": "Noszę cię na skórze, nie da się zmazać",
+      "pov": "POV: wciąż nosisz jego imię w sercu",
+      "beat": "Pokaż swój styl"
+    },
+    "tr": {
+      "lyrics": "Seni tenimde taşıyorum, silemem",
+      "pov": "POV: adı hâlâ ruhunda yazılı",
+      "beat": "Tarzını göster"
+    },
+    "bg": {
+      "lyrics": "Нося те на кожата си, не мога да те изтрия",
+      "pov": "POV: още носиш името му в душата си",
+      "beat": "Покажи стила си"
+    }
+  }
+}

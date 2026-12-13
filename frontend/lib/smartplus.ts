@@ -12,7 +12,7 @@ export const MARKETS = ["ro", "pl", "tr", "bg"] as const;
 export type Market = (typeof MARKETS)[number];
 export const CSV_COLUMNS = ["ad_name", "language", "country", "clip_file", "caption"] as const;
 
-export type SmartPlusRow = Record<(typeof CSV_COLUMNS)[number], string> & { src: string };
+export type SmartPlusRow = Record<(typeof CSV_COLUMNS)[number], string> & { src: string; poster: string };
 
 export function isMarket(x: string | null): x is Market {
   return !!x && (MARKETS as readonly string[]).includes(x);
@@ -30,10 +30,12 @@ export function smartPlusRows(m: ClipManifest, market: Market): SmartPlusRow[] {
       clip_file: `${m.songId}_${c.country}_${c.template}.mp4`,
       caption: c.caption,
       src: c.file,
+      poster: c.poster,
     }));
 }
 
-const q = (s: string) => `"${s.replace(/"/g, '""')}"`;
+// Cells starting with = + - @ (or tab/CR) run as formulas in Excel/Sheets: prefix ' so they stay text.
+const q = (s: string) => `"${(/^[=+\-@＠\t\r]/.test(s) ? "'" + s : s).replace(/"/g, '""')}"`;
 
 /** UTF-8 with BOM + CRLF, every field quoted: opens with correct diacritics in Excel and Sheets. */
 export function smartPlusCsv(rows: SmartPlusRow[]): string {

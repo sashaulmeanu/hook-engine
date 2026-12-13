@@ -1,0 +1,45 @@
+{
+  "songId": "investigations",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 19.64,
+      "end": 34.64,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 2,
+      "start": 27.24,
+      "end": 42.24,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 27% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "Starts on a section change + energy jumps in"
+    },
+    {
+      "rank": 3,
+      "start": 37.34,
+      "end": 52.34,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    }
+  ]
+}

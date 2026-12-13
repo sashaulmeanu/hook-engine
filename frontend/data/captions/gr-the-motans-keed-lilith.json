@@ -1,0 +1,28 @@
+{
+  "songId": "gr-the-motans-keed-lilith",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Frumusețe întunecată, greu de uitat",
+      "pov": "POV: știi că e o greșeală și tot rămâi",
+      "beat": "Lasă basul să lovească"
+    },
+    "pl": {
+      "lyrics": "Mroczne piękno, trudne do zapomnienia",
+      "pov": "POV: wiesz, że to błąd, a i tak zostajesz",
+      "beat": "Niech bas uderzy"
+    },
+    "tr": {
+      "lyrics": "Unutması zor, karanlık bir güzellik",
+      "pov": "POV: hata olduğunu biliyorsun ama kalıyorsun",
+      "beat": "Bası hisset"
+    },
+    "bg": {
+      "lyrics": "Тъмна красота, трудна за забравяне",
+      "pov": "POV: знаеш, че е грешка, но оставаш",
+      "beat": "Остави баса да удари"
+    }
+  }
+}

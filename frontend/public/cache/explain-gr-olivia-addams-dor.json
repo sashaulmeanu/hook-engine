@@ -1,0 +1,49 @@
+{
+  "songId": "gr-olivia-addams-dor",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 41.26,
+      "end": 56.26,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 100% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 33.46,
+      "end": 48.46,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 84% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Voice-forward"
+    },
+    {
+      "rank": 3,
+      "start": 56.63,
+      "end": 71.63,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 78% of the song."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 47% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "One of the loudest parts + starts on a section change"
+    }
+  ]
+}

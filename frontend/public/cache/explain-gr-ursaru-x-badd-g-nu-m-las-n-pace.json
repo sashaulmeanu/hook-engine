@@ -1,0 +1,49 @@
+{
+  "songId": "gr-ursaru-x-badd-g-nu-m-las-n-pace",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 48.69,
+      "end": 63.69,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 2,
+      "start": 56.28,
+      "end": 71.28,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 96% of the song, easy to lip-sync."
+        },
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Voice-forward + has the loudest bar"
+    },
+    {
+      "rank": 3,
+      "start": 28.49,
+      "end": 43.49,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 84% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    }
+  ]
+}

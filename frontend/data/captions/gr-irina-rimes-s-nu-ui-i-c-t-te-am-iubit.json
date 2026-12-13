@@ -1,0 +1,28 @@
+{
+  "songId": "gr-irina-rimes-s-nu-ui-i-c-t-te-am-iubit",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Păstrează-mă undeva, în amintiri",
+      "pov": "POV: îți iei rămas-bun cu ochii în lacrimi",
+      "beat": "Ascult-o până la capăt"
+    },
+    "pl": {
+      "lyrics": "Zachowaj mnie gdzieś we wspomnieniach",
+      "pov": "POV: żegnasz się ze łzami w oczach",
+      "beat": "Posłuchaj do samego końca"
+    },
+    "tr": {
+      "lyrics": "Beni anılarında bir yerde sakla",
+      "pov": "POV: gözlerin dolu dolu veda ediyorsun",
+      "beat": "Sonuna kadar dinle"
+    },
+    "bg": {
+      "lyrics": "Запази ме някъде в спомените си",
+      "pov": "POV: сбогуваш се със сълзи в очите",
+      "beat": "Изслушай я докрай"
+    }
+  }
+}

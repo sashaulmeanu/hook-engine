@@ -1,0 +1,49 @@
+{
+  "songId": "gr-the-motans-feat-irina-rimes-poem",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 52.08,
+      "end": 67.08,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 78% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 98% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 44.21,
+      "end": 59.21,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 3,
+      "start": 59.95,
+      "end": 74.95,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 92% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 89% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "One of the loudest parts + voice-forward"
+    }
+  ]
+}

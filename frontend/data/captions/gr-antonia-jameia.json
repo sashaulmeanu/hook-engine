@@ -1,0 +1,28 @@
+{
+  "songId": "gr-antonia-jameia",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Ritmul ăsta îmi aprinde toată seara",
+      "pov": "POV: intri în club și toți se întorc",
+      "beat": "Foc pe ringul de dans"
+    },
+    "pl": {
+      "lyrics": "Ten rytm rozpala cały mój wieczór",
+      "pov": "POV: wchodzisz do klubu i wszyscy patrzą",
+      "beat": "Ogień na parkiecie"
+    },
+    "tr": {
+      "lyrics": "Bu ritim bütün gecemi ateşliyor",
+      "pov": "POV: kulübe giriyorsun, herkes dönüp bakıyor",
+      "beat": "Pistte ateş"
+    },
+    "bg": {
+      "lyrics": "Този ритъм пали цялата ми вечер",
+      "pov": "POV: влизаш в клуба и всички се обръщат",
+      "beat": "Огън на дансинга"
+    }
+  }
+}

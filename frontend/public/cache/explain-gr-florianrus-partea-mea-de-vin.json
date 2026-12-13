@@ -1,0 +1,41 @@
+{
+  "songId": "gr-florianrus-partea-mea-de-vin",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 32.16,
+      "end": 47.16,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 2,
+      "start": 43,
+      "end": 58,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 75% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Voice-forward"
+    },
+    {
+      "rank": 3,
+      "start": 92.56,
+      "end": 107.56,
+      "reasons": [
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        }
+      ],
+      "summary": "Has the loudest bar"
+    }
+  ]
+}

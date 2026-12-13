@@ -1,0 +1,49 @@
+{
+  "songId": "gr-inna-x-sean-paul-up",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 29.14,
+      "end": 44.14,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        }
+      ],
+      "summary": "First time the hook arrives"
+    },
+    {
+      "rank": 2,
+      "start": 38.94,
+      "end": 53.94,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 88% of it)."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 43% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "It comes back later + starts on a section change"
+    },
+    {
+      "rank": 3,
+      "start": 83.01,
+      "end": 98.01,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 82% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Voice-forward"
+    }
+  ]
+}

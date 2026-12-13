@@ -1,0 +1,28 @@
+{
+  "songId": "gr-irina-rimes-beau",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Pahar după pahar, tot la tine mă gândesc",
+      "pov": "POV: bar, prietenele și un dor care nu trece",
+      "beat": "Cântă cu paharul sus"
+    },
+    "pl": {
+      "lyrics": "Kieliszek za kieliszkiem, wciąż myślę o tobie",
+      "pov": "POV: bar, przyjaciółki i tęsknota, która nie mija",
+      "beat": "Śpiewaj z kieliszkiem w górze"
+    },
+    "tr": {
+      "lyrics": "Kadeh kadeh, hep seni düşünüyorum",
+      "pov": "POV: bar, kız arkadaşlar ve geçmeyen bir özlem",
+      "beat": "Kadehle birlikte söyle"
+    },
+    "bg": {
+      "lyrics": "Чаша след чаша, все за теб мисля",
+      "pov": "POV: бар, приятелките и мъка, която не минава",
+      "beat": "Пей с вдигната чаша"
+    }
+  }
+}

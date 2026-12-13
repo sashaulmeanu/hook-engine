@@ -1,0 +1,28 @@
+{
+  "songId": "gr-carlas-dreams-x-emaa-n-aud",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Scuzele tale nu mai ajung la mine",
+      "pov": "POV: el îți explică iar de ce a întârziat",
+      "beat": "Mai tare, mai tare"
+    },
+    "pl": {
+      "lyrics": "Twoje wymówki już do mnie nie docierają",
+      "pov": "POV: znowu tłumaczy, czemu się spóźnił",
+      "beat": "Głośniej, jeszcze głośniej"
+    },
+    "tr": {
+      "lyrics": "Bahanelerin artık bana ulaşmıyor",
+      "pov": "POV: yine neden geç kaldığını açıklıyor",
+      "beat": "Sesi daha da aç"
+    },
+    "bg": {
+      "lyrics": "Извиненията ти вече не стигат до мен",
+      "pov": "POV: пак обяснява защо е закъснял",
+      "beat": "По-силно, още по-силно"
+    }
+  }
+}

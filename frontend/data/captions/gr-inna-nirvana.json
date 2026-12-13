@@ -1,0 +1,28 @@
+{
+  "songId": "gr-inna-nirvana",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Fericirea are gust de vară",
+      "pov": "POV: ești exact unde trebuie să fii",
+      "beat": "Pierde-te în muzică"
+    },
+    "pl": {
+      "lyrics": "Szczęście smakuje latem",
+      "pov": "POV: jesteś dokładnie tam, gdzie powinnaś",
+      "beat": "Zatrać się w muzyce"
+    },
+    "tr": {
+      "lyrics": "Mutluluğun tadı yaz gibi",
+      "pov": "POV: tam olman gereken yerdesin",
+      "beat": "Müzikte kaybol"
+    },
+    "bg": {
+      "lyrics": "Щастието има вкус на лято",
+      "pov": "POV: точно там си, където трябва да си",
+      "beat": "Изгуби се в музиката"
+    }
+  }
+}

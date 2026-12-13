@@ -1,0 +1,28 @@
+{
+  "songId": "gr-nicole-cherry-numai-una",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Unică și de neînlocuit",
+      "pov": "POV: știi exact cât valorezi",
+      "beat": "Fă-ți intrarea"
+    },
+    "pl": {
+      "lyrics": "Jedyna i niezastąpiona",
+      "pov": "POV: dokładnie wiesz, ile jesteś warta",
+      "beat": "Zrób wejście"
+    },
+    "tr": {
+      "lyrics": "Eşsiz ve yeri doldurulamaz",
+      "pov": "POV: kendi değerini çok iyi biliyorsun",
+      "beat": "Girişini yap"
+    },
+    "bg": {
+      "lyrics": "Единствена и незаменима",
+      "pov": "POV: знаеш точно колко струваш",
+      "beat": "Направи си входа"
+    }
+  }
+}

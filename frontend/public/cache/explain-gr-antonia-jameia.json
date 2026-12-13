@@ -1,0 +1,45 @@
+{
+  "songId": "gr-antonia-jameia",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 56.35,
+      "end": 71.36,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 2,
+      "start": 78.53,
+      "end": 93.53,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 83% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    },
+    {
+      "rank": 3,
+      "start": 89.61,
+      "end": 104.61,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 90% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 87% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    }
+  ]
+}

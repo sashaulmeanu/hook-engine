@@ -1,0 +1,28 @@
+{
+  "songId": "gr-ursaru-x-badd-g-nu-m-las-n-pace",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:21:42Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Gândul la tine nu-mi dă liniște",
+      "pov": "POV: e 3 dimineața și tot la ea te gândești",
+      "beat": "Dă-i play și uită"
+    },
+    "pl": {
+      "lyrics": "Myśl o tobie nie daje mi spokoju",
+      "pov": "POV: jest 3 w nocy, a ty wciąż myślisz o niej",
+      "beat": "Włącz i zapomnij"
+    },
+    "tr": {
+      "lyrics": "Seni düşünmek bana huzur vermiyor",
+      "pov": "POV: saat gecenin 3'ü ve hâlâ onu düşünüyorsun",
+      "beat": "Oynat ve unut"
+    },
+    "bg": {
+      "lyrics": "Мисълта за теб не ми дава покой",
+      "pov": "POV: 3 сутринта е, а още мислиш за нея",
+      "beat": "Пусни и забрави"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "songId": "gr-dj-project-privirea-ta",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 70.75,
+      "end": 85.75,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 2,
+      "start": 116.56,
+      "end": 131.56,
+      "reasons": [
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        }
+      ],
+      "summary": "Has the loudest bar"
+    },
+    {
+      "rank": 3,
+      "start": 57.93,
+      "end": 72.93,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 70% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 76% of the song."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    }
+  ]
+}

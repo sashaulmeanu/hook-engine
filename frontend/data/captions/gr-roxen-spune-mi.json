@@ -1,0 +1,28 @@
+{
+  "songId": "gr-roxen-spune-mi",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Am nevoie doar de adevăr",
+      "pov": "POV: aștepți un răspuns care nu mai vine",
+      "beat": "Pune-o la miezul nopții"
+    },
+    "pl": {
+      "lyrics": "Potrzebuję tylko prawdy",
+      "pov": "POV: czekasz na odpowiedź, która nie przychodzi",
+      "beat": "Puść ją o północy"
+    },
+    "tr": {
+      "lyrics": "Sadece gerçeğe ihtiyacım var",
+      "pov": "POV: hiç gelmeyen bir cevabı bekliyorsun",
+      "beat": "Gece yarısı aç"
+    },
+    "bg": {
+      "lyrics": "Трябва ми само истината",
+      "pov": "POV: чакаш отговор, който не идва",
+      "beat": "Пусни я в полунощ"
+    }
+  }
+}

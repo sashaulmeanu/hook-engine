@@ -1,0 +1,28 @@
+{
+  "songId": "gr-alina-eremia-a-fost-o-nebunie",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Ce seară, încă nu-mi vine să cred",
+      "pov": "POV: îți revii a doua zi după petrecere",
+      "beat": "Dă-i volum la maxim"
+    },
+    "pl": {
+      "lyrics": "Co za wieczór, wciąż nie mogę uwierzyć",
+      "pov": "POV: dochodzisz do siebie dzień po imprezie",
+      "beat": "Podkręć na maksa"
+    },
+    "tr": {
+      "lyrics": "Ne akşamdı, hâlâ inanamıyorum",
+      "pov": "POV: partiden sonraki gün kendine geliyorsun",
+      "beat": "Sesi sonuna kadar aç"
+    },
+    "bg": {
+      "lyrics": "Каква вечер, още не мога да повярвам",
+      "pov": "POV: идваш на себе си ден след купона",
+      "beat": "Усили до дупка"
+    }
+  }
+}

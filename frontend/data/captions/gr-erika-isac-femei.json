@@ -1,0 +1,28 @@
+{
+  "songId": "gr-erika-isac-femei",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T22:51:07.926821Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Pentru toate fetele care știu ce vor",
+      "pov": "POV: tu și fetele în seara asta",
+      "beat": "Fetele pe ritm"
+    },
+    "pl": {
+      "lyrics": "Dla dziewczyn, które wiedzą, czego chcą",
+      "pov": "POV: ty i dziewczyny dziś wieczorem",
+      "beat": "Dziewczyny w rytm"
+    },
+    "tr": {
+      "lyrics": "Ne istediğini bilen tüm kızlar için",
+      "pov": "POV: bu gece sen ve kızlar",
+      "beat": "Kızlar ritme"
+    },
+    "bg": {
+      "lyrics": "За всички момичета, които знаят какво искат",
+      "pov": "POV: ти и момичетата тази вечер",
+      "beat": "Момичетата в ритъм"
+    }
+  }
+}

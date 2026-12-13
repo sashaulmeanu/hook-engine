@@ -1,0 +1,28 @@
+{
+  "songId": "gr-dj-project-x-jo-ultimul-sarut",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Un rămas-bun pe care nu-l uiți",
+      "pov": "POV: îl ții de mână fără să-i spui adio",
+      "beat": "Ascult-o cu ochii închiși"
+    },
+    "pl": {
+      "lyrics": "Pożegnanie, którego nie zapomnisz",
+      "pov": "POV: trzymasz go za rękę, nie mówiąc żegnaj",
+      "beat": "Słuchaj z zamkniętymi oczami"
+    },
+    "tr": {
+      "lyrics": "Unutamayacağın bir veda",
+      "pov": "POV: elini tutuyorsun ama veda etmiyorsun",
+      "beat": "Gözlerini kapatıp dinle"
+    },
+    "bg": {
+      "lyrics": "Сбогуване, което не забравяш",
+      "pov": "POV: държиш ръката му, без да кажеш сбогом",
+      "beat": "Слушай със затворени очи"
+    }
+  }
+}

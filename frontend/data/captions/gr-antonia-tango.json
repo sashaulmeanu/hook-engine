@@ -1,0 +1,28 @@
+{
+  "songId": "gr-antonia-tango",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Pasiune în fiecare pas pe care-l facem",
+      "pov": "POV: privirile voastre se întâlnesc pe ring",
+      "beat": "Prinde-mi mâna și hai"
+    },
+    "pl": {
+      "lyrics": "Namiętność w każdym naszym kroku",
+      "pov": "POV: wasze spojrzenia spotykają się na parkiecie",
+      "beat": "Złap mnie za rękę"
+    },
+    "tr": {
+      "lyrics": "Attığımız her adımda tutku",
+      "pov": "POV: pistte bakışlarınız buluşuyor",
+      "beat": "Elimi tut ve gel"
+    },
+    "bg": {
+      "lyrics": "Страст във всяка наша стъпка",
+      "pov": "POV: погледите ви се срещат на дансинга",
+      "beat": "Хвани ръката ми"
+    }
+  }
+}

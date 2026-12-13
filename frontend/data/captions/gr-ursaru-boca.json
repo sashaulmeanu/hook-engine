@@ -1,0 +1,28 @@
+{
+  "songId": "gr-ursaru-boca",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Un sărut care aprinde toată vara",
+      "pov": "POV: vă priviți peste ring toată noaptea",
+      "beat": "Mișcă-te fără oprire"
+    },
+    "pl": {
+      "lyrics": "Pocałunek, który rozpala całe lato",
+      "pov": "POV: patrzycie na siebie przez cały parkiet",
+      "beat": "Ruszaj się bez przerwy"
+    },
+    "tr": {
+      "lyrics": "Bütün yazı tutuşturan bir öpücük",
+      "pov": "POV: bütün gece pistin öbür ucundan bakışıyorsunuz",
+      "beat": "Durmadan hareket et"
+    },
+    "bg": {
+      "lyrics": "Целувка, която пали цялото лято",
+      "pov": "POV: цяла нощ се гледате през дансинга",
+      "beat": "Движи се без спиране"
+    }
+  }
+}

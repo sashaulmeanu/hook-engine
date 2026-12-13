@@ -1,0 +1,28 @@
+{
+  "songId": "gr-ami-nostalgia",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Amintirile noastre încă mă țin treaz",
+      "pov": "POV: găsești poze vechi cu voi doi",
+      "beat": "Pune-o încă o dată"
+    },
+    "pl": {
+      "lyrics": "Nasze wspomnienia wciąż nie dają mi spać",
+      "pov": "POV: znajdujesz wasze stare zdjęcia",
+      "beat": "Puść to jeszcze raz"
+    },
+    "tr": {
+      "lyrics": "Anılarımız hâlâ uyutmuyor beni",
+      "pov": "POV: ikinizin eski fotoğraflarını buluyorsun",
+      "beat": "Bir kez daha çal"
+    },
+    "bg": {
+      "lyrics": "Спомените ни още не ме оставят да спя",
+      "pov": "POV: намираш ваши стари снимки",
+      "beat": "Пусни я още веднъж"
+    }
+  }
+}

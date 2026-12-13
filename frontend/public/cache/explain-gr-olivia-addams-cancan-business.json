@@ -1,0 +1,57 @@
+{
+  "songId": "gr-olivia-addams-cancan-business",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 31.21,
+      "end": 46.21,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 100% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 77% of the song, easy to lip-sync."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 41.87,
+      "end": 56.87,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 3,
+      "start": 50.27,
+      "end": 65.27,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 87% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 84% of the song, easy to lip-sync."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "One of the loudest parts + voice-forward"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "songId": "gr-florianrus-pur-fic-iune",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T18:28:57Z",
+  "items": [
+    {
+      "videoId": "uysBhKg9d-E",
+      "title": "Florian Rus - Pură ficțiune | cover",
+      "channel": "Ionela",
+      "views": 694,
+      "duration": 61,
+      "url": "https://www.youtube.com/watch?v=uysBhKg9d-E"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 694
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

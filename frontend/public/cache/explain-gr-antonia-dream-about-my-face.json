@@ -1,0 +1,45 @@
+{
+  "songId": "gr-antonia-dream-about-my-face",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 58.91,
+      "end": 73.91,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 84% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    },
+    {
+      "rank": 2,
+      "start": 49.67,
+      "end": 64.67,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 79% of it)."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 47% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "It comes back later + energy jumps in"
+    },
+    {
+      "rank": 3,
+      "start": 40.36,
+      "end": 55.36,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    }
+  ]
+}

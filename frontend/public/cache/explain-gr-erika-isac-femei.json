@@ -1,0 +1,53 @@
+{
+  "songId": "gr-erika-isac-femei",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 28.54,
+      "end": 43.54,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    },
+    {
+      "rank": 2,
+      "start": 20.97,
+      "end": 35.97,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 80% of it)."
+        },
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 70% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "It comes back later + has the loudest bar"
+    },
+    {
+      "rank": 3,
+      "start": 38.13,
+      "end": 53.13,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 100% of the song, easy to lip-sync."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 32% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "Voice-forward + energy jumps in"
+    }
+  ]
+}

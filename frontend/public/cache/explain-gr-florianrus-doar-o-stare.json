@@ -1,0 +1,57 @@
+{
+  "songId": "gr-florianrus-doar-o-stare",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 54.94,
+      "end": 69.94,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 84% of it)."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "It comes back later + starts on a section change"
+    },
+    {
+      "rank": 2,
+      "start": 37.48,
+      "end": 52.48,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 85% of the song, easy to lip-sync."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 35% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "Voice-forward + starts on a section change"
+    },
+    {
+      "rank": 3,
+      "start": 46.21,
+      "end": 61.21,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 77% of it)."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 30% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "It comes back later + energy jumps in"
+    }
+  ]
+}

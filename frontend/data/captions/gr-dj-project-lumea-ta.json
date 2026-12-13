@@ -1,0 +1,28 @@
+{
+  "songId": "gr-dj-project-lumea-ta",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Vreau să mă pierd în universul tău",
+      "pov": "POV: te lași dus de ea în altă dimensiune",
+      "beat": "Intră în vibe"
+    },
+    "pl": {
+      "lyrics": "Chcę zgubić się w twoim wszechświecie",
+      "pov": "POV: dajesz się jej porwać do innego wymiaru",
+      "beat": "Wejdź w ten klimat"
+    },
+    "tr": {
+      "lyrics": "Senin evreninde kaybolmak istiyorum",
+      "pov": "POV: başka bir boyuta sürükleniyorsun",
+      "beat": "Havaya gir"
+    },
+    "bg": {
+      "lyrics": "Искам да се изгубя в твоята вселена",
+      "pov": "POV: оставяш я да те отведе в друго измерение",
+      "beat": "Влез във вайба"
+    }
+  }
+}

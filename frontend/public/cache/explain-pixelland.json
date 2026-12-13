@@ -1,0 +1,45 @@
+{
+  "songId": "pixelland",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 101.01,
+      "end": 116.01,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 2,
+      "start": 36.59,
+      "end": 51.59,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 90% of the song, easy to lip-sync."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 79% of the song."
+        }
+      ],
+      "summary": "Voice-forward + one of the loudest parts"
+    },
+    {
+      "rank": 3,
+      "start": 67.62,
+      "end": 82.62,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "songId": "gr-antonia-no-hate",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Doar vibrații bune în jurul meu",
+      "pov": "POV: ignori comentariile răutăcioase",
+      "beat": "Zâmbește și mișcă-te"
+    },
+    "pl": {
+      "lyrics": "Wokół mnie tylko dobre wibracje",
+      "pov": "POV: ignorujesz złośliwe komentarze",
+      "beat": "Uśmiechnij się i ruszaj"
+    },
+    "tr": {
+      "lyrics": "Etrafımda sadece güzel enerji var",
+      "pov": "POV: kötü yorumları umursamıyorsun",
+      "beat": "Gülümse ve hareket et"
+    },
+    "bg": {
+      "lyrics": "Около мен само добри вибрации",
+      "pov": "POV: игнорираш злобните коментари",
+      "beat": "Усмихни се и се движи"
+    }
+  }
+}

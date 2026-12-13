@@ -1,0 +1,28 @@
+{
+  "songId": "gr-erika-isac-macarena",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Vara asta nu se mai termină",
+      "pov": "POV: toată nunta știe coregrafia",
+      "beat": "Toată lumea pe ring"
+    },
+    "pl": {
+      "lyrics": "To lato nigdy się nie skończy",
+      "pov": "POV: całe wesele zna choreografię",
+      "beat": "Wszyscy na parkiet"
+    },
+    "tr": {
+      "lyrics": "Bu yaz hiç bitmeyecek",
+      "pov": "POV: tüm düğün koreografiyi biliyor",
+      "beat": "Herkes piste"
+    },
+    "bg": {
+      "lyrics": "Това лято никога няма да свърши",
+      "pov": "POV: цялата сватба знае хореографията",
+      "beat": "Всички на дансинга"
+    }
+  }
+}

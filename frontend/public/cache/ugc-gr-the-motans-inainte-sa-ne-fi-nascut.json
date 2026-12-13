@@ -1,0 +1,25 @@
+{
+  "songId": "gr-the-motans-inainte-sa-ne-fi-nascut",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T18:16:41Z",
+  "items": [
+    {
+      "videoId": "HX4N-2XZN_I",
+      "title": "( The Motans ) Inainte Sa Ne Fi Nascut - fingerstyle electric guitar cover",
+      "channel": "Vlad Vizitiu",
+      "views": 1722,
+      "duration": 66,
+      "url": "https://www.youtube.com/watch?v=HX4N-2XZN_I"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 1722
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "songId": "gr-inna-caliente",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:44:12Z",
+  "items": [
+    {
+      "videoId": "_xyOApAYRr8",
+      "title": "Inna - Caliente (TikTok Version) | Best part",
+      "channel": "Dev_Muzic",
+      "views": 26600,
+      "duration": 55,
+      "url": "https://www.youtube.com/watch?v=_xyOApAYRr8"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "challenge",
+        "views": 26600
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

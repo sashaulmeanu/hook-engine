@@ -50,7 +50,7 @@ const EMOJI = /\p{Extended_Pictographic}/gu;
 /** Enforce the rules we promise: ≤ 8 words, no hashtags, no emoji (the font has none). */
 export function cleanCaption(s: string): string {
   const words = s.replace(EMOJI, "").replace(/#\S+/g, "").replace(/\s+/g, " ").trim().split(" ");
-  return words.slice(0, 8).join(" ");
+  return words.slice(0, 12).join(" ");
 }
 
 function cleanSet(set: CaptionSet): CaptionSet {

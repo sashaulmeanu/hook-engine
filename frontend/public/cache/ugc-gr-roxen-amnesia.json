@@ -1,0 +1,69 @@
+{
+  "songId": "gr-roxen-amnesia",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T18:08:33Z",
+  "items": [
+    {
+      "videoId": "t4uvO6xFC-U",
+      "title": "ROXEN - Amnesia - First Rehearsal - Romania 🇷🇴 - Eurovision 2021",
+      "channel": "Eurovision Song Contest",
+      "views": 317192,
+      "duration": 58,
+      "url": "https://www.youtube.com/watch?v=t4uvO6xFC-U"
+    },
+    {
+      "videoId": "lUiznisIcdg",
+      "title": "ROXEN - Amnesia - Second Rehearsal - Romania 🇷🇴 - Eurovision 2021",
+      "channel": "Eurovision Song Contest",
+      "views": 305048,
+      "duration": 43,
+      "url": "https://www.youtube.com/watch?v=lUiznisIcdg"
+    },
+    {
+      "videoId": "1I8LsZrZPjo",
+      "title": "Eurovision 2021: ROXEN - Amnesia | Romania Dress Rehearsal",
+      "channel": "EuroVisionary",
+      "views": 16148,
+      "duration": 37,
+      "url": "https://www.youtube.com/watch?v=1I8LsZrZPjo"
+    },
+    {
+      "videoId": "cUEwCG5NSkg",
+      "title": "Roxen - Amnesia (Romania) Second rehearsal live performance at Eurovision 2021",
+      "channel": "DaOneFame",
+      "views": 3803,
+      "duration": 17,
+      "url": "https://www.youtube.com/watch?v=cUEwCG5NSkg"
+    },
+    {
+      "videoId": "TEjwzWj_Lj4",
+      "title": "Roxen- Amnesia (cover)",
+      "channel": "Maria Beyer",
+      "views": 591,
+      "duration": 75,
+      "url": "https://www.youtube.com/watch?v=TEjwzWj_Lj4"
+    },
+    {
+      "videoId": "R1n_u6qL418",
+      "title": "Reaction to Roxen - Amnesia (Eurovision 2021 Romania)",
+      "channel": "ManDarinasMDA",
+      "views": 442,
+      "duration": 52,
+      "url": "https://www.youtube.com/watch?v=R1n_u6qL418"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "live / reaction",
+        "views": 4245
+      },
+      {
+        "format": "cover",
+        "views": 591
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

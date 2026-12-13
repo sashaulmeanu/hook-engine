@@ -1,0 +1,53 @@
+{
+  "songId": "gr-dj-project-x-roxen-parte-din-tine",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 75.09,
+      "end": 90.09,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 95% of the song."
+        },
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 69% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "One of the loudest parts + has the loudest bar"
+    },
+    {
+      "rank": 2,
+      "start": 51.48,
+      "end": 66.48,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 96% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    },
+    {
+      "rank": 3,
+      "start": 42.93,
+      "end": 57.93,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 91% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "First time the hook arrives + energy jumps in"
+    }
+  ]
+}

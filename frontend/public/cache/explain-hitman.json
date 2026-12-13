@@ -1,0 +1,53 @@
+{
+  "songId": "hitman",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 45.56,
+      "end": 60.56,
+      "reasons": [
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        }
+      ],
+      "summary": "Has the loudest bar"
+    },
+    {
+      "rank": 2,
+      "start": 63.16,
+      "end": 78.16,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 88% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 99% of the song."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    },
+    {
+      "rank": 3,
+      "start": 53.57,
+      "end": 68.57,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 91% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 93% of the song."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 29% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    }
+  ]
+}

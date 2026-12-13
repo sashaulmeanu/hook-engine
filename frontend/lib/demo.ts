@@ -1,4 +1,4 @@
-/** The 3-minute stage run: 5 screens, → / ← (or a clicker's PageDown / PageUp) to move. */
+/** The 3-minute stage run: 6 screens, → / ← (or a clicker's PageDown / PageUp) to move. */
 
 export type DemoStep = { n: number; title: string; say: string; href: string };
 
@@ -9,9 +9,10 @@ export function demoSteps(songId: string): DemoStep[] {
   return [
     { n: 1, title: "A hit + the replay curve", say: "15 seconds picked from audio alone. Cyan is where fans actually hit replay.", href: `/song/${s}` },
     { n: 2, title: "Backtest + one honest miss", say: "How often the first pick was right on past songs, and where it was wrong.", href: "/backtest" },
-    { n: 3, title: "The room votes", say: "Scan, pick the 15 s you'd post. Then reveal the engine's pick.", href: `/vote/present?song=${s}` },
-    { n: 4, title: "12 clips, ready to post", say: "3 templates × 4 languages, cut from the predicted window.", href: `/clips?song=${s}` },
-    { n: 5, title: "Hook report + Smart+ export", say: "One page for the label: post these 15 s, export per market.", href: `/report/${s}` },
+    { n: 3, title: "What a wrong hook costs", say: "Same backtest, in money: the budget that rides on the wrong 15 s.", href: "/impact" },
+    { n: 4, title: "The room votes", say: "Scan, pick the 15 s you'd post. Then reveal the engine's pick.", href: `/vote/present?song=${s}` },
+    { n: 5, title: "12 clips, ready to post", say: "3 templates × 4 languages, cut from the predicted window.", href: `/clips?song=${s}` },
+    { n: 6, title: "Hook report + Smart+ export", say: "One page for the label: post these 15 s, export per market.", href: `/report/${s}` },
   ];
 }
 
@@ -29,6 +30,7 @@ export function readDemo(): { song: string } | null {
 
 export function startDemo(song: string): void {
   sessionStorage.setItem(DEMO_STORAGE_KEY, JSON.stringify({ song }));
+  localStorage.removeItem("hookEngine.scoreboard"); // a fresh run starts with an empty vote scoreboard
   window.dispatchEvent(new Event("hookdemo"));
 }
 

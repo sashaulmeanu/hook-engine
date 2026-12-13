@@ -1,0 +1,57 @@
+{
+  "songId": "volatile-reaction",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 27.93,
+      "end": 42.93,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 97% of the song, easy to lip-sync."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 80% of the song."
+        }
+      ],
+      "summary": "First time the hook arrives + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 35.9,
+      "end": 50.9,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 99% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 88% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 75% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    },
+    {
+      "rank": 3,
+      "start": 48.27,
+      "end": 63.27,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    }
+  ]
+}

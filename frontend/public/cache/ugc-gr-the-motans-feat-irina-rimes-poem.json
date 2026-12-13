@@ -1,0 +1,33 @@
+{
+  "songId": "gr-the-motans-feat-irina-rimes-poem",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T18:18:12Z",
+  "items": [
+    {
+      "videoId": "v0yequ6ivBE",
+      "title": "Teaser POEM - The Motans feat. Irina Rimes",
+      "channel": "Global Records",
+      "views": 115161,
+      "duration": 29,
+      "url": "https://www.youtube.com/watch?v=v0yequ6ivBE"
+    },
+    {
+      "videoId": "Oanrk9IqASc",
+      "title": "The Motans feat Irina Rimes - POEM (cover)",
+      "channel": "Cover",
+      "views": 104,
+      "duration": 70,
+      "url": "https://www.youtube.com/watch?v=Oanrk9IqASc"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 104
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

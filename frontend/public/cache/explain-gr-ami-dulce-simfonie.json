@@ -1,0 +1,61 @@
+{
+  "songId": "gr-ami-dulce-simfonie",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 39.73,
+      "end": 54.73,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 85% of the song, easy to lip-sync."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 35% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "Voice-forward + energy jumps in"
+    },
+    {
+      "rank": 2,
+      "start": 32.18,
+      "end": 47.18,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 79% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 98% of the song, easy to lip-sync."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 39% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    },
+    {
+      "rank": 3,
+      "start": 51.08,
+      "end": 66.08,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 89% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 89% of the song."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    }
+  ]
+}

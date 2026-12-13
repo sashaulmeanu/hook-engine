@@ -1,0 +1,28 @@
+{
+  "songId": "gr-alina-eremia-feat-vunk-imbracati-sau-goi",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T22:51:07.926821Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Oricum ar fi, tot noi doi",
+      "pov": "POV: voi doi împotriva lumii",
+      "beat": "Doi pe același ritm"
+    },
+    "pl": {
+      "lyrics": "Cokolwiek się stanie, my dwoje",
+      "pov": "POV: wy dwoje przeciw światu",
+      "beat": "Dwoje w jednym rytmie"
+    },
+    "tr": {
+      "lyrics": "Ne olursa olsun, ikimiz",
+      "pov": "POV: dünyaya karşı siz ikiniz",
+      "beat": "İki kişi aynı ritimde"
+    },
+    "bg": {
+      "lyrics": "Каквото и да стане, ние двамата",
+      "pov": "POV: вие двамата срещу света",
+      "beat": "Двама в един ритъм"
+    }
+  }
+}

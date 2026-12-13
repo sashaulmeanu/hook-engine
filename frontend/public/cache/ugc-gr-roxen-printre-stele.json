@@ -1,0 +1,33 @@
+{
+  "songId": "gr-roxen-printre-stele",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T18:11:47Z",
+  "items": [
+    {
+      "videoId": "DZRSWNoR13c",
+      "title": "Roxen - ,,Călător prin mintea mea\" & ,,Te caut printre stele noaptea\"",
+      "channel": "Music Fan",
+      "views": 1086,
+      "duration": 61,
+      "url": "https://www.youtube.com/watch?v=DZRSWNoR13c"
+    },
+    {
+      "videoId": "OKOJH4sVH2Q",
+      "title": "Roxen - ,,Te caut printre stele noaptea\" (live pe Tik Tok)",
+      "channel": "Music Fan",
+      "views": 356,
+      "duration": 68,
+      "url": "https://www.youtube.com/watch?v=OKOJH4sVH2Q"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "live / reaction",
+        "views": 356
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

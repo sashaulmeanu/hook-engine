@@ -1,0 +1,28 @@
+{
+  "songId": "gr-carlas-dreams-x-blacklist-baila-conmigo",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Ritm latino și foc în priviri",
+      "pov": "POV: vacanță în Spania, noapte pe plajă",
+      "beat": "Mișcă șoldurile"
+    },
+    "pl": {
+      "lyrics": "Latynoski rytm i ogień w oczach",
+      "pov": "POV: wakacje w Hiszpanii, noc na plaży",
+      "beat": "Ruszaj biodrami"
+    },
+    "tr": {
+      "lyrics": "Latin ritmi ve bakışlarda ateş",
+      "pov": "POV: İspanya tatili, sahilde bir gece",
+      "beat": "Kalçalarını salla"
+    },
+    "bg": {
+      "lyrics": "Латино ритъм и огън в погледа",
+      "pov": "POV: ваканция в Испания, нощ на плажа",
+      "beat": "Движи бедрата"
+    }
+  }
+}

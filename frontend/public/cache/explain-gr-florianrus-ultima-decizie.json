@@ -1,0 +1,45 @@
+{
+  "songId": "gr-florianrus-ultima-decizie",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 43.1,
+      "end": 58.1,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 77% of it)."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 41% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "It comes back later + energy jumps in"
+    },
+    {
+      "rank": 2,
+      "start": 52.13,
+      "end": 67.13,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 94% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    },
+    {
+      "rank": 3,
+      "start": 34.11,
+      "end": 49.11,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    }
+  ]
+}

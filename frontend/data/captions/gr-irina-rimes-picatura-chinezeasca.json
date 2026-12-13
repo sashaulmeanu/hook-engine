@@ -1,0 +1,28 @@
+{
+  "songId": "gr-irina-rimes-picatura-chinezeasca",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Puțin câte puțin, mă topești",
+      "pov": "POV: aceeași ceartă, a suta oară",
+      "beat": "Simte ritmul lent"
+    },
+    "pl": {
+      "lyrics": "Krok po kroku mnie wykańczasz",
+      "pov": "POV: ta sama kłótnia, setny raz",
+      "beat": "Poczuj wolny rytm"
+    },
+    "tr": {
+      "lyrics": "Yavaş yavaş beni tüketiyorsun",
+      "pov": "POV: aynı kavga, yüzüncü kez",
+      "beat": "Yavaş ritmi hisset"
+    },
+    "bg": {
+      "lyrics": "Малко по малко ме изтощаваш",
+      "pov": "POV: същият спор за стотен път",
+      "beat": "Усети бавния ритъм"
+    }
+  }
+}

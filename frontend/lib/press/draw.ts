@@ -11,6 +11,8 @@ export type DrawSong = {
   candidates: { rank: number; start: number; end: number; score: number }[];
   replayPeak: TimeWindow | null;
   heatmap: { t: number; v: number }[] | null;
+  /** First of the 3 proposals inside the fans' hit margin (null/absent = none or no label). */
+  hitRank?: number | null;
 };
 
 // Canvas palette (same OKLCH values as the CSS tokens)
@@ -47,6 +49,8 @@ export const peakMax = (peaks: number[], f0: number, f1: number) => {
 };
 
 const first = (s: DrawSong) => [...s.candidates].sort((a, b) => a.rank - b.rank)[0];
+/** The proposal drawn as "our pick": the one that hit (#2/#3) when there is one, else #1. */
+export const shownPick = (s: DrawSong) => (s.hitRank ? s.candidates.find((c) => c.rank === s.hitRank) : undefined) ?? first(s);
 
 /* ========== The deck: record drawn from the song's own waveform ========== */
 // Time runs as a spiral from the rim (0:00) to the run-out (end).
@@ -74,7 +78,7 @@ export function drawRecord(cv: HTMLCanvasElement, song: DrawSong) {
     const f = i - a;
     return (peaks[a] || 0) * (1 - f) + (peaks[a + 1] || 0) * f;
   };
-  const c1 = first(song);
+  const c1 = shownPick(song);
   const fp = song.replayPeak;
   const N = 4600;
   const turns = 34;
@@ -137,7 +141,7 @@ export function drawStrip(cv: HTMLCanvasElement, s: DrawSong) {
   const dur = s.duration || 1;
   const X = (t: number) => (t / dur) * w;
   const fp = s.replayPeak;
-  const c1 = first(s);
+  const c1 = shownPick(s);
   if (fp) {
     const x0 = X(fp.start);
     const x1 = X(fp.end);
@@ -171,6 +175,18 @@ export function drawStrip(cv: HTMLCanvasElement, s: DrawSong) {
     x.strokeStyle = K.promo(1);
     x.lineWidth = 1.5;
     x.strokeRect(X(c1.start) + 0.75, 0.75, X(c1.end) - X(c1.start) - 1.5, h - 1.5);
+    // Not #1: say which proposal this is, so nobody reads it as the first pick.
+    if (c1.rank > 1) {
+      const fs = Math.max(8, Math.min(11, h * 0.5));
+      x.font = `600 ${fs}px ui-monospace, monospace`;
+      const label = `#${c1.rank}`;
+      const tw = x.measureText(label).width + 4;
+      const lx = Math.min(X(c1.start) + 2, w - tw - 1);
+      x.fillStyle = K.promo(1);
+      x.fillRect(lx, 1.5, tw, fs + 2);
+      x.fillStyle = "white";
+      x.fillText(label, lx + 2, fs + 0.5);
+    }
   }
 }
 
@@ -185,7 +201,7 @@ export function drawProof(cv: HTMLCanvasElement, s: DrawSong) {
   const heatTop = h * 0.68;
   const fp = s.replayPeak;
   const cands = [...s.candidates].sort((a, b) => a.rank - b.rank);
-  const c1 = cands[0];
+  const c1 = shownPick(s); // solid box = the proposal that hit (or #1); the others dashed
   if (fp) {
     const x0 = X(fp.start);
     const x1 = X(fp.end);

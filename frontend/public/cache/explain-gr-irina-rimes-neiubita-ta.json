@@ -1,0 +1,53 @@
+{
+  "songId": "gr-irina-rimes-neiubita-ta",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 47.34,
+      "end": 62.34,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 93% of it)."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "It comes back later + starts on a section change"
+    },
+    {
+      "rank": 2,
+      "start": 39.36,
+      "end": 54.36,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 84% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Voice-forward"
+    },
+    {
+      "rank": 3,
+      "start": 90.53,
+      "end": 105.53,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 85% of the song."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 53% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "One of the loudest parts + starts on a section change"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "songId": "gr-carlas-dreams-pana-la-sange",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Ne iubim cu dinții încleștați",
+      "pov": "POV: o iubire care doare, dar n-o lași",
+      "beat": "Dă-i tot ce ai"
+    },
+    "pl": {
+      "lyrics": "Kochamy się z zaciśniętymi zębami",
+      "pov": "POV: miłość boli, ale jej nie puszczasz",
+      "beat": "Daj z siebie wszystko"
+    },
+    "tr": {
+      "lyrics": "Dişlerimizi sıkarak seviyoruz",
+      "pov": "POV: canını yakan ama bırakamadığın bir aşk",
+      "beat": "Her şeyini ver"
+    },
+    "bg": {
+      "lyrics": "Обичаме се със стиснати зъби",
+      "pov": "POV: любов, която боли, но не я пускаш",
+      "beat": "Дай всичко от себе си"
+    }
+  }
+}

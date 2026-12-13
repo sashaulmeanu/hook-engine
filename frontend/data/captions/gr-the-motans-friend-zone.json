@@ -1,0 +1,28 @@
+{
+  "songId": "gr-the-motans-friend-zone",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Mereu aproape, dar niciodată al tău",
+      "pov": "POV: ea îți povestește despre alt băiat",
+      "beat": "Cântă refrenul cu noi"
+    },
+    "pl": {
+      "lyrics": "Zawsze blisko, ale nigdy twój",
+      "pov": "POV: opowiada ci o innym chłopaku",
+      "beat": "Śpiewaj refren z nami"
+    },
+    "tr": {
+      "lyrics": "Hep yakınındayım ama asla senin değilim",
+      "pov": "POV: sana başka bir çocuktan bahsediyor",
+      "beat": "Nakaratı bizimle söyle"
+    },
+    "bg": {
+      "lyrics": "Винаги близо, но никога твой",
+      "pov": "POV: тя ти разказва за друго момче",
+      "beat": "Пей припева с нас"
+    }
+  }
+}

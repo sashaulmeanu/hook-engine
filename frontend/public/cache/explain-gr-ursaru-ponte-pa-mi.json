@@ -1,0 +1,41 @@
+{
+  "songId": "gr-ursaru-ponte-pa-mi",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 23.61,
+      "end": 38.62,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        }
+      ],
+      "summary": "First time the hook arrives"
+    },
+    {
+      "rank": 2,
+      "start": 32.09,
+      "end": 47.09,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 92% of the song."
+        }
+      ],
+      "summary": "One of the loudest parts"
+    },
+    {
+      "rank": 3,
+      "start": 46.9,
+      "end": 61.9,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    }
+  ]
+}

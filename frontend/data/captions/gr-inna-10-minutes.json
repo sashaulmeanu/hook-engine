@@ -1,0 +1,28 @@
+{
+  "songId": "gr-inna-10-minutes",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Un singur moment poate schimba tot",
+      "pov": "POV: v-ați cunoscut și simți scântei",
+      "beat": "Pornește petrecerea"
+    },
+    "pl": {
+      "lyrics": "Jedna chwila może zmienić wszystko",
+      "pov": "POV: dopiero się poznaliście i czujesz iskry",
+      "beat": "Rozkręć imprezę"
+    },
+    "tr": {
+      "lyrics": "Tek bir an her şeyi değiştirebilir",
+      "pov": "POV: yeni tanıştınız ve kıvılcımlar var",
+      "beat": "Partiyi başlat"
+    },
+    "bg": {
+      "lyrics": "Един миг може да промени всичко",
+      "pov": "POV: току-що се запознахте и има искри",
+      "beat": "Започни купона"
+    }
+  }
+}

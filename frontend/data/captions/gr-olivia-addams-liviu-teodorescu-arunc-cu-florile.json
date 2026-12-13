@@ -1,0 +1,28 @@
+{
+  "songId": "gr-olivia-addams-liviu-teodorescu-arunc-cu-florile",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Iubirea s-a dus, iar eu merg mai departe",
+      "pov": "POV: ai ales să pleci cu capul sus",
+      "beat": "Leagănă-te pe ritm"
+    },
+    "pl": {
+      "lyrics": "Miłość odeszła, a ja idę dalej",
+      "pov": "POV: odchodzisz z podniesioną głową",
+      "beat": "Kołysz się w rytmie"
+    },
+    "tr": {
+      "lyrics": "Aşk gitti, ben yoluma devam ediyorum",
+      "pov": "POV: başın dik gitmeyi seçtin",
+      "beat": "Ritimle sallan"
+    },
+    "bg": {
+      "lyrics": "Любовта си отиде, а аз продължавам",
+      "pov": "POV: избра да си тръгнеш с вдигната глава",
+      "beat": "Полюшвай се в ритъм"
+    }
+  }
+}

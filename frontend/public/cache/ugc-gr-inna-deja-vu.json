@@ -1,0 +1,28 @@
+{
+  "songId": "gr-inna-deja-vu",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:44:34Z",
+  "items": [
+    {
+      "videoId": "w7aZRPGM67g",
+      "title": "INNA - Deja Vu",
+      "channel": "pereletnaja1",
+      "views": 5982,
+      "duration": 61,
+      "url": "https://www.youtube.com/watch?v=w7aZRPGM67g"
+    },
+    {
+      "videoId": "eAWJjjV259M",
+      "title": "Inna - deja vu",
+      "channel": "kdot468",
+      "views": 405,
+      "duration": 58,
+      "url": "https://www.youtube.com/watch?v=eAWJjjV259M"
+    }
+  ],
+  "summary": {
+    "formats": [],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

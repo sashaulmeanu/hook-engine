@@ -1,0 +1,28 @@
+{
+  "songId": "gr-erika-isac-boo-hoo",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Plângi tu, eu ies în oraș",
+      "pov": "POV: fostul îți scrie la 3 noaptea",
+      "beat": "Râzi și dansează"
+    },
+    "pl": {
+      "lyrics": "Ty płacz, ja wychodzę na miasto",
+      "pov": "POV: były pisze do ciebie o 3 w nocy",
+      "beat": "Śmiej się i tańcz"
+    },
+    "tr": {
+      "lyrics": "Sen ağla, ben dışarı çıkıyorum",
+      "pov": "POV: eski sevgilin gece 3'te yazıyor",
+      "beat": "Gül ve dans et"
+    },
+    "bg": {
+      "lyrics": "Ти плачи, аз излизам в града",
+      "pov": "POV: бившият ти пише в 3 през нощта",
+      "beat": "Смей се и танцувай"
+    }
+  }
+}

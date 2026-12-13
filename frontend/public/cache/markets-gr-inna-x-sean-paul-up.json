@@ -1,0 +1,166 @@
+{
+  "songId": "gr-inna-x-sean-paul-up",
+  "markets": [
+    {
+      "code": "RO",
+      "name": "Romania",
+      "language": "ro",
+      "scriptLabel": "Romanian",
+      "fanVideos": 1,
+      "fanViews": 541429,
+      "formats": [],
+      "topVideos": [
+        {
+          "title": "Trường MN Tân Kỳ - Inna Up",
+          "channel": "Phạm Tuệ Ngân",
+          "views": 541429,
+          "duration": 219,
+          "url": "https://www.youtube.com/watch?v=oosain-eArc"
+        }
+      ],
+      "recommendation": {
+        "template": "beat",
+        "why": "no local fan clips found for Romania yet; fans elsewhere mostly post dance clips",
+        "captionLanguage": "ro",
+        "hashtags": [
+          "#up",
+          "#inna"
+        ]
+      }
+    },
+    {
+      "code": "TR",
+      "name": "Turkey",
+      "language": "tr",
+      "scriptLabel": "Turkish",
+      "fanVideos": 1,
+      "fanViews": 34085,
+      "formats": [
+        {
+          "format": "cover",
+          "views": 34085
+        }
+      ],
+      "topVideos": [
+        {
+          "title": "INNA x Sean Paul - Up (Bağlama Cover)",
+          "channel": "Serdar Coşkun",
+          "views": 34085,
+          "duration": 148,
+          "url": "https://www.youtube.com/watch?v=M8oHLSN7TlU"
+        }
+      ],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "fans in Turkey mostly post cover clips",
+        "captionLanguage": "tr",
+        "hashtags": [
+          "#up",
+          "#inna"
+        ]
+      }
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "language": "bg",
+      "scriptLabel": "Cyrillic (BG / RU / UA)",
+      "fanVideos": 1,
+      "fanViews": 15097,
+      "formats": [
+        {
+          "format": "cover",
+          "views": 15097
+        }
+      ],
+      "topVideos": [
+        {
+          "title": "INNA - Up 🔹 Piano cover by musicman ( НОТЫ + MIDI )",
+          "channel": "musicman",
+          "views": 15097,
+          "duration": 197,
+          "url": "https://www.youtube.com/watch?v=88b8sFOuUBQ"
+        }
+      ],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "fans in Bulgaria mostly post cover clips",
+        "captionLanguage": "bg",
+        "hashtags": [
+          "#up",
+          "#inna"
+        ]
+      }
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "language": "pl",
+      "scriptLabel": "Polish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "beat",
+        "why": "no local fan clips found for Poland yet; fans elsewhere mostly post dance clips",
+        "captionLanguage": "pl",
+        "hashtags": [
+          "#up",
+          "#inna"
+        ]
+      }
+    }
+  ],
+  "global": {
+    "fanVideos": 49,
+    "fanViews": 44509156,
+    "formats": [
+      {
+        "format": "dance",
+        "views": 24392736
+      },
+      {
+        "format": "fitness",
+        "views": 6170796
+      },
+      {
+        "format": "challenge",
+        "views": 1640597
+      },
+      {
+        "format": "cover",
+        "views": 622375
+      },
+      {
+        "format": "live / reaction",
+        "views": 371177
+      }
+    ],
+    "topVideos": [
+      {
+        "title": "INNA x Sean Paul - Up | Long Version",
+        "channel": "Danial Asgari",
+        "views": 18505077,
+        "duration": 218,
+        "url": "https://www.youtube.com/watch?v=jZ2T59GhQfw"
+      },
+      {
+        "title": "Inna & Sean Paul~Up (DJ Shabayoff Rmx) Eurodance 2022",
+        "channel": "EVGEN",
+        "views": 15668721,
+        "duration": 222,
+        "url": "https://www.youtube.com/watch?v=aWwPwNffpJQ"
+      },
+      {
+        "title": "Up Inna Dance | tiktok",
+        "channel": "Anti Tiktok",
+        "views": 1440120,
+        "duration": 351,
+        "url": "https://www.youtube.com/watch?v=19D6NvxdvwY"
+      }
+    ]
+  },
+  "unattributed": 46,
+  "note": "Market = letters in the fan video's title; Cyrillic covers BG, RU and UA."
+}

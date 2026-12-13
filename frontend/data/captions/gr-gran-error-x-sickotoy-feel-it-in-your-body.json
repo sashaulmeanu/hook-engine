@@ -1,0 +1,28 @@
+{
+  "songId": "gr-gran-error-x-sickotoy-feel-it-in-your-body",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Basul îți intră direct în suflet",
+      "pov": "POV: nu te poți opri din mișcat",
+      "beat": "Lasă-te dus de bas"
+    },
+    "pl": {
+      "lyrics": "Bas wchodzi prosto w duszę",
+      "pov": "POV: nie możesz przestać się ruszać",
+      "beat": "Daj się ponieść basowi"
+    },
+    "tr": {
+      "lyrics": "Bas doğrudan ruhuna işliyor",
+      "pov": "POV: hareket etmeyi bırakamıyorsun",
+      "beat": "Basa kendini bırak"
+    },
+    "bg": {
+      "lyrics": "Басът влиза право в душата",
+      "pov": "POV: не можеш да спреш да се движиш",
+      "beat": "Остави се на баса"
+    }
+  }
+}

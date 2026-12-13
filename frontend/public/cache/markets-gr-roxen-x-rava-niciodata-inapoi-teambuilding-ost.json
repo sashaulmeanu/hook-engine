@@ -1,0 +1,116 @@
+{
+  "songId": "gr-roxen-x-rava-niciodata-inapoi-teambuilding-ost",
+  "markets": [
+    {
+      "code": "RO",
+      "name": "Romania",
+      "language": "ro",
+      "scriptLabel": "Romanian",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "beat",
+        "why": "no local fan clips found for Romania yet; fans elsewhere mostly post lip-sync / edit clips",
+        "captionLanguage": "ro",
+        "hashtags": [
+          "#niciodatainapoiteambuildingost",
+          "#roxen"
+        ]
+      }
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "language": "pl",
+      "scriptLabel": "Polish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "beat",
+        "why": "no local fan clips found for Poland yet; fans elsewhere mostly post lip-sync / edit clips",
+        "captionLanguage": "pl",
+        "hashtags": [
+          "#niciodatainapoiteambuildingost",
+          "#roxen"
+        ]
+      }
+    },
+    {
+      "code": "TR",
+      "name": "Turkey",
+      "language": "tr",
+      "scriptLabel": "Turkish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "beat",
+        "why": "no local fan clips found for Turkey yet; fans elsewhere mostly post lip-sync / edit clips",
+        "captionLanguage": "tr",
+        "hashtags": [
+          "#niciodatainapoiteambuildingost",
+          "#roxen"
+        ]
+      }
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "language": "bg",
+      "scriptLabel": "Cyrillic (BG / RU / UA)",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "beat",
+        "why": "no local fan clips found for Bulgaria yet; fans elsewhere mostly post lip-sync / edit clips",
+        "captionLanguage": "bg",
+        "hashtags": [
+          "#niciodatainapoiteambuildingost",
+          "#roxen"
+        ]
+      }
+    }
+  ],
+  "global": {
+    "fanVideos": 6,
+    "fanViews": 101292,
+    "formats": [
+      {
+        "format": "lip-sync / edit",
+        "views": 14650
+      }
+    ],
+    "topVideos": [
+      {
+        "title": "Florin Salam x Roxen x RAVA - NICIODATA INAPOI (HERMENOTIS Mashup)",
+        "channel": "HERMENOTIS",
+        "views": 46447,
+        "duration": 145,
+        "url": "https://www.youtube.com/watch?v=Va0ACqdSz30"
+      },
+      {
+        "title": "Roxen x Rava - Niciodata inapoi (speed up)",
+        "channel": "BleedIT",
+        "views": 35555,
+        "duration": 183,
+        "url": "https://www.youtube.com/watch?v=0khj0znqrOA"
+      },
+      {
+        "title": "Roxen x RAVA - Niciodata inapoi (SLOWED + REVERBED)",
+        "channel": "Slow Lee",
+        "views": 13436,
+        "duration": 231,
+        "url": "https://www.youtube.com/watch?v=5FqD3X35OOQ"
+      }
+    ]
+  },
+  "unattributed": 6,
+  "note": "Market = letters in the fan video's title; Cyrillic covers BG, RU and UA."
+}

@@ -1,0 +1,37 @@
+{
+  "songId": "gr-inna-ra",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:45:22Z",
+  "items": [
+    {
+      "videoId": "Z5dFG2GL6Bg",
+      "title": "INNA - Ruleta (feat.Erik) | Choreography By | Đ boy uttam |",
+      "channel": "DasbabuHere",
+      "views": 1725,
+      "duration": 74,
+      "url": "https://www.youtube.com/watch?v=Z5dFG2GL6Bg"
+    },
+    {
+      "videoId": "RVMW4AwJ7LU",
+      "title": "Ra - Inna - guitar remake",
+      "channel": "Comaroni Mihai Cristian",
+      "views": 428,
+      "duration": 70,
+      "url": "https://www.youtube.com/watch?v=RVMW4AwJ7LU"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "dance",
+        "views": 1725
+      },
+      {
+        "format": "cover",
+        "views": 428
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

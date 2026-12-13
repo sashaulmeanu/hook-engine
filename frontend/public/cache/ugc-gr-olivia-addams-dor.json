@@ -1,0 +1,25 @@
+{
+  "songId": "gr-olivia-addams-dor",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T18:01:59Z",
+  "items": [
+    {
+      "videoId": "5TkyRSsBmfM",
+      "title": "Olivia Addams - Dor (TIKTOK VERSION)",
+      "channel": "Music Snacks",
+      "views": 137,
+      "duration": 64,
+      "url": "https://www.youtube.com/watch?v=5TkyRSsBmfM"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "challenge",
+        "views": 137
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

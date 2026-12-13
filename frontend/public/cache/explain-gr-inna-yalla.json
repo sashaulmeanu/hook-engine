@@ -1,0 +1,41 @@
+{
+  "songId": "gr-inna-yalla",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 50.62,
+      "end": 65.62,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 2,
+      "start": 59.86,
+      "end": 74.86,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 76% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Voice-forward"
+    },
+    {
+      "rank": 3,
+      "start": 36.78,
+      "end": 51.78,
+      "reasons": [
+        {
+          "key": "lift",
+          "text": "The energy jumps 75% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "Energy jumps in"
+    }
+  ]
+}

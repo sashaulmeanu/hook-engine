@@ -1,0 +1,546 @@
+{
+ "declared": "13 Dec, before running; thresholds unchanged",
+ "seed": 20261213,
+ "songs": 207,
+ "thresholds": {
+  "minScore": 0.65,
+  "minMargin": 0.1
+ },
+ "all": {
+  "trials": 2484,
+  "recognised": 2309,
+  "recognisedRate": 0.9295,
+  "ci95": [
+   0.9188,
+   0.939
+  ],
+  "wrongSong": 0,
+  "unknownSongFalseMatches": 3,
+  "falseMatchRate": 0.0012,
+  "falseMatchCi95": [
+   0.0004,
+   0.0035
+  ],
+  "otherVersionMatches": 24
+ },
+ "byLength": {
+  "10": {
+   "trials": 1242,
+   "recognised": 1152,
+   "recognisedRate": 0.9275,
+   "ci95": [
+    0.9118,
+    0.9407
+   ],
+   "wrongSong": 0,
+   "unknownSongFalseMatches": 3,
+   "falseMatchRate": 0.0024,
+   "falseMatchCi95": [
+    0.0008,
+    0.0071
+   ],
+   "otherVersionMatches": 12
+  },
+  "20": {
+   "trials": 1242,
+   "recognised": 1157,
+   "recognisedRate": 0.9316,
+   "ci95": [
+    0.9161,
+    0.9443
+   ],
+   "wrongSong": 0,
+   "unknownSongFalseMatches": 0,
+   "falseMatchRate": 0.0,
+   "falseMatchCi95": [
+    -0.0,
+    0.0031
+   ],
+   "otherVersionMatches": 12
+  }
+ },
+ "byCondition": {
+  "clean": {
+   "trials": 828,
+   "recognised": 815,
+   "recognisedRate": 0.9843,
+   "ci95": [
+    0.9733,
+    0.9908
+   ],
+   "wrongSong": 0,
+   "unknownSongFalseMatches": 1,
+   "falseMatchRate": 0.0012,
+   "falseMatchCi95": [
+    0.0002,
+    0.0068
+   ],
+   "otherVersionMatches": 8
+  },
+  "noise10dB": {
+   "trials": 828,
+   "recognised": 815,
+   "recognisedRate": 0.9843,
+   "ci95": [
+    0.9733,
+    0.9908
+   ],
+   "wrongSong": 0,
+   "unknownSongFalseMatches": 1,
+   "falseMatchRate": 0.0012,
+   "falseMatchCi95": [
+    0.0002,
+    0.0068
+   ],
+   "otherVersionMatches": 8
+  },
+  "phone": {
+   "trials": 828,
+   "recognised": 679,
+   "recognisedRate": 0.82,
+   "ci95": [
+    0.7924,
+    0.8447
+   ],
+   "wrongSong": 0,
+   "unknownSongFalseMatches": 1,
+   "falseMatchRate": 0.0012,
+   "falseMatchCi95": [
+    0.0002,
+    0.0068
+   ],
+   "otherVersionMatches": 8
+  }
+ },
+ "scoreSeparation": {
+  "ownSongMin": 0.189,
+  "ownSongP05": 0.63,
+  "bestOtherP99": 0.744,
+  "bestOtherMax": 0.939
+ },
+ "falseMatches": [
+  {
+   "song": "gr-nicole-cherry-feat-grasu-xxl-habar-n-ai-tu",
+   "negMatch": "gr-nicole-cherry-infinit",
+   "len": 10.0,
+   "cond": "clean",
+   "bestOther": 0.7441272139549255
+  },
+  {
+   "song": "gr-nicole-cherry-feat-grasu-xxl-habar-n-ai-tu",
+   "negMatch": "gr-nicole-cherry-infinit",
+   "len": 10.0,
+   "cond": "noise10dB",
+   "bestOther": 0.7449729442596436
+  },
+  {
+   "song": "gr-nicole-cherry-feat-grasu-xxl-habar-n-ai-tu",
+   "negMatch": "gr-nicole-cherry-infinit",
+   "len": 10.0,
+   "cond": "phone",
+   "bestOther": 0.6886799931526184
+  }
+ ],
+ "misses": [
+  {
+   "len": 10.0,
+   "cond": "phone",
+   "pos": "unknown",
+   "neg": "unknown",
+   "negMatch": null,
+   "song": "gr-alina-eremia-69",
+   "own": 0.6353656649589539,
+   "bestOther": 0.44995689392089844
+  },
+  {
+   "len": 20.0,
+   "cond": "phone",
+   "pos": "unknown",
+   "neg": "unknown",
+   "negMatch": null,
+   "song": "gr-alina-eremia-a-fost-mai-simplu-sa-pleci",
+   "own": 0.5324658155441284,
+   "bestOther": 0.3540855944156647
+  },
+  {
+   "len": 10.0,
+   "cond": "phone",
+   "pos": "unknown",
+   "neg": "unknown",
+   "negMatch": null,
+   "song": "gr-alina-eremia-a-fost-o-nebunie",
+   "own": 0.6204343438148499,
+   "bestOther": 0.3913712799549103
+  },
+  {
+   "len": 10.0,
+   "cond": "phone",
+   "pos": "unknown",
+   "neg": "unknown",
+   "negMatch": null,
+   "song": "gr-alina-tu-esti-vara-mea",
+   "own": 0.6482747197151184,
+   "bestOther": 0.35368022322654724
+  },
+  {
+   "len": 20.0,
+   "cond": "phone",
+   "pos": "unknown",
+   "neg": "unknown",
+   "negMatch": null,
+   "song": "gr-alina-tu-esti-vara-mea",
+   "own": 0.4177207946777344,
+   "bestOther": 0.3549947738647461
+  },
+  {
+   "len": 20.0,
+   "cond": "phone",
+   "pos": "unknown",
+   "neg": "unknown",
+   "negMatch": null,
+   "song": "gr-ami-feat-tata-vlad-enigma",
+   "own": 0.6156595945358276,
+   "bestOther": 0.3310803174972534
+  },
+  {
+   "len": 10.0,
+   "cond": "clean",
+   "pos": "unknown",
+   "neg": "other version",
+   "negMatch": "gr-ami-nostalgia-de-craciun",
+   "song": "gr-ami-nostalgia",
+   "own": 0.9963127970695496,
+   "bestOther": 0.905418336391449
+  },
+  {
+   "len": 10.0,
+   "cond": "noise10dB",
+   "pos": "unknown",
+   "neg": "other version",
+   "negMatch": "gr-ami-nostalgia-de-craciun",
+   "song": "gr-ami-nostalgia",
+   "own": 0.9957706332206726,
+   "bestOther": 0.9049463868141174
+  },
+  {
+   "len": 10.0,
+   "cond": "phone",
+   "pos": "unknown",
+   "neg": "other version",
+   "negMatch": "gr-ami-nostalgia-de-craciun",
+   "song": "gr-ami-nostalgia",
+   "own": 0.9589781761169434,
+   "bestOther": 0.8983882665634155
+  },
+  {
+   "len": 20.0,
+   "cond": "clean",
+   "pos": "unknown",
+   "neg": "other version",
+   "negMatch": "gr-ami-nostalgia-de-craciun",
+   "song": "gr-ami-nostalgia",
+   "own": 0.8280985355377197,
+   "bestOther": 0.8058040738105774
+  },
+  {
+   "len": 20.0,
+   "cond": "noise10dB",
+   "pos": "unknown",
+   "neg": "other version",
+   "negMatch": "gr-ami-nostalgia-de-craciun",
+   "song": "gr-ami-nostalgia",
+   "own": 0.82607501745224,
+   "bestOther": 0.8049457669258118
+  },
+  {
+   "len": 20.0,
+   "cond": "phone",
+   "pos": "unknown",
+   "neg": "other version",
+   "negMatch": "gr-ami-nostalgia-de-craciun",
+   "song": "gr-ami-nostalgia",
+   "own": 0.7845203876495361,
+   "bestOther": 0.7755168080329895
+  },
+  {
+   "len": 10.0,
+   "cond": "clean",
+   "pos": "unknown",
+   "neg": "other version",
+   "negMatch": "gr-ami-nostalgia-de-craciun",
+   "song": "gr-ami-nostalgia",
+   "own": 0.8157848119735718,
+   "bestOther": 0.8647372126579285
+  },
+  {
+   "len": 10.0,
+   "cond": "noise10dB",
+   "pos": "unknown",
+   "neg": "other version",
+   "negMatch": "gr-ami-nostalgia-de-craciun",
+   "song": "gr-ami-nostalgia",
+   "own": 0.8153895735740662,
+   "bestOther": 0.8637810945510864
+  },
+  {
+   "len": 10.0,
+   "cond": "phone",
+   "pos": "unknown",
+   "neg": "other version",
+   "negMatch": "gr-ami-nostalgia-de-craciun",
+   "song": "gr-ami-nostalgia",
+   "own": 0.7748200297355652,
+   "bestOther": 0.8487575054168701
+  },
+  {
+   "len": 10.0,
+   "cond": "clean",
+   "pos": "unknown",
+   "neg": "other version",
+   "negMatch": "gr-ami-nostalgia",
+   "song": "gr-ami-nostalgia-de-craciun",
+   "own": 0.8720859885215759,
+   "bestOther": 0.8389790058135986
+  },
+  {
+   "len": 10.0,
+   "cond": "noise10dB",
+   "pos": "unknown",
+   "neg": "other version",
+   "negMatch": "gr-ami-nostalgia",
+   "song": "gr-ami-nostalgia-de-craciun",
+   "own": 0.8729071021080017,
+   "bestOther": 0.8399769067764282
+  },
+  {
+   "len": 10.0,
+   "cond": "phone",
+   "pos": "unknown",
+   "neg": "other version",
+   "negMatch": "gr-ami-nostalgia",
+   "song": "gr-ami-nostalgia-de-craciun",
+   "own": 0.8136863112449646,
+   "bestOther": 0.7469932436943054
+  },
+  {
+   "len": 20.0,
+   "cond": "clean",
+   "pos": "unknown",
+   "neg": "other version",
+   "negMatch": "gr-ami-nostalgia",
+   "song": "gr-ami-nostalgia-de-craciun",
+   "own": 0.935436487197876,
+   "bestOther": 0.9389784336090088
+  },
+  {
+   "len": 20.0,
+   "cond": "noise10dB",
+   "pos": "unknown",
+   "neg": "other version",
+   "negMatch": "gr-ami-nostalgia",
+   "song": "gr-ami-nostalgia-de-craciun",
+   "own": 0.9344987273216248,
+   "bestOther": 0.9383089542388916
+  },
+  {
+   "len": 20.0,
+   "cond": "phone",
+   "pos": "unknown",
+   "neg": "other version",
+   "negMatch": "gr-ami-nostalgia",
+   "song": "gr-ami-nostalgia-de-craciun",
+   "own": 0.911763072013855,
+   "bestOther": 0.8508914709091187
+  },
+  {
+   "len": 10.0,
+   "cond": "clean",
+   "pos": "unknown",
+   "neg": "other version",
+   "negMatch": "gr-ami-nostalgia",
+   "song": "gr-ami-nostalgia-de-craciun",
+   "own": 0.9351722598075867,
+   "bestOther": 0.8784985542297363
+  },
+  {
+   "len": 10.0,
+   "cond": "noise10dB",
+   "pos": "unknown",
+   "neg": "other version",
+   "negMatch": "gr-ami-nostalgia",
+   "song": "gr-ami-nostalgia-de-craciun",
+   "own": 0.9303234219551086,
+   "bestOther": 0.8778366446495056
+  },
+  {
+   "len": 10.0,
+   "cond": "phone",
+   "pos": "unknown",
+   "neg": "other version",
+   "negMatch": "gr-ami-nostalgia",
+   "song": "gr-ami-nostalgia-de-craciun",
+   "own": 0.834793746471405,
+   "bestOther": 0.7714741230010986
+  },
+  {
+   "len": 10.0,
+   "cond": "phone",
+   "pos": "unknown",
+   "neg": "unknown",
+   "negMatch": null,
+   "song": "gr-antonia-como-ay",
+   "own": 0.5687493681907654,
+   "bestOther": 0.3749427795410156
+  },
+  {
+   "len": 20.0,
+   "cond": "phone",
+   "pos": "unknown",
+   "neg": "unknown",
+   "negMatch": null,
+   "song": "gr-antonia-como-ay",
+   "own": 0.6486285924911499,
+   "bestOther": 0.3237214684486389
+  },
+  {
+   "len": 10.0,
+   "cond": "phone",
+   "pos": "unknown",
+   "neg": "unknown",
+   "negMatch": null,
+   "song": "gr-antonia-hotel-lounge",
+   "own": 0.5850889682769775,
+   "bestOther": 0.34790071845054626
+  },
+  {
+   "len": 20.0,
+   "cond": "phone",
+   "pos": "unknown",
+   "neg": "unknown",
+   "negMatch": null,
+   "song": "gr-antonia-hotel-lounge",
+   "own": 0.5645966529846191,
+   "bestOther": 0.24162353575229645
+  },
+  {
+   "len": 10.0,
+   "cond": "phone",
+   "pos": "unknown",
+   "neg": "unknown",
+   "negMatch": null,
+   "song": "gr-antonia-no-hate",
+   "own": 0.6333058476448059,
+   "bestOther": 0.31169745326042175
+  },
+  {
+   "len": 20.0,
+   "cond": "phone",
+   "pos": "unknown",
+   "neg": "unknown",
+   "negMatch": null,
+   "song": "gr-antonia-no-hate",
+   "own": 0.44936269521713257,
+   "bestOther": 0.2593645453453064
+  },
+  {
+   "len": 20.0,
+   "cond": "phone",
+   "pos": "unknown",
+   "neg": "unknown",
+   "negMatch": null,
+   "song": "gr-antonia-ploi-de-tequila",
+   "own": 0.6440737247467041,
+   "bestOther": 0.29830074310302734
+  },
+  {
+   "len": 20.0,
+   "cond": "phone",
+   "pos": "unknown",
+   "neg": "unknown",
+   "negMatch": null,
+   "song": "gr-antonia-tango",
+   "own": 0.6458106637001038,
+   "bestOther": 0.26836052536964417
+  },
+  {
+   "len": 10.0,
+   "cond": "phone",
+   "pos": "unknown",
+   "neg": "unknown",
+   "negMatch": null,
+   "song": "gr-antonia-touch-me",
+   "own": 0.640696108341217,
+   "bestOther": 0.39391249418258667
+  },
+  {
+   "len": 10.0,
+   "cond": "phone",
+   "pos": "unknown",
+   "neg": "unknown",
+   "negMatch": null,
+   "song": "gr-antonia-x-oscar-nu-mai-am-pentru-tine",
+   "own": 0.5724188089370728,
+   "bestOther": 0.36159828305244446
+  },
+  {
+   "len": 10.0,
+   "cond": "clean",
+   "pos": "unknown",
+   "neg": "unknown",
+   "negMatch": null,
+   "song": "gr-carlas-dreams-anti-csd",
+   "own": 0.560911238193512,
+   "bestOther": 0.31490617990493774
+  },
+  {
+   "len": 10.0,
+   "cond": "noise10dB",
+   "pos": "unknown",
+   "neg": "unknown",
+   "negMatch": null,
+   "song": "gr-carlas-dreams-anti-csd",
+   "own": 0.5548505187034607,
+   "bestOther": 0.3130478262901306
+  },
+  {
+   "len": 10.0,
+   "cond": "phone",
+   "pos": "unknown",
+   "neg": "unknown",
+   "negMatch": null,
+   "song": "gr-carlas-dreams-anti-csd",
+   "own": 0.274717777967453,
+   "bestOther": 0.4365561008453369
+  },
+  {
+   "len": 20.0,
+   "cond": "phone",
+   "pos": "unknown",
+   "neg": "unknown",
+   "negMatch": null,
+   "song": "gr-carlas-dreams-anti-csd",
+   "own": 0.2315501570701599,
+   "bestOther": 0.2355012744665146
+  },
+  {
+   "len": 10.0,
+   "cond": "clean",
+   "pos": "unknown",
+   "neg": "unknown",
+   "negMatch": null,
+   "song": "gr-carlas-dreams-anti-csd",
+   "own": 0.6263681054115295,
+   "bestOther": 0.42728087306022644
+  },
+  {
+   "len": 10.0,
+   "cond": "noise10dB",
+   "pos": "unknown",
+   "neg": "unknown",
+   "negMatch": null,
+   "song": "gr-carlas-dreams-anti-csd",
+   "own": 0.6257544755935669,
+   "bestOther": 0.39496302604675293
+  }
+ ]
+}

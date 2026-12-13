@@ -1,0 +1,28 @@
+{
+  "songId": "gr-carla-s-dreams-karma",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Tot ce faci se întoarce la tine",
+      "pov": "POV: fostul te vede fericită cu altcineva",
+      "beat": "Dansează cu zâmbetul"
+    },
+    "pl": {
+      "lyrics": "Wszystko, co robisz, wraca do ciebie",
+      "pov": "POV: ex widzi cię szczęśliwą z kimś innym",
+      "beat": "Tańcz z uśmiechem"
+    },
+    "tr": {
+      "lyrics": "Yaptığın her şey sana geri döner",
+      "pov": "POV: eski sevgilin seni başkasıyla mutlu görüyor",
+      "beat": "Gülümseyerek dans et"
+    },
+    "bg": {
+      "lyrics": "Всичко, което правиш, се връща при теб",
+      "pov": "POV: бившият те вижда щастлива с друг",
+      "beat": "Танцувай с усмивка"
+    }
+  }
+}

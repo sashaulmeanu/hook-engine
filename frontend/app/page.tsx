@@ -1,6 +1,8 @@
 "use client";
 
 import Link from "next/link";
+import { shownPick } from "@/lib/press/draw";
+import { HIT_RULE_LABEL, labelTag, top3Hit } from "@/lib/hit";
 import { memo, useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { getSong } from "@/lib/api";
 import { useWindowPlayer } from "@/lib/useWindowPlayer";
@@ -58,7 +60,8 @@ export default function Home() {
 function Hero({ db }: { db: Catalogue }) {
   const bt = db.bt;
   const n = bt?.n ?? db.sideA.length;
-  const hits = (bt?.songs ?? []).filter((s) => s.hit).length;
+  const hits3 = Math.round((bt?.top3 ?? 0) * n);
+  const hits1 = (bt?.songs ?? []).filter((s) => s.hit).length;
 
   return (
     <section className="wrap hero" aria-labelledby="h-title">
@@ -76,10 +79,12 @@ function Hero({ db }: { db: Catalogue }) {
           become its TikTok sound.
         </p>
         <div className="hero-stat">
-          <span className="num">{pct(bt?.top1)}%</span>
+          <span className="num">{pct(bt?.top3)}%</span>
           <p>
-            first-try hit rate: our top pick landed on the part fans actually replay in {hits} of {n} songs. A random 15&nbsp;s guess manages{" "}
-            {pct(bt?.baselineRandom)}%.
+            first picks hit-rate: we give you 3 moments to post, and one of them is the part fans actually replay in {hits3} of {n} songs.
+          </p>
+          <p className="hero-rule">
+            {HIT_RULE_LABEL} · doar propunerea #1: {hits1} din {n} ({pct(bt?.top1)}%)
           </p>
           <Link className="link" href="/backtest">
             How we graded it →
@@ -105,19 +110,17 @@ function FeaturedDeck({ db }: { db: Catalogue }) {
         .filter((s) => s.hit)
         .sort((a, b) => (a.distanceSec ?? Infinity) - (b.distanceSec ?? Infinity))
         .map((s) => s.id);
-      const ranked = [...hitIds, ...db.songs.map((s) => s.id)].slice(0, 40);
-      for (const id of ranked) {
-        const meta = db.byId.get(id);
-        if (!meta) continue;
-        try {
-          const s = await getSong(id);
-          if (!alive) return;
-          if (s.data.peaks.length > 0) {
-            setFeatured({ meta, song: s.data });
-            return;
-          }
-        } catch {
-          if (!alive) return;
+      const ranked = [...hitIds, ...db.songs.map((s) => s.id)].filter((id) => db.byId.has(id)).slice(0, 40);
+      // Batches of 8 in parallel; within a batch the first in ranked order with a waveform wins.
+      for (let i = 0; i < ranked.length; i += 8) {
+        const batch = ranked.slice(i, i + 8);
+        const got = await Promise.allSettled(batch.map((id) => getSong(id)));
+        if (!alive) return;
+        const k = got.findIndex((g) => g.status === "fulfilled" && g.value.data.peaks.length > 0);
+        if (k >= 0) {
+          const g = got[k] as PromiseFulfilledResult<Awaited<ReturnType<typeof getSong>>>;
+          setFeatured({ meta: db.byId.get(batch[k]!)!, song: g.value.data });
+          return;
         }
       }
       if (alive) setFeatured("none");
@@ -207,12 +210,31 @@ function CatalogueSection({ db }: { db: Catalogue }) {
   const filters = useMemo<[Mode, string, number][]>(
     () => [
       ["all", "All", db.songs.length],
-      ["hit", "Hits", db.sideA.filter((s) => s.hit === true).length],
-      ["miss", "Misses", db.sideA.filter((s) => s.hit === false).length],
+      ["hit", "Hits", db.sideA.filter((s) => top3Hit(s) === true).length],
+      ["miss", "Misses", db.sideA.filter((s) => top3Hit(s) === false).length], // test set only, like the headline
       ["b", "Side B", db.sideB.length],
     ],
     [db]
   );
+
+  // Songs graded outside the 144-song test set: counted apart, never in Hits/Misses or the headline.
+  const extra = useMemo(() => {
+    const group = (t: string) => {
+      const g = db.songs.filter((s) => labelTag(s.labelQuality) === t && top3Hit(s) !== null);
+      return g.length ? `${g.filter((s) => top3Hit(s)).length}/${g.length}` : null;
+    };
+    const out = group("outside the test");
+    const spike = group("abnormal spike ignored");
+    const est = db.songs.filter((s) => s.labelQuality?.startsWith("estimate")).length;
+    if (!out && !spike && !est) return null;
+    return `Graded outside the test (not in the counts above): ${[
+      out && `usable ${out} in top 3`,
+      spike && `abnormal spike ignored ${spike} in top 3`,
+      est && `${est} estimates (no usable fan data)`,
+    ]
+      .filter(Boolean)
+      .join(" · ")}`;
+  }, [db]);
 
   // press.html apply()
   const shown = useMemo(() => {
@@ -221,8 +243,8 @@ function CatalogueSection({ db }: { db: Catalogue }) {
       const side = s.no[0];
       const okMode =
         mode === "all" ||
-        (mode === "hit" && s.hit === true && side === "A") ||
-        (mode === "miss" && s.hit === false) ||
+        (mode === "hit" && top3Hit(s) === true && side === "A") ||
+        (mode === "miss" && top3Hit(s) === false && side === "A") ||
         (mode === "b" && side === "B");
       const okQ = !needle || `${s.title} ${s.artist}`.toLowerCase().includes(needle);
       return okMode && okQ;
@@ -249,6 +271,7 @@ function CatalogueSection({ db }: { db: Catalogue }) {
               </button>
             ))}
           </div>
+          {extra && <p className="cat-extra">{extra}</p>}
           <label className="sr" htmlFor="q">
             Find a song or artist
           </label>
@@ -272,18 +295,18 @@ function CatalogueSection({ db }: { db: Catalogue }) {
       )}
       <ol className="tracks" data-side="A">
         {db.sideA.map((s) => (
-          <Row key={s.id} s={s} imported={db.imported} hidden={!shown.has(s.id)} />
+          <Row key={s.id} s={s} imported={db.imported} top3={db.bt?.top3 ?? null} hidden={!shown.has(s.id)} />
         ))}
       </ol>
       {anyB && (
         <div className="side-label" data-side="B">
           <h3>Side B</h3>
-          <p>Ungraded. Our pick stands, nobody has marked it yet.</p>
+          <p>Graded outside the test: abnormal graph spikes ignored, second-upload labels, and estimates where no usable fan data exists. Not counted in the headline.</p>
         </div>
       )}
       <ol className="tracks" data-side="B">
         {db.sideB.map((s) => (
-          <Row key={s.id} s={s} imported={db.imported} hidden={!shown.has(s.id)} />
+          <Row key={s.id} s={s} imported={db.imported} top3={db.bt?.top3 ?? null} hidden={!shown.has(s.id)} />
         ))}
       </ol>
       {shown.size === 0 && <p className="empty">Nothing pressed under that name.</p>}
@@ -295,7 +318,7 @@ function CatalogueSection({ db }: { db: Catalogue }) {
  * One catalogue row. Rows stay mounted when filtered out (just [hidden]) so a strip already loaded is kept.
  * Its song file (waveform + our window) loads only once the row comes within 300px of the viewport.
  */
-const Row = memo(function Row({ s, imported, hidden }: { s: CatSong; imported: Set<string>; hidden: boolean }) {
+const Row = memo(function Row({ s, imported, top3, hidden }: { s: CatSong; imported: Set<string>; top3: number | null; hidden: boolean }) {
   const ref = useRef<HTMLLIElement>(null);
   const [near, setNear] = useState(false);
   const [detail, setDetail] = useState<SongDetail | null>(null);
@@ -333,8 +356,9 @@ const Row = memo(function Row({ s, imported, hidden }: { s: CatSong; imported: S
     };
   }, [near, s.id]);
 
-  const c1 = detail ? detail.candidates.find((c) => c.rank === 1) ?? detail.candidates[0] : undefined;
-  const when = failed ? "not cached" : detail ? (c1 ? fmtRange(c1.start, c1.end) : "—") : "·";
+  // Same window the strip boxes: the proposal that hit (#2/#3), else #1.
+  const c1 = detail ? shownPick(detail) : undefined;
+  const when = failed ? "not cached" : detail ? (c1 ? fmtRange(c1.start, c1.end) + (c1.rank > 1 ? ` · #${c1.rank}` : "") : "—") : "·";
 
   return (
     <li className="cat-track" ref={ref} hidden={hidden}>
@@ -346,7 +370,7 @@ const Row = memo(function Row({ s, imported, hidden }: { s: CatSong; imported: S
         </span>
         <WaveStrip song={detail} />
         <span className="when mono">{when}</span>
-        <Stamp v={verdict(s, imported)} />
+        <Stamp v={verdict(s, imported, top3)} />
         <span className="dur mono">{fmtTime(s.duration)}</span>
       </Link>
     </li>

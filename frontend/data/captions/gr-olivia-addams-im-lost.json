@@ -1,0 +1,28 @@
+{
+  "songId": "gr-olivia-addams-im-lost",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Nu mai știu încotro, dar merg înainte",
+      "pov": "POV: 3 dimineața și o mie de întrebări",
+      "beat": "Ascult-o în drum spre casă"
+    },
+    "pl": {
+      "lyrics": "Nie wiem dokąd, ale wciąż idę",
+      "pov": "POV: 3 w nocy i tysiąc pytań",
+      "beat": "Słuchaj w drodze do domu"
+    },
+    "tr": {
+      "lyrics": "Nereye bilmiyorum ama yürüyorum",
+      "pov": "POV: gece 3 ve bin tane soru",
+      "beat": "Eve dönerken dinle"
+    },
+    "bg": {
+      "lyrics": "Не знам накъде, но вървя напред",
+      "pov": "POV: 3 през нощта и хиляда въпроса",
+      "beat": "Слушай я на път за вкъщи"
+    }
+  }
+}

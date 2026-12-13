@@ -1,0 +1,28 @@
+{
+  "songId": "gr-alina-eremia-69",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T22:51:07.926821Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Refrenul pe care îl fredonezi toată noaptea",
+      "pov": "POV: ai dat repeat a zecea oară",
+      "beat": "Toată lumea pe ritm"
+    },
+    "pl": {
+      "lyrics": "Refren, który nucisz całą noc",
+      "pov": "POV: puszczasz to dziesiąty raz",
+      "beat": "Wszyscy w rytm"
+    },
+    "tr": {
+      "lyrics": "Bütün gece mırıldandığın nakarat",
+      "pov": "POV: onuncu kez tekrar dinliyorsun",
+      "beat": "Herkes ritme"
+    },
+    "bg": {
+      "lyrics": "Припевът, който тананикаш цяла нощ",
+      "pov": "POV: пускаш я за десети път",
+      "beat": "Всички в ритъм"
+    }
+  }
+}

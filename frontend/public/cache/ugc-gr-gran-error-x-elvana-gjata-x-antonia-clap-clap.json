@@ -1,0 +1,25 @@
+{
+  "songId": "gr-gran-error-x-elvana-gjata-x-antonia-clap-clap",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:42:20Z",
+  "items": [
+    {
+      "videoId": "qdoMQFJo4U4",
+      "title": "Gran Error x Elvana Gjata x ANTONIA - Clap Clap | TikTok Version",
+      "channel": "Music Snacks",
+      "views": 1349,
+      "duration": 61,
+      "url": "https://www.youtube.com/watch?v=qdoMQFJo4U4"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "challenge",
+        "views": 1349
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

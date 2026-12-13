@@ -1,0 +1,28 @@
+{
+  "songId": "gr-gran-error-shukar",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Frumusețea care oprește tot orașul",
+      "pov": "POV: toată lumea se întoarce după tine",
+      "beat": "Bate din palme"
+    },
+    "pl": {
+      "lyrics": "Piękno, które zatrzymuje całe miasto",
+      "pov": "POV: wszyscy się za tobą oglądają",
+      "beat": "Klaszcz w dłonie"
+    },
+    "tr": {
+      "lyrics": "Tüm şehri durduran güzellik",
+      "pov": "POV: herkes dönüp sana bakıyor",
+      "beat": "Ellerini çırp"
+    },
+    "bg": {
+      "lyrics": "Красота, която спира целия град",
+      "pov": "POV: всички се обръщат след теб",
+      "beat": "Пляскай с ръце"
+    }
+  }
+}

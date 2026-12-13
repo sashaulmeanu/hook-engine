@@ -1,0 +1,28 @@
+{
+  "songId": "gr-dj-project-esti-tot-ce-am",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Fără tine, restul nu mai contează",
+      "pov": "POV: el e singurul rămas lângă tine",
+      "beat": "Dansează în brațele lui"
+    },
+    "pl": {
+      "lyrics": "Bez ciebie reszta nie ma znaczenia",
+      "pov": "POV: tylko on został przy tobie",
+      "beat": "Zatańcz w jego ramionach"
+    },
+    "tr": {
+      "lyrics": "Sensiz geri kalan hiçbir şeyin önemi yok",
+      "pov": "POV: yanında kalan tek kişi o",
+      "beat": "Ona sarılıp dans et"
+    },
+    "bg": {
+      "lyrics": "Без теб останалото няма значение",
+      "pov": "POV: само той остана до теб",
+      "beat": "Танцувай в прегръдките му"
+    }
+  }
+}

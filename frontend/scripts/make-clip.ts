@@ -11,7 +11,8 @@ import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSyn
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { getCaptions, LANG_INFO, LANGS, TEMPLATES, type CaptionFile, type Lang, type Template } from "./captions.ts";
+import { getCaptions, LANG_INFO, LANGS, TEMPLATES, type CaptionFile, type CaptionSet, type Lang, type Template } from "./captions.ts";
+import { getEditSpec, type EditSpec, type Format } from "./ai-edit.ts";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const W = 1080;
@@ -31,6 +32,15 @@ const flagValue = (name: string) => flag(name)?.split("=")[1];
 const songArg = args.find((a) => !a.startsWith("--"));
 const JOBS = Number(flagValue("jobs") ?? Math.max(2, Math.min(4, Math.floor(os.cpus().length / 2))));
 const ONLY = flagValue("only")?.split(",") ?? null;
+// --ai: Claude writes the captions and picks the edit format of every clip, new for each generation (see ai-edit.ts).
+const AI = args.includes("--ai");
+// --sync-music (used for /clips only, not /try): the lyrics caption lines come in on bar starts of the song
+const SYNC_MUSIC = args.includes("--sync-music");
+// --rank=2|3: clip the engine's proposal #2 or #3 instead of #1 (the user picks which moment to post)
+const RANK = Math.min(3, Math.max(1, Number(flag("rank")?.slice("--rank=".length) ?? 1) || 1));
+// --footage=<video>: a concert/music video the label supplied replaces the gradient background.
+const FOOTAGE = flag("footage") ? flag("footage")!.slice("--footage=".length) : null;
+const BACKEND_PY = process.env.BACKEND_PY ?? path.resolve(ROOT, "../backend/.venv/bin/python");
 
 function envLocal(key: string): string | undefined {
   if (process.env[key]) return process.env[key];
@@ -117,6 +127,9 @@ type TextItem = {
   maxWidth: number;
   split: boolean;
   box: { color: string; pad: number; radius: number } | null;
+  fx?: { stroke?: number; strokeColor?: string; shadow?: number; shadowAlpha?: number; glow?: number; glowColor?: string };
+  wordColors?: string[];
+  fontIndex?: number;
 };
 
 function run(cmd: string, argv: string[], input?: string): Promise<string> {
@@ -163,13 +176,35 @@ class Graph {
     return this.nextInput++;
   }
 
+  /** Replace the background with beat-cut shots of the footage (must run before any png()). */
+  useFootage(plan: FootagePlan): void {
+    if (plan.prepared) {
+      // Background already cut + graded once per song (see renderFootageBg): just read it.
+      this.inputs.push("-i", plan.prepared);
+      const j = this.nextInput++;
+      this.chains[0] = `[${j}:v]trim=duration=${this.dur},setpts=PTS-STARTPTS,format=yuv420p[bg]`;
+      return;
+    }
+    const { inputs, chains } = footageGraph(plan, this.dur, this.nextInput);
+    this.inputs.push(...inputs);
+    this.nextInput += plan.segments.length;
+    this.chains.push(...chains.slice(0, -1));
+    this.chains[0] = chains[chains.length - 1]!;
+  }
+
   /** Overlay a PNG at (x,y); optional alpha fade-in at `fadeIn` s; optional enable expression. */
-  png(p: Png, x: number | string, y: number | string, o: { fadeIn?: number; enable?: string } = {}): void {
+  png(p: Png, x: number | string, y: number | string, o: { fadeIn?: number; fadeDur?: number; enable?: string; pop?: number } = {}): void {
     const i = this.addImage(p.file);
     let src = `[${i}:v]`;
-    if (o.fadeIn !== undefined) {
+    if (o.pop !== undefined) {
+      // CapCut-style entrance: quick fade + 30 px slide-up over 0.18 s
       const f = `f${this.n}`;
-      this.chains.push(`${src}format=rgba,fade=t=in:st=${o.fadeIn.toFixed(3)}:d=0.35:alpha=1[${f}]`);
+      this.chains.push(`${src}format=rgba,fade=t=in:st=${o.pop.toFixed(3)}:d=0.12:alpha=1[${f}]`);
+      src = `[${f}]`;
+      y = `${y}+30*max(0\\,1-(t-${o.pop.toFixed(3)})/0.18)`;
+    } else if (o.fadeIn !== undefined) {
+      const f = `f${this.n}`;
+      this.chains.push(`${src}format=rgba,fade=t=in:st=${o.fadeIn.toFixed(3)}:d=${o.fadeDur ?? 0.35}:alpha=1[${f}]`);
       src = `[${f}]`;
     }
     this.overlay(src, x, y, o.enable);
@@ -215,15 +250,201 @@ function stack(lines: Png[], centerY: number, gap: number): number[] {
 
 // ---------------------------------------------------------------- templates
 
-type Ctx = { dur: number; beatsLocal: number[]; caption: string; credit: Png; sample: Png | null; key: string };
+const GRADE: Record<Format["grade"], string> = {
+  moody: "eq=contrast=0.95:saturation=0.72:brightness=-0.06",
+  natural: "eq=contrast=1.05:saturation=1.05",
+  warm: "eq=contrast=1.08:saturation=1.15,colorbalance=rs=0.08:gs=0.02:bs=-0.08",
+  cool: "eq=contrast=1.08:saturation=1.05,colorbalance=rs=-0.06:bs=0.10",
+  mono: "hue=s=0,eq=contrast=1.2",
+  punchy: "eq=contrast=1.22:saturation=1.35:brightness=-0.03",
+  faded: "eq=contrast=0.9:saturation=0.75:brightness=0.03",
+};
 
-function textItemsFor(ctx: { template: Template; caption: string; key: string }): TextItem[] {
-  const { template, caption, key } = ctx;
+/** Inputs + filter chains that cut, crop and grade the footage shots into [bg]. */
+function footageGraph(plan: FootagePlan, dur: number, first: number, f?: Format | null, flashes: number[] = []): { inputs: string[]; chains: string[] } {
+  const inputs: string[] = [];
+  const chains: string[] = [];
+  const labels: string[] = [];
+  plan.segments.forEach((s, i) => {
+    inputs.push("-ss", s.src.toFixed(3), "-t", s.len.toFixed(3), "-i", plan.footage);
+    const zoom = f?.punchIn && i % 2 === 1 ? 1.25 : 1.06; // 6 % so corner logos and lower thirds fall outside the frame
+    chains.push(
+      `[${first + i}:v]trim=duration=${s.len.toFixed(3)},setpts=PTS-STARTPTS,fps=${FPS},${plan.crop ? `crop=${plan.crop},` : ""}` +
+        (f?.frame === "letterbox"
+          ? `scale=${Math.round(W * zoom)}:${Math.round(((W * 9) / 16) * zoom)}:force_original_aspect_ratio=increase:flags=bicubic,crop=${W}:${Math.round((W * 9) / 16)},pad=${W}:${H}:0:(oh-ih)/2:black,setsar=1,`
+          : `scale=${Math.round(W * zoom)}:${Math.round(H * zoom)}:force_original_aspect_ratio=increase:flags=bicubic,crop=${W}:${H},setsar=1,`) +
+        (f?.mirrorAlternate && i % 2 === 1 ? "hflip," : "") +
+        `${f ? GRADE[f.grade] : "eq=contrast=1.08:saturation=1.15:brightness=-0.02"},format=yuv420p[s${i}]`
+    );
+    labels.push(`[s${i}]`);
+  });
+  const flash = f?.flashOnBeat && flashes.length
+    ? `,drawbox=x=0:y=0:w=iw:h=ih:color=white@0.28:t=fill:enable='${flashes.map((b) => `between(t,${b.toFixed(3)},${(b + 0.08).toFixed(3)})`).join("+")}'`
+    : "";
+  chains.push(
+    `${labels.join("")}concat=n=${labels.length}:v=1:a=0,trim=duration=${dur},setpts=PTS-STARTPTS,` +
+      (f?.pushIn ? `scale=w='${W}*(1+0.10*t/${dur})':h='${H}*(1+0.10*t/${dur})':eval=frame:flags=bicubic,crop=${W}:${H},setsar=1,` : "") +
+      `vignette=PI/4.5,drawbox=x=0:y=0:w=iw:h=ih:color=black@0.18:t=fill${flash},format=yuv420p[bg]`
+  );
+  return { inputs, chains };
+}
+
+/** Shots for one AI format: cut every N beats; synced = same musical moment from another take, anywhere = b-roll. */
+function segmentsFor(plan: FootagePlan, beats: number[], dur: number, f: Format): FootagePlan["segments"] {
+  const every = Number(f.cutEveryBeats);
+  const minLen = every === 1 ? 0.35 : 0.8;
+  const cuts = [0];
+  if (every === 0) { /* one continuous shot */ } else if (beats.length >= every * 2) {
+    for (let k = every; k < beats.length; k += every) {
+      const b = beats[k]!;
+      if (b - cuts[cuts.length - 1]! >= minLen && dur - b >= minLen) cuts.push(b);
+    }
+  } else for (let t = 2; dur - t >= 1.2; t += 2) cuts.push(t);
+  cuts.push(dur);
+  const takes = (plan.performances ?? []).filter((p) => p.z >= 5).map((p) => p.t);
+  const show = plan.showDuration ?? 180;
+  const segs: FootagePlan["segments"] = [];
+  for (let k = 0; k < cuts.length - 1; k++) {
+    const t0 = cuts[k]!, len = cuts[k + 1]! - t0;
+    const synced = takes.length > 0 && (f.shots === "synced" || (f.shots === "mixed" && k % 2 === 0));
+    let src = synced ? takes[k % takes.length]! + t0 : show * (0.08 + 0.84 * Math.random());
+    src = Math.min(Math.max(0, src), Math.max(0, show - len - 0.1));
+    segs.push({ at: +t0.toFixed(3), len: +len.toFixed(3), src: +src.toFixed(3) });
+  }
+  return segs;
+}
+
+/** Render the graded footage background once (near-lossless), so the clips only overlay text. */
+async function renderFootageBg(plan: FootagePlan, dur: number, out: string, f?: Format | null, flashes: number[] = []): Promise<void> {
+  const { inputs, chains } = footageGraph(plan, dur, 0, f, flashes);
+  await run("ffmpeg", [
+    "-y", "-hide_banner", "-loglevel", "error", ...inputs,
+    "-filter_complex", chains.join(";"), "-map", "[bg]", "-t", String(dur), "-r", String(FPS),
+    "-c:v", "libx264", "-preset", "veryfast", "-crf", "12", "-pix_fmt", "yuv420p", "-an", out,
+  ]);
+}
+
+type FootagePlan = { footage: string; prepared?: string; crop?: string | null; matched: boolean; showDuration?: number; performances?: { t: number; z: number }[]; segments: { at: number; len: number; src: number }[] };
+type Ctx = { dur: number; beatsLocal: number[]; caption: string; credit: Png; sample: Png | null; key: string; footage?: FootagePlan | null; fmt?: Format | null; opener?: string | null; lyricLines?: LyricLine[] | null; downbeats?: number[] | null };
+type LyricLine = { w: string; start: number; end: number }[];
+
+const SIZE = { small: 0.8, medium: 1, large: 1.2 } as const;
+const ACCENT: Record<Format["accent"], string> = { yellow: "#FFE14D", pink: "#FF4FA3", cyan: "#3DE7FF", lime: "#B6FF3B" };
+const SERIF = "/System/Library/Fonts/Supplemental/Georgia Bold Italic.ttf";
+// The references use TikTok's classic in-app font (a geometric sans, semibold): Avenir Next Demi Bold is the closest on macOS.
+const TIKTOK_FONT = existsSync("/System/Library/Fonts/Avenir Next.ttc") ? "/System/Library/Fonts/Avenir Next.ttc" : FONT.display;
+/** /clips lyric-video look (user's reference, 13 Dec): the sung words appear one by one exactly when sung, white,
+ *  lowercase, Avenir Next Condensed Medium, soft shadow, no outline, 0.1 s fade, 1–2 words per row, stacked
+ *  centred; the screen clears when the next lyric line starts. */
+const LYRIC_FONT = existsSync("/System/Library/Fonts/Avenir Next Condensed.ttc") ? "/System/Library/Fonts/Avenir Next Condensed.ttc" : FONT.display;
+const LYRIC_FONT_INDEX = LYRIC_FONT === FONT.display ? 0 : 5;
+const LYRIC_SIZE = 122;
+
+/** Rows of one lyric line: short neighbours share a row ("but my", "all the"), the rest one word per row. */
+function lyricRows(line: LyricLine): number[][] {
+  const rows: number[][] = [];
+  line.forEach((w, j) => {
+    const r = rows[rows.length - 1];
+    const len = r ? r.reduce((n, k) => n + line[k]!.w.length, 0) : 99;
+    if (r && r.length < 2 && len + w.w.length <= 6) r.push(j);
+    else rows.push([j]);
+  });
+  return rows;
+}
+
+/** Reference sizes: lyrics = tiny "every word.", pov = medium two-liner, beat = big narrow block. */
+const TT = { small: { size: 46, maxWidth: 900 }, medium: { size: 70, maxWidth: 720 }, large: { size: 100, maxWidth: 620 } } as const;
+
+/** Text look for an AI format: no boxes, CapCut-style outline/shadow/glow, accent-coloured keywords. */
+function lookOf(f: Format): { font: string; fontIndex?: number; fx: NonNullable<TextItem["fx"]>; accent: string; colors: (text: string) => string[] } {
+  const accent = ACCENT[f.accent] ?? ACCENT.yellow;
+  const white = (t: string) => t.split(/\s+/).map(() => "#ffffff");
+  const outline = { stroke: 7, strokeColor: "#000000", shadow: 12, shadowAlpha: 0.55 };
+  switch (f.textStyle) {
+    case "tiktok": return { font: TIKTOK_FONT, fontIndex: TIKTOK_FONT === FONT.display ? 0 : 2, fx: { shadow: 6, shadowAlpha: 0.5 }, accent: "#ffffff", colors: white };
+    case "highlight": {
+      return { font: FONT.display, fx: outline, accent, colors: (t) => {
+        const w = t.split(/\s+/); const k = w.reduce((bi, x, i) => (x.replace(/[^\p{L}]/gu, "").length > w[bi]!.replace(/[^\p{L}]/gu, "").length ? i : bi), 0);
+        return w.map((_, i) => (i === k ? accent : "#ffffff"));
+      } };
+    }
+    case "clean-shadow": return { font: FONT.display, fx: { shadow: 20, shadowAlpha: 0.85 }, accent, colors: white };
+    case "serif-glow": return { font: existsSync(SERIF) ? SERIF : FONT.display, fx: { glow: 18, glowColor: accent, shadow: 10, shadowAlpha: 0.6 }, accent, colors: white };
+    case "two-tone": return { font: FONT.display, fx: { ...outline, stroke: 6 }, accent, colors: (t) => t.split(/\s+/).map((_, i) => (i % 2 ? accent : "#ffffff")) };
+    default: return { font: FONT.display, fx: outline, accent, colors: white };
+  }
+}
+
+/** "Dă-i play și dansează acum" → ["Dă-i play", "și dansează", "acum"]: 1–3 word blocks for beat-synced captions. */
+function chunks(caption: string): string[] {
+  const w = caption.split(/\s+/).filter(Boolean);
+  const out: string[] = [];
+  for (let i = 0; i < w.length; ) {
+    const n = w.length - i <= 3 ? w.length - i : w[i]!.length + (w[i + 1]?.length ?? 0) > 14 ? 1 : 2;
+    out.push(w.slice(i, i + n).join(" "));
+    i += n;
+  }
+  return out;
+}
+
+function textItemsFor(ctx: { template: Template; caption: string; key: string; fmt?: Format | null; opener?: string | null; lyricLines?: LyricLine[] | null }): TextItem[] {
+  const { template, caption, key, fmt: f } = ctx;
+  if (f?.textStyle === "tiktok") {
+    const L = lookOf(f);
+    const tt = TT[f.textSize];
+    const base = { font: L.font, fontIndex: L.fontIndex, color: "#ffffff", split: true, box: null, fx: L.fx };
+    if (ctx.lyricLines?.length) // pasted lyrics: the sung line, plain, one line at a time
+      return ctx.lyricLines.map((line, i) => ({ ...base, key: `${key}-L${i}-h0`, text: line.map((x) => x.w).join(" "), size: TT.medium.size, maxWidth: TT.medium.maxWidth }));
+    return [{ ...base, key: `${key}-lines`, text: caption, size: tt.size, maxWidth: tt.maxWidth }];
+  }
+  if (!f && template === "lyrics" && ctx.lyricLines?.length)
+    return ctx.lyricLines.flatMap((line, i) =>
+      line.map((w, j) => ({
+        key: `${key}-W${i}-${j}`, text: w.w.toLocaleLowerCase("ro"), font: LYRIC_FONT, fontIndex: LYRIC_FONT_INDEX, size: LYRIC_SIZE,
+        color: "#ffffff", maxWidth: 1000, split: false, box: null, fx: { shadow: 6, shadowAlpha: 0.45 },
+      }))
+    );
+  if (f && ctx.lyricLines?.length) {
+    // karaoke lyric clip: every line once per sung word, the current word in the accent colour, words still to come dimmed
+    const L = lookOf(f);
+    const m = SIZE[f.textSize];
+    return ctx.lyricLines.flatMap((line, i) =>
+      line.map((_, h) => ({
+        key: `${key}-L${i}-h${h}`, text: line.map((x) => x.w).join(" "), font: L.font, size: Math.round(104 * m), color: "#ffffff",
+        maxWidth: 940, split: true, box: null, fx: L.fx,
+        wordColors: line.map((_, j) => (j === h ? L.accent : j < h ? "#ffffff" : "#ffffffa6")),
+      }))
+    );
+  }
+  if (f) {
+    const L = lookOf(f);
+    const m = SIZE[f.textSize];
+    const item = (k: string, text: string, size: number, colors?: string[]): TextItem =>
+      ({ key: k, text, font: L.font, size: Math.round(size * m), color: "#ffffff", maxWidth: 940, split: true, box: null, fx: L.fx, wordColors: colors ?? L.colors(text) });
+    const out: TextItem[] = [];
+    if (ctx.opener) out.push(item(`${key}-opener`, ctx.opener, 112, ctx.opener.split(/\s+/).map((_, i, a) => (i === a.length - 1 ? L.accent : "#ffffff"))));
+    out.push(item(`${key}-lines`, caption, 96));
+    if (f.textReveal === "chunks-on-beat" || f.textReveal === "karaoke")
+      chunks(caption).forEach((c, i) => {
+        if (f.textReveal === "chunks-on-beat") out.push(item(`${key}-c${i}`, c, 140));
+        else c.split(/\s+/).forEach((_, h) => out.push(item(`${key}-c${i}-h${h}`, c, 140, c.split(/\s+/).map((_, j) => (j === h ? L.accent : "#ffffff")))));
+      });
+    if (f.textReveal === "word-per-beat") {
+      const words = [...new Set(caption.split(/\s+/).map(beatWord).filter(Boolean))];
+      words.forEach((w, i) => {
+        out.push({ ...item(`${key}-w${i}-light`, w, 190, [i % 2 ? L.accent : "#ffffff"]), split: false });
+        out.push({ ...item(`${key}-w${i}-dark`, w, 190, [i % 2 ? L.accent : "#ffffff"]), split: false });
+      });
+    }
+    return out;
+  }
   if (template === "lyrics")
     return [{ key: `${key}-lines`, text: caption, font: FONT.display, size: 108, color: "#ffffff", maxWidth: 940, split: true, box: null }];
   if (template === "pov")
     return [
-      { key: `${key}-lines`, text: caption, font: FONT.display, size: 78, color: "#0a0a0d", maxWidth: 900, split: true, box: { color: "#ffffff", pad: 22, radius: 18 } },
+      FOOTAGE
+        ? { key: `${key}-lines`, text: caption, font: FONT.display, size: 96, color: "#ffffff", maxWidth: 940, split: true, box: null }
+        : { key: `${key}-lines`, text: caption, font: FONT.display, size: 78, color: "#0a0a0d", maxWidth: 900, split: true, box: { color: "#ffffff", pad: 22, radius: 18 } },
     ];
   // beat: each word in white and black, plus the full caption for the ending
   const words = [...new Set(caption.split(/\s+/).map(beatWord).filter(Boolean))];
@@ -236,12 +457,52 @@ function textItemsFor(ctx: { template: Template; caption: string; key: string })
   ];
 }
 
+/** Old timing: 0.3 s + 0.9 s per line. With --sync-music: each line lands on a bar start (downbeat), the lines spread
+ *  over the bars of the first ~70% of the clip, so the text moves with the music and is all on screen for the ending. */
+function lineStart(ctx: Ctx, i: number, n: number): number {
+  const d = (ctx.downbeats ?? []).filter((t) => t >= 0.15 && t < ctx.dur * 0.7);
+  if (!d.length) return 0.3 + i * 0.9;
+  const step = Math.max(1, Math.floor(d.length / n));
+  return Math.max(0, d[Math.min(i * step, d.length - 1)]! - 0.04);
+}
+
+function buildLyricWords(g: Graph, ctx: Ctx, pngs: Record<string, Png[]>): void {
+  const ls = ctx.lyricLines!;
+  const CY = 900; // centre of the text block
+  ls.forEach((line, i) => {
+    const end = i + 1 < ls.length ? Math.max(0, ls[i + 1]![0]!.start - 0.05) : ctx.dur;
+    const rows = lyricRows(line);
+    const img = (j: number) => pngs[`${ctx.key}-W${i}-${j}`]?.[0];
+    const rowH = Math.round(LYRIC_SIZE * 0.98);
+    const top = CY - (rows.length * rowH) / 2;
+    rows.forEach((row, r) => {
+      const space = Math.round(LYRIC_SIZE * 0.02); // the PNGs already carry shadow padding on both sides
+      const parts = row.map(img);
+      if (parts.some((p) => !p)) return;
+      const width = parts.reduce((n, p) => n + p!.w, 0) + space * (row.length - 1);
+      let x = Math.round((W - width) / 2);
+      row.forEach((j, k) => {
+        const p = parts[k]!;
+        const a = Math.max(0, line[j]!.start - 0.03);
+        if (a < end) g.png(p, x, Math.round(top + r * rowH + (rowH - p.h) / 2), { fadeIn: a, fadeDur: 0.1, enable: between(a, end) });
+        x += p.w + space;
+      });
+    });
+  });
+}
+
 function buildLyrics(g: Graph, ctx: Ctx, pngs: Record<string, Png[]>): void {
+  if (ctx.lyricLines?.length && !ctx.fmt) {
+    buildLyricWords(g, ctx, pngs);
+    if (ctx.footage) g.add(`[avis]anullsink`);
+    return;
+  }
   const lines = pngs[`${ctx.key}-lines`] ?? [];
   const ys = stack(lines, 800, 18);
-  lines.forEach((l, i) => g.png(l, `(W-w)/2`, ys[i] ?? 0, { fadeIn: 0.3 + i * 0.9 }));
-  g.add(`[avis]lowpass=f=160,lowpass=f=160,volume=0.95,showwaves=s=${W}x260:mode=cline:colors=${C.hook}:rate=${FPS}:scale=sqrt:draw=full,format=rgba[wave]`);
-  g.overlay("[wave]", 0, 1330);
+  lines.forEach((l, i) => g.png(l, `(W-w)/2`, ys[i] ?? 0, { fadeIn: lineStart(ctx, i, lines.length) }));
+  if (ctx.footage) g.add(`[avis]anullsink`);
+  else g.add(`[avis]lowpass=f=160,lowpass=f=160,volume=0.95,showwaves=s=${W}x260:mode=cline:colors=${C.hook}:rate=${FPS}:scale=sqrt:draw=full,format=rgba[wave]`);
+  if (!ctx.footage) g.overlay("[wave]", 0, 1330);
   g.add(`color=c=${C.hook}:s=${W}x14:r=${FPS}:d=${ctx.dur}[bar]`);
   g.overlay("[bar]", `-w+w*t/${ctx.dur}`, 0);
 }
@@ -253,16 +514,20 @@ function buildPov(g: Graph, ctx: Ctx, pngs: Record<string, Png[]>): void {
     g.png(l, `(W-w)/2`, y, { fadeIn: 0.05 + i * 0.15 });
     y += l.h + 10;
   });
+  if (ctx.footage) {
+    g.add(`[avis]anullsink`);
+    return;
+  }
   g.add(`[avis]showfreqs=s=${W}x620:mode=bar:ascale=cbrt:fscale=log:win_size=2048:averaging=2:rate=${FPS}:colors=${C.replay},format=rgba[freqs]`);
   g.overlay("[freqs]", 0, 960);
 }
 
-function buildBeat(g: Graph, ctx: Ctx, pngs: Record<string, Png[]>): void {
+function buildBeat(g: Graph, ctx: Ctx, pngs: Record<string, Png[]>, from = 0): void {
   const words = [...new Set(ctx.caption.split(/\s+/).map(beatWord).filter(Boolean))];
   const sequence = ctx.caption.split(/\s+/).map(beatWord).filter(Boolean);
   const finalAt = Math.max(2, ctx.dur - 2.5);
-  const beats = ctx.beatsLocal.filter((t) => t < finalAt);
-  if (beats.length < 2) for (let t = 0; t < finalAt; t += 0.5) beats.push(t);
+  const beats = ctx.beatsLocal.filter((t) => t >= from && t < finalAt);
+  if (beats.length < 2) for (let t = from; t < finalAt; t += 0.5) beats.push(t);
   beats.sort((a, b) => a - b);
 
   const bgCycle = [null, C.hook, C.panel, C.replay] as const; // null = stage (base colour)
@@ -272,7 +537,7 @@ function buildBeat(g: Graph, ctx: Ctx, pngs: Record<string, Png[]>): void {
   beats.forEach((t0, k) => {
     const t1 = Math.min(beats[k + 1] ?? finalAt, finalAt);
     if (t1 <= t0) return;
-    const bg = bgCycle[k % bgCycle.length] ?? null;
+    const bg = ctx.footage || ctx.fmt ? null : (bgCycle[k % bgCycle.length] ?? null); // AI looks: text only, no colour blocks
     if (bg) bgIntervals.set(bg, [...(bgIntervals.get(bg) ?? []), between(t0, t1)]);
     const word = sequence[k % sequence.length] ?? "";
     const wi = words.indexOf(word);
@@ -284,11 +549,108 @@ function buildBeat(g: Graph, ctx: Ctx, pngs: Record<string, Png[]>): void {
   for (const [color, terms] of bgIntervals) g.filter(`drawbox=x=0:y=0:w=iw:h=ih:color=${color}@1:t=fill:enable='${terms.join("+")}'`);
   for (const [key, terms] of wordIntervals) {
     const p = pngs[key]?.[0];
-    if (p) g.png(p, `(W-w)/2`, Math.round((H - p.h) / 2 - 60), { enable: terms.join("+") });
+    if (p) g.png(p, `(W-w)/2`, Math.round((ctx.fmt ? anchorY(ctx.fmt) : H / 2 - 60) - p.h / 2), { enable: terms.join("+") });
   }
   const lines = pngs[`${ctx.key}-lines`] ?? [];
-  const ys = stack(lines, 860, 16);
+  const ys = stack(lines, ctx.fmt ? anchorY(ctx.fmt) : 860, 16);
   lines.forEach((l, i) => g.png(l, `(W-w)/2`, ys[i] ?? 0, { fadeIn: finalAt + i * 0.25, enable: `gte(t,${finalAt})` }));
+}
+
+/** Vertical centre of the text block for an AI format. */
+function anchorY(f: Format): number {
+  if (f.textStyle === "tiktok") return f.frame === "letterbox" ? 960 : f.textPosition === "bottom" ? 1150 : 880;
+  return f.textPosition === "top" ? 430 : f.textPosition === "bottom" ? 1380 : 900;
+}
+
+const OPENER_S = 1.8; // the hook headline owns the first 1.8 s
+
+/** AI edit: opener → beat-synced text (karaoke / chunks / lines / words) → full caption at the end, so it loops into the opener. */
+function buildAi(g: Graph, ctx: Ctx, pngs: Record<string, Png[]>): void {
+  const f = ctx.fmt!;
+  const GAP = -36; // fx padding (outline + shadow) makes PNGs taller than the glyphs: pull lines together
+  g.add(`[avis]anullsink`);
+  if (f.textStyle === "tiktok") {
+    // reference look: the text is simply there, the whole clip, no entrance animation
+    const TGAP = -Math.round(TT[f.textSize].size * 0.42);
+    if (ctx.lyricLines?.length) {
+      const ls = ctx.lyricLines;
+      ls.forEach((line, i) => {
+        const a = i === 0 ? 0 : Math.max(0, line[0]!.start - 0.1);
+        const b = i + 1 < ls.length ? Math.max(0, ls[i + 1]![0]!.start - 0.1) : ctx.dur;
+        const img = pngs[`${ctx.key}-L${i}-h0`] ?? [];
+        const cy = stack(img, anchorY(f), TGAP);
+        img.forEach((l, j) => g.png(l, `(W-w)/2`, cy[j] ?? 0, { enable: between(a, b) }));
+      });
+    } else {
+      const lines = pngs[`${ctx.key}-lines`] ?? [];
+      const ys = stack(lines, anchorY(f), TGAP);
+      lines.forEach((l, i) => g.png(l, `(W-w)/2`, ys[i] ?? 0));
+    }
+    return;
+  }
+  if (ctx.lyricLines?.length) {
+    const ls = ctx.lyricLines;
+    ls.forEach((line, i) => {
+      const lineEnd = i + 1 < ls.length ? ls[i + 1]![0]!.start - 0.05 : ctx.dur;
+      line.forEach((wd, h) => {
+        const a = h === 0 ? Math.max(0, wd.start - 0.15) : wd.start;
+        const b = h + 1 < line.length ? line[h + 1]!.start : lineEnd;
+        const img = pngs[`${ctx.key}-L${i}-h${h}`] ?? [];
+        const cy = stack(img, anchorY(f), GAP);
+        img.forEach((l, j) => g.png(l, `(W-w)/2`, cy[j] ?? 0, h === 0 ? { pop: a, enable: between(a, b) } : { enable: between(a, b) }));
+      });
+    });
+    if (f.progressBar) {
+      g.add(`color=c=${C.hook}:s=${W}x10:r=${FPS}:d=${ctx.dur}[bar]`);
+      g.overlay("[bar]", `-w+w*t/${ctx.dur}`, 0);
+    }
+    return;
+  }
+  const opener = pngs[`${ctx.key}-opener`] ?? [];
+  const from = opener.length ? OPENER_S : 0;
+  if (opener.length) {
+    const ys = stack(opener, 900, GAP);
+    opener.forEach((l, i) => g.png(l, `(W-w)/2`, ys[i] ?? 0, { pop: 0.05 + i * 0.12, enable: `lt(t,${OPENER_S})` }));
+  }
+  const lines = pngs[`${ctx.key}-lines`] ?? [];
+  const ys = stack(lines, anchorY(f), GAP);
+  const finalAt = Math.max(from + 2, ctx.dur - 2.5);
+  const beatsIn = (a: number, b: number) => ctx.beatsLocal.filter((t) => t >= a && t < b);
+  if (f.textReveal === "word-per-beat") buildBeat(g, ctx, pngs, from);
+  else if (f.textReveal === "chunks-on-beat" || f.textReveal === "karaoke") {
+    const cs = chunks(ctx.caption);
+    const words = cs.reduce((n, c) => n + c.split(/\s+/).length, 0);
+    // one word per beat (karaoke) or one block per beat group; fall back to even spacing on slow/absent beats
+    let beats = beatsIn(from, finalAt);
+    const need = f.textReveal === "karaoke" ? words : cs.length;
+    if (beats.length < need) beats = Array.from({ length: need }, (_, i) => from + ((finalAt - from) * i) / need);
+    const step = beats.length / need;
+    let w = 0;
+    cs.forEach((c, i) => {
+      const n = c.split(/\s+/).length;
+      const t0 = beats[Math.floor((f.textReveal === "karaoke" ? w : i) * step)]!;
+      const t1 = i + 1 < cs.length ? beats[Math.floor((f.textReveal === "karaoke" ? w + n : i + 1) * step)] ?? finalAt : finalAt;
+      if (f.textReveal === "chunks-on-beat") {
+        const img = pngs[`${ctx.key}-c${i}`] ?? [];
+        const cy = stack(img, anchorY(f), GAP);
+        img.forEach((l, j) => g.png(l, `(W-w)/2`, cy[j] ?? 0, { pop: t0, enable: between(t0, t1) }));
+      } else {
+        for (let h = 0; h < n; h++) {
+          const a = h === 0 ? t0 : beats[Math.floor((w + h) * step)] ?? t0;
+          const b = h + 1 < n ? beats[Math.floor((w + h + 1) * step)] ?? t1 : t1;
+          const img = pngs[`${ctx.key}-c${i}-h${h}`] ?? [];
+          const cy = stack(img, anchorY(f), GAP);
+          img.forEach((l, j) => g.png(l, `(W-w)/2`, cy[j] ?? 0, h === 0 ? { pop: a, enable: between(a, b) } : { enable: between(a, b) }));
+        }
+      }
+      w += n;
+    });
+    lines.forEach((l, i) => g.png(l, `(W-w)/2`, ys[i] ?? 0, { pop: finalAt + i * 0.12, enable: `gte(t,${finalAt})` }));
+  } else lines.forEach((l, i) => g.png(l, `(W-w)/2`, ys[i] ?? 0, { pop: from + 0.2 + i * 0.6 }));
+  if (f.progressBar) {
+    g.add(`color=c=${C.hook}:s=${W}x10:r=${FPS}:d=${ctx.dur}[bar]`);
+    g.overlay("[bar]", `-w+w*t/${ctx.dur}`, 0);
+  }
 }
 
 function ffmpegArgs(template: Template, ctx: Ctx, pngs: Record<string, Png[]>, audio: string, out: string): string[] {
@@ -297,16 +659,18 @@ function ffmpegArgs(template: Template, ctx: Ctx, pngs: Record<string, Png[]>, a
     lyrics: ["0x5c1236", "0x0a0a0d", "0x10303b"],
     pov: ["0x0f3644", "0x0a0a0d", "0x3a0f2c"],
   };
-  const g = new Graph(ctx.dur, GRADIENT[template]);
+  const g = new Graph(ctx.dur, GRADIENT[template] ?? (ctx.fmt ? GRADIENT.lyrics : undefined));
+  if (ctx.footage) g.useFootage(ctx.footage);
   const d = ctx.dur;
   g.add(`[0:a]atrim=0:${d},asetpts=PTS-STARTPTS,afade=t=in:d=0.05,afade=t=out:st=${(d - 0.4).toFixed(2)}:d=0.4,asplit=2[aout][avis]`);
-  if (template === "lyrics") buildLyrics(g, ctx, pngs);
+  if (ctx.fmt) buildAi(g, ctx, pngs);
+  else if (template === "lyrics") buildLyrics(g, ctx, pngs);
   else if (template === "pov") buildPov(g, ctx, pngs);
   else {
     g.add(`[avis]anullsink`);
     buildBeat(g, ctx, pngs);
   }
-  g.png(ctx.credit, `(W-w)/2`, 1720);
+  // No song/artist label burned in: the credit goes in the post text (caption.txt), not on the video.
   if (ctx.sample) g.png(ctx.sample, `W-w-40`, 60);
   const { filter, videoOut } = g.build();
   return [
@@ -337,11 +701,11 @@ async function pool<T>(items: T[], n: number, fn: (t: T) => Promise<void>): Prom
 async function main(): Promise<void> {
   const t0 = Date.now();
   const { song, live, sample: sampleData } = await loadSong(songArg);
-  const hook = song.candidates.find((c) => c.rank === 1);
-  if (!hook) throw new Error(`${song.id} has no rank-1 candidate`);
+  const hook = song.candidates.find((c) => c.rank === RANK);
+  if (!hook) throw new Error(`${song.id} has no rank-${RANK} candidate`);
   const dur = +(hook.end - hook.start).toFixed(3);
   const fmt = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
-  console.log(`[clips] ${song.title} — ${song.artist} · hook ${fmt(hook.start)}–${fmt(hook.end)} · ${live ? "LIVE" : "cache"}${sampleData ? " (SAMPLE DATA)" : ""}`);
+  console.log(`[clips] ${song.title} — ${song.artist} · proposal #${RANK} ${fmt(hook.start)}–${fmt(hook.end)} · ${live ? "LIVE" : "cache"}${sampleData ? " (SAMPLE DATA)" : ""}`);
 
   const captions: CaptionFile = await getCaptions(ROOT, song, `${fmt(hook.start)}–${fmt(hook.end)}`, { refresh: !!flag("refresh-captions") });
   const sample = sampleData || captions.source === "sample";
@@ -356,6 +720,76 @@ async function main(): Promise<void> {
   const audio = await loadAudio(song, hook.start, hook.end, tmp, live);
   const beatsLocal = song.beats.filter((b) => b >= hook.start && b < hook.end).map((b) => +(b - hook.start).toFixed(3));
 
+  let edit: EditSpec | null = null;
+  if (AI) {
+    const gaps = beatsLocal.slice(1).map((b, i) => b - beatsLocal[i]!).sort((a, b) => a - b);
+    const bpm = gaps.length ? 60 / gaps[Math.floor(gaps.length / 2)]! : null;
+    edit = await getEditSpec(ROOT, song, `${fmt(hook.start)}–${fmt(hook.end)}`, bpm, captions);
+    console.log(`[clips] edit: ${edit.source}${edit.model ? ` (${edit.model})` : ""} · ${TEMPLATES.map((t) => `${t}: ${edit!.formats[t].concept}`).join(" | ")}`);
+  }
+  const words: CaptionSet = edit ? edit.captions : captions.captions;
+
+  // Lyric clip: when the label's lyrics are in data/lyrics/<id>.txt, the lyrics template shows the real sung words,
+  // timed to the hook (scripts/lyrics-sync.py). Never Whisper's own words: it mishears sung Romanian.
+  const jobs0 = () => LANGS.flatMap((l) => TEMPLATES.map((t) => `${l}-${t}`)).filter((j) => !ONLY || ONLY.includes(j));
+  let lyricLines: LyricLine[] | null = null;
+  const lyricsFile = path.join(ROOT, "data/lyrics", `${song.id}.txt`);
+  // LYRICS_TEST_JSON (local visual test only, never for real renders): skip the sync and use these timed words
+  if (process.env.LYRICS_TEST_JSON) {
+    const ws = JSON.parse(readFileSync(process.env.LYRICS_TEST_JSON, "utf8")) as { words: (LyricLine[number] & { line: number })[] };
+    const byLine = new Map<number, LyricLine>();
+    for (const w of ws.words) byLine.set(w.line, [...(byLine.get(w.line) ?? []), w]);
+    lyricLines = [...byLine.values()].flatMap((l) => (l.length > 5 ? [l.slice(0, Math.ceil(l.length / 2)), l.slice(Math.ceil(l.length / 2))] : [l]));
+  } else if ((edit || SYNC_MUSIC) && existsSync(lyricsFile) && jobs0().some((j) => j.endsWith("-lyrics"))) {
+    const outFile = path.join(tmp, "lyrics-sync.json");
+    const res = await run(BACKEND_PY, [path.join(ROOT, "scripts/lyrics-sync.py"), "--audio", audio, "--lyrics", lyricsFile, "--dur", String(dur), "--out", outFile]).catch((e: unknown) => `failed: ${e}`);
+    console.log(`[clips] lyrics sync: ${String(res).trim()}`);
+    const ws = existsSync(outFile) ? (JSON.parse(readFileSync(outFile, "utf8")) as { words: LyricLine; matched: number }) : null;
+    if (ws && ws.words.length >= 4 && ws.matched >= 0.5) {
+      // one screen per lyric line; long lines (> 5 words) split in two halves
+      const byLine = new Map<number, LyricLine>();
+      for (const w of ws.words as (LyricLine[number] & { line: number })[]) byLine.set(w.line, [...(byLine.get(w.line) ?? []), w]);
+      lyricLines = [...byLine.values()].flatMap((l) => (l.length > 5 ? [l.slice(0, Math.ceil(l.length / 2)), l.slice(Math.ceil(l.length / 2))] : [l]));
+    }
+    // one machine-readable line for the UI (app/api/clips): did the pasted lyrics land on the singing?
+    console.log(`[clips] lyrics result: ${JSON.stringify(lyricLines
+      ? { ok: true, words: lyricLines.flat().length, matched: ws?.matched ?? null }
+      : { ok: false, words: ws?.words.length ?? 0, matched: ws?.matched ?? null })}`);
+  }
+  let downbeats: number[] | null = null;
+  if (SYNC_MUSIC && !edit && jobs0().some((j) => j.endsWith("-lyrics"))) {
+    const outFile = path.join(tmp, "downbeats.json");
+    const res = await run(BACKEND_PY, [path.join(ROOT, "scripts/caption-downbeats.py"), "--audio", audio, "--beats", beatsLocal.join(","), "--out", outFile]).catch((e: unknown) => `failed: ${e}`);
+    console.log(`[clips] downbeats: ${String(res).trim()}`);
+    if (existsSync(outFile)) downbeats = (JSON.parse(readFileSync(outFile, "utf8")) as { downbeats: number[] }).downbeats;
+  }
+  const bgByTemplate: Partial<Record<Template, string>> = {};
+
+  let footage: FootagePlan | null = null;
+  if (FOOTAGE) {
+    if (!existsSync(FOOTAGE)) throw new Error(`footage not found: ${FOOTAGE}`);
+    const planFile = path.join(tmp, "footage-plan.json");
+    const res = await run(BACKEND_PY, [
+      path.join(ROOT, "scripts/footage-plan.py"),
+      "--footage", FOOTAGE, "--audio", audio, "--dur", String(dur), "--beats", beatsLocal.join(","), "--out", planFile,
+    ]);
+    footage = JSON.parse(readFileSync(planFile, "utf8")) as FootagePlan;
+    console.log(`[clips] footage plan: ${res.trim()}`);
+    if (edit) {
+      const wanted = [...new Set((ONLY ?? TEMPLATES.map((t) => `x-${t}`)).map((j) => j.split("-")[1] as Template))];
+      await Promise.all(wanted.map(async (t) => {
+        const f = edit!.formats[t];
+        const out = path.join(tmp, `footage-bg-${t}.mp4`);
+        await renderFootageBg({ ...footage!, segments: segmentsFor(footage!, beatsLocal, dur, f) }, dur, out, f, beatsLocal);
+        bgByTemplate[t] = out;
+      }));
+    } else {
+      const bgFile = path.join(tmp, "footage-bg.mp4");
+      await renderFootageBg(footage, dur, bgFile);
+      footage = { ...footage, prepared: bgFile };
+    }
+  }
+
   const jobs = LANGS.flatMap((lang) => TEMPLATES.map((template) => ({ lang, template })))
     .filter((j) => !ONLY || ONLY.includes(`${j.lang}-${j.template}`));
 
@@ -363,7 +797,7 @@ async function main(): Promise<void> {
   const items: TextItem[] = [
     { key: "credit", text: `${song.title} — ${song.artist}`, font: FONT.bold, size: 42, color: "#ffffff", maxWidth: 960, split: false, box: { color: "#0a0a0dcc", pad: 16, radius: 14 } },
     { key: "sample", text: "SAMPLE", font: FONT.bold, size: 34, color: "#0a0a0d", maxWidth: 400, split: false, box: { color: "#fbbf24", pad: 12, radius: 8 } },
-    ...jobs.flatMap(({ lang, template }) => textItemsFor({ template, caption: captions.captions[lang][template], key: `${lang}-${template}` })),
+    ...jobs.flatMap(({ lang, template }) => textItemsFor({ template, caption: words[lang][template], key: `${lang}-${template}`, fmt: edit?.formats[template] ?? null, opener: template === "lyrics" && lyricLines ? null : edit?.openers?.[template][lang] ?? null, lyricLines: template === "lyrics" && (lang === "ro" || !edit) ? lyricLines : null })),
   ];
   const pngs = await renderText(items, path.join(tmp, "text"));
   const credit = pngs.credit?.[0];
@@ -376,7 +810,15 @@ async function main(): Promise<void> {
     const started = Date.now();
     const name = `${template}-${lang}`;
     const out = path.join(outDir, `${name}.mp4`);
-    const ctx: Ctx = { dur, beatsLocal, caption: captions.captions[lang][template], credit, sample: samplePng, key: `${lang}-${template}` };
+    const ctx: Ctx = {
+      dur, beatsLocal, caption: words[lang][template], credit, sample: samplePng, key: `${lang}-${template}`,
+      footage: footage && bgByTemplate[template] ? { ...footage, prepared: bgByTemplate[template] } : footage,
+      fmt: edit?.formats[template] ?? null,
+      opener: template === "lyrics" && lyricLines ? null : edit?.openers?.[template][lang] ?? null,
+      lyricLines: template === "lyrics" && (lang === "ro" || !edit) ? lyricLines : null,
+      downbeats: template === "lyrics" ? downbeats : null,
+    };
+    if (ctx.lyricLines) ctx.caption = ctx.lyricLines.map((l) => l.map((x) => x.w).join(" ")).join(" / ");
     await run("ffmpeg", ffmpegArgs(template, ctx, pngs, audio, out));
     const posterAt = template === "beat" ? dur - 1 : template === "lyrics" ? 4.5 : 2;
     await run("ffmpeg", ["-y", "-hide_banner", "-loglevel", "error", "-ss", String(posterAt), "-i", out, "-frames:v", "1", "-q:v", "4", path.join(outDir, `${name}.jpg`)]);
@@ -388,7 +830,10 @@ async function main(): Promise<void> {
   // 3) manifest (merge with an existing one when --only re-renders a subset)
   const manifestPath = path.join(outDir, "manifest.json");
   type Manifest = { clips: typeof clips } & Record<string, unknown>;
-  const prev: Manifest | null = ONLY && existsSync(manifestPath) ? (JSON.parse(readFileSync(manifestPath, "utf8")) as Manifest) : null;
+  const prev0: Manifest | null = ONLY && existsSync(manifestPath) ? (JSON.parse(readFileSync(manifestPath, "utf8")) as Manifest) : null;
+  // a different proposal = a different 15 s: clips cut from the old window are dropped, not mixed in
+  const prevWin = (prev0?.window as { start?: number } | undefined)?.start;
+  const prev = prev0 && prevWin !== undefined && Math.abs(prevWin - hook.start) < 0.01 ? prev0 : null;
   const merged = [...(prev?.clips ?? []).filter((c) => !clips.some((n) => n.file === c.file)), ...clips];
   const order = (c: (typeof clips)[number]) => TEMPLATES.indexOf(c.template) * 10 + LANGS.indexOf(c.lang);
   merged.sort((a, b) => order(a) - order(b));
@@ -400,10 +845,15 @@ async function main(): Promise<void> {
         title: song.title,
         artist: song.artist,
         window: { start: hook.start, end: hook.end },
+        rank: RANK,   // which of the engine's 3 proposals these clips are cut from
         sampleData,
-        captionSource: captions.source,
-        captionModel: captions.model,
+        captionSource: edit?.source === "claude" ? "claude" : captions.source,
+        captionModel: edit?.source === "claude" ? edit.model : captions.model,
         generatedAt: new Date().toISOString(),
+        // AI edit of this generation (null = fixed templates): who chose the format and what it is.
+        edit: edit ? { source: edit.source, model: edit.model, formats: edit.formats, openers: edit.openers } : ONLY ? ((prev as { edit?: unknown } | null)?.edit ?? null) : null,
+        // Background video of the latest render (null = gradient).
+        footage: FOOTAGE ? path.resolve(FOOTAGE) : null,
         clips: merged.map(({ ms: _ms, ...c }) => c),
       },
       null,

@@ -1,0 +1,25 @@
+{
+  "songId": "gr-florianrus-partea-mea-de-vin",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T18:28:27Z",
+  "items": [
+    {
+      "videoId": "hqp-g_TMMug",
+      "title": "Florian Rus - Partea mea de vină (TIKTOK VERSION)",
+      "channel": "Music Snacks",
+      "views": 123,
+      "duration": 61,
+      "url": "https://www.youtube.com/watch?v=hqp-g_TMMug"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "challenge",
+        "views": 123
+      }
+    ],
+    "suggestedTemplate": "beat",
+    "hashtags": []
+  }
+}

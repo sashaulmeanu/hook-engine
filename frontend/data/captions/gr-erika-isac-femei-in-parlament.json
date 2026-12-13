@@ -1,0 +1,28 @@
+{
+  "songId": "gr-erika-isac-femei-in-parlament",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Fetele conduc, iar regulile le scriem noi",
+      "pov": "POV: tu și gașca ta intrați în club",
+      "beat": "Ridică mâinile sus"
+    },
+    "pl": {
+      "lyrics": "Dziewczyny rządzą, a zasady piszemy my",
+      "pov": "POV: ty i twoja ekipa wchodzicie do klubu",
+      "beat": "Ręce w górę"
+    },
+    "tr": {
+      "lyrics": "Kızlar yönetir, kuralları biz yazarız",
+      "pov": "POV: sen ve ekibin kulübe giriyorsunuz",
+      "beat": "Eller havaya"
+    },
+    "bg": {
+      "lyrics": "Момичетата управляват, правилата пишем ние",
+      "pov": "POV: ти и бандата ти влизате в клуба",
+      "beat": "Ръцете горе"
+    }
+  }
+}

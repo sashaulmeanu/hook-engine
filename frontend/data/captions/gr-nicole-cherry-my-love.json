@@ -1,0 +1,28 @@
+{
+  "songId": "gr-nicole-cherry-my-love",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Doar tu și eu, restul nu contează",
+      "pov": "POV: ți-a scris primul noapte bună",
+      "beat": "Dansați în doi"
+    },
+    "pl": {
+      "lyrics": "Tylko ty i ja, reszta się nie liczy",
+      "pov": "POV: pierwszy napisał ci dobranoc",
+      "beat": "Zatańczcie we dwoje"
+    },
+    "tr": {
+      "lyrics": "Sadece sen ve ben, gerisi önemsiz",
+      "pov": "POV: iyi geceler mesajını ilk o attı",
+      "beat": "İkiniz birlikte dans edin"
+    },
+    "bg": {
+      "lyrics": "Само ти и аз, другото няма значение",
+      "pov": "POV: той пръв ти писа лека нощ",
+      "beat": "Танцувайте двамата"
+    }
+  }
+}

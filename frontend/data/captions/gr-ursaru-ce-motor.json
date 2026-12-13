@@ -1,0 +1,28 @@
+{
+  "songId": "gr-ursaru-ce-motor",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:21:42Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Turăm la maxim până se aprinde asfaltul",
+      "pov": "POV: ai mașina nouă și toată gașca după tine",
+      "beat": "Bagă viteză și dansează"
+    },
+    "pl": {
+      "lyrics": "Kręcimy na maksa, aż zapali się asfalt",
+      "pov": "POV: masz nowe auto i całą ekipę za sobą",
+      "beat": "Wrzuć bieg i tańcz"
+    },
+    "tr": {
+      "lyrics": "Asfalt tutuşana kadar sonuna kadar gaz",
+      "pov": "POV: yeni araban var, bütün ekip peşinde",
+      "beat": "Vitese tak ve dans et"
+    },
+    "bg": {
+      "lyrics": "Газ до дупка, докато асфалтът пламне",
+      "pov": "POV: имаш нова кола и цялата банда е с теб",
+      "beat": "Давай газ и танцувай"
+    }
+  }
+}

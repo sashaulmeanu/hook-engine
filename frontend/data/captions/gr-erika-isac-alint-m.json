@@ -1,0 +1,28 @@
+{
+  "songId": "gr-erika-isac-alint-m",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Am nevoie doar de puțină tandrețe",
+      "pov": "POV: vrei doar o îmbrățișare lungă",
+      "beat": "Mișcă-te lent"
+    },
+    "pl": {
+      "lyrics": "Potrzebuję tylko odrobiny czułości",
+      "pov": "POV: chcesz tylko długiego przytulenia",
+      "beat": "Ruszaj się powoli"
+    },
+    "tr": {
+      "lyrics": "Sadece biraz şefkate ihtiyacım var",
+      "pov": "POV: sadece uzun bir sarılma istiyorsun",
+      "beat": "Yavaşça hareket et"
+    },
+    "bg": {
+      "lyrics": "Трябва ми само малко нежност",
+      "pov": "POV: искаш само дълга прегръдка",
+      "beat": "Движи се бавно"
+    }
+  }
+}

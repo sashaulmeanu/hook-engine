@@ -1,0 +1,28 @@
+{
+  "songId": "gr-inna-caliente",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Noaptea e fierbinte și nimeni nu doarme",
+      "pov": "POV: vară, club și zero griji",
+      "beat": "Încinge ringul"
+    },
+    "pl": {
+      "lyrics": "Noc jest gorąca i nikt nie śpi",
+      "pov": "POV: lato, klub i zero zmartwień",
+      "beat": "Rozgrzej parkiet"
+    },
+    "tr": {
+      "lyrics": "Gece sıcak ve kimse uyumuyor",
+      "pov": "POV: yaz, kulüp ve sıfır dert",
+      "beat": "Pisti ısıt"
+    },
+    "bg": {
+      "lyrics": "Нощта е гореща и никой не спи",
+      "pov": "POV: лято, клуб и нула грижи",
+      "beat": "Разгорещи дансинга"
+    }
+  }
+}

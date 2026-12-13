@@ -1,0 +1,28 @@
+{
+  "songId": "gr-ursaru-ponte-pa-mi",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-12T22:51:07.926821Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Vara asta are un singur refren",
+      "pov": "POV: vara începe cu piesa asta",
+      "beat": "Toți pe ritm"
+    },
+    "pl": {
+      "lyrics": "To lato ma tylko jeden refren",
+      "pov": "POV: lato zaczyna się od tego",
+      "beat": "Wszyscy w rytm"
+    },
+    "tr": {
+      "lyrics": "Bu yazın tek bir nakaratı var",
+      "pov": "POV: yaz bu şarkıyla başlıyor",
+      "beat": "Herkes ritme"
+    },
+    "bg": {
+      "lyrics": "Това лято има само един припев",
+      "pov": "POV: лятото започва с тази песен",
+      "beat": "Всички в ритъм"
+    }
+  }
+}

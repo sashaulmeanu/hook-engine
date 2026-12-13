@@ -1,0 +1,28 @@
+{
+  "songId": "gr-the-motans-viitorul-sun-bine",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Ce vine e mai frumos decât ce-a fost",
+      "pov": "POV: ai început un capitol nou",
+      "beat": "Dansează zâmbind"
+    },
+    "pl": {
+      "lyrics": "Co nadchodzi, jest piękniejsze od tego, co było",
+      "pov": "POV: zaczęłaś nowy rozdział",
+      "beat": "Tańcz z uśmiechem"
+    },
+    "tr": {
+      "lyrics": "Gelen günler, geçenlerden daha güzel",
+      "pov": "POV: yeni bir sayfa açtın",
+      "beat": "Gülümseyerek dans et"
+    },
+    "bg": {
+      "lyrics": "Идващото е по-красиво от миналото",
+      "pov": "POV: започна нова глава",
+      "beat": "Танцувай с усмивка"
+    }
+  }
+}

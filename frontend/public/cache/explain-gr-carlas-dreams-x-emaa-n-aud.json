@@ -1,0 +1,53 @@
+{
+  "songId": "gr-carlas-dreams-x-emaa-n-aud",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 44.02,
+      "end": 59.02,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 98% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 87% of the song, easy to lip-sync."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 57.19,
+      "end": 72.19,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 74% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 85% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    },
+    {
+      "rank": 3,
+      "start": 65.99,
+      "end": 80.99,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 86% of the song."
+        }
+      ],
+      "summary": "One of the loudest parts"
+    }
+  ]
+}

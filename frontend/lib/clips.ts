@@ -23,6 +23,19 @@ export const ClipManifestSchema = z.object({
   captionSource: z.enum(["claude", "sample"]),
   captionModel: z.string().nullable(),
   generatedAt: z.string(),
+  footage: z.string().nullish(),
+  // Which of the engine's 3 proposals the clips were cut from (make-clip --rank); absent on older renders = #1.
+  rank: z.number().int().min(1).max(3).nullish(),
+  // --ai renders: who chose the edit format of each template (scripts/ai-edit.ts). "random" = no API key, not AI.
+  edit: z
+    .object({
+      source: z.enum(["claude", "random", "manual"]),
+      model: z.string().nullable(),
+      // Hook headline shown alone for the first 1.8 s, per template and language (null for random).
+      openers: z.record(z.string(), z.record(z.string(), z.string())).nullish(),
+      formats: z.record(z.string(), z.object({ concept: z.string() }).passthrough()),
+    })
+    .nullish(),
   clips: z.array(ClipSchema),
 });
 
@@ -39,12 +52,20 @@ export async function getClipManifest(songId?: string): Promise<ClipManifest | n
     id = ((await r.json()) as { latest?: string }).latest;
     if (!id) return null;
   }
-  const r = await fetch(`/clips/${encodeURIComponent(id)}/manifest.json`, { cache: "no-store" });
+  let r = await fetch(`/clips/${encodeURIComponent(id)}/manifest.json`, { cache: "no-store" });
+  // Clips rendered on demand after `next start` are not in the static file list yet: read them through the API.
+  const viaApi = r.status === 404;
+  if (viaApi) r = await fetch(`/api/clips/file/${encodeURIComponent(id)}/manifest.json`, { cache: "no-store" });
   if (r.status === 404) return null;
   if (!r.ok) throw new Error(`clips manifest ${r.status}`);
   const parsed = ClipManifestSchema.safeParse(await r.json());
   if (!parsed.success) throw new Error("Clip manifest does not match the expected shape. Re-run npm run clips.");
-  return parsed.data;
+  // ?v= busts the browser cache when clips are re-rendered in place.
+  const v = `?v=${encodeURIComponent(parsed.data.generatedAt)}`;
+  // Files are always read through the API: a re-render can add files (e.g. PL/TR/BG) after `next start`,
+  // and those 404 as static files even when the manifest itself was in the static list.
+  const url = (u: string) => u.replace(/^\/clips\//, "/api/clips/file/") + v;
+  return { ...parsed.data, clips: parsed.data.clips.map((c) => ({ ...c, file: url(c.file), poster: url(c.poster) })) };
 }
 
 /** Songs that have rendered clips (public/clips/index.json). Empty when nothing was rendered. */

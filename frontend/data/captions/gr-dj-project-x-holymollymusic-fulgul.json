@@ -1,0 +1,28 @@
+{
+  "songId": "gr-dj-project-x-holymollymusic-fulgul",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Iarna are farmecul ei când ești aici",
+      "pov": "POV: prima ninsoare și voi doi afară",
+      "beat": "Dansează prin zăpadă"
+    },
+    "pl": {
+      "lyrics": "Zima ma swój urok, gdy jesteś obok",
+      "pov": "POV: pierwszy śnieg, a wy dwoje na dworze",
+      "beat": "Tańcz w śniegu"
+    },
+    "tr": {
+      "lyrics": "Sen buradayken kışın bir büyüsü var",
+      "pov": "POV: ilk kar ve ikiniz dışarıdasınız",
+      "beat": "Karda dans et"
+    },
+    "bg": {
+      "lyrics": "Зимата има своя чар, когато си тук",
+      "pov": "POV: първи сняг и вие двамата навън",
+      "beat": "Танцувай в снега"
+    }
+  }
+}

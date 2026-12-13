@@ -1,0 +1,49 @@
+{
+  "songId": "gr-nicole-cherry-scrie-mi-pe-suflet",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 34.78,
+      "end": 49.78,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 79% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "Voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 44.33,
+      "end": 59.33,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 92% of the song."
+        },
+        {
+          "key": "peak-bar",
+          "text": "It contains the single loudest bar of the track."
+        }
+      ],
+      "summary": "First time the hook arrives + one of the loudest parts"
+    },
+    {
+      "rank": 3,
+      "start": 76.67,
+      "end": 91.67,
+      "reasons": [
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Starts on a section change"
+    }
+  ]
+}

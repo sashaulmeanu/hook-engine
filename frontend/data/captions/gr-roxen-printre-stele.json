@@ -1,0 +1,28 @@
+{
+  "songId": "gr-roxen-printre-stele",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Visez cu ochii la cerul nopții",
+      "pov": "POV: o noapte de vară pe acoperiș",
+      "beat": "Lasă-te purtat de melodie"
+    },
+    "pl": {
+      "lyrics": "Śnię, patrząc w nocne niebo",
+      "pov": "POV: letnia noc na dachu",
+      "beat": "Daj się ponieść melodii"
+    },
+    "tr": {
+      "lyrics": "Gece göğüne bakarak hayal kuruyorum",
+      "pov": "POV: çatıda bir yaz gecesi",
+      "beat": "Melodiye kendini bırak"
+    },
+    "bg": {
+      "lyrics": "Мечтая, загледана в нощното небе",
+      "pov": "POV: лятна нощ на покрива",
+      "beat": "Остави се на мелодията"
+    }
+  }
+}

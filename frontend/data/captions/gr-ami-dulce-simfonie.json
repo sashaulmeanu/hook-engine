@@ -1,0 +1,28 @@
+{
+  "songId": "gr-ami-dulce-simfonie",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Inima mea bate pe note de iubire",
+      "pov": "POV: îi asculți râsul ca pe o melodie",
+      "beat": "Lasă muzica să curgă"
+    },
+    "pl": {
+      "lyrics": "Moje serce bije w rytmie miłości",
+      "pov": "POV: słuchasz jej śmiechu jak melodii",
+      "beat": "Pozwól muzyce płynąć"
+    },
+    "tr": {
+      "lyrics": "Kalbim aşkın notalarıyla atıyor",
+      "pov": "POV: kahkahasını bir şarkı gibi dinliyorsun",
+      "beat": "Müziği akışına bırak"
+    },
+    "bg": {
+      "lyrics": "Сърцето ми бие в ритъм на любов",
+      "pov": "POV: слушаш смеха ѝ като мелодия",
+      "beat": "Остави музиката да тече"
+    }
+  }
+}

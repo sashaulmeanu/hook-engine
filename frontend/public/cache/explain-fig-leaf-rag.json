@@ -1,0 +1,41 @@
+{
+  "songId": "fig-leaf-rag",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 47.86,
+      "end": 62.86,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 77% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    },
+    {
+      "rank": 2,
+      "start": 40.12,
+      "end": 55.12,
+      "reasons": [
+        {
+          "key": "lift",
+          "text": "The energy jumps 28% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "Energy jumps in"
+    },
+    {
+      "rank": 3,
+      "start": 69.73,
+      "end": 84.73,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 73% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "songId": "gr-alina-eremia-as-da",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Orice pentru încă o clipă cu tine",
+      "pov": "POV: ai schimba tot ca să-l ai înapoi",
+      "beat": "Cântă cu sufletul"
+    },
+    "pl": {
+      "lyrics": "Wszystko za jeszcze jedną chwilę z tobą",
+      "pov": "POV: zmieniłabyś wszystko, by go odzyskać",
+      "beat": "Śpiewaj całą duszą"
+    },
+    "tr": {
+      "lyrics": "Seninle bir an daha için her şey",
+      "pov": "POV: onu geri almak için her şeyi değiştirirdin",
+      "beat": "Ruhunla söyle"
+    },
+    "bg": {
+      "lyrics": "Всичко за още миг с теб",
+      "pov": "POV: би променила всичко, за да го върнеш",
+      "beat": "Пей с душата си"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "songId": "gr-minelli-bug-a-boo",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Un flirt jucăuș care nu-ți iese din cap",
+      "pov": "POV: crush-ul ți-a dat iar like",
+      "beat": "Hai pe ringul de dans"
+    },
+    "pl": {
+      "lyrics": "Zalotny flirt, który nie wychodzi z głowy",
+      "pov": "POV: crush znowu dał ci lajka",
+      "beat": "Chodź na parkiet"
+    },
+    "tr": {
+      "lyrics": "Aklından çıkmayan oyuncu bir flört",
+      "pov": "POV: hoşlandığın kişi yine beğeni attı",
+      "beat": "Hadi dans pistine"
+    },
+    "bg": {
+      "lyrics": "Игрив флирт, който не излиза от ума ти",
+      "pov": "POV: crush-ът ти пак ти даде лайк",
+      "beat": "Хайде на дансинга"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "songId": "gr-gran-error-slow-dance",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Doar noi doi și o melodie lentă",
+      "pov": "POV: te ia de mână la final de petrecere",
+      "beat": "Strânge-l în brațe"
+    },
+    "pl": {
+      "lyrics": "Tylko my dwoje i wolna melodia",
+      "pov": "POV: bierze cię za rękę pod koniec imprezy",
+      "beat": "Przytul go mocno"
+    },
+    "tr": {
+      "lyrics": "Sadece ikimiz ve yavaş bir melodi",
+      "pov": "POV: parti sonunda elini tutuyor",
+      "beat": "Ona sıkıca sarıl"
+    },
+    "bg": {
+      "lyrics": "Само ние двамата и бавна мелодия",
+      "pov": "POV: хваща те за ръката в края на купона",
+      "beat": "Прегърни го силно"
+    }
+  }
+}

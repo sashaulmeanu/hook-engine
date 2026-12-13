@@ -1,0 +1,28 @@
+{
+  "songId": "gr-alina-eremia-mark-stam-doar-noi",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Lumea dispare când ești lângă mine",
+      "pov": "POV: o seară întreagă fără telefoane",
+      "beat": "Cântați-o împreună"
+    },
+    "pl": {
+      "lyrics": "Świat znika, gdy jesteś obok mnie",
+      "pov": "POV: cały wieczór bez telefonów",
+      "beat": "Zaśpiewajcie razem"
+    },
+    "tr": {
+      "lyrics": "Yanımdayken dünya kayboluyor",
+      "pov": "POV: telefonsuz koca bir akşam",
+      "beat": "Birlikte söyleyin"
+    },
+    "bg": {
+      "lyrics": "Светът изчезва, когато си до мен",
+      "pov": "POV: цяла вечер без телефони",
+      "beat": "Пейте я заедно"
+    }
+  }
+}

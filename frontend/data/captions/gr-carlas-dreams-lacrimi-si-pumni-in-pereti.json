@@ -1,0 +1,28 @@
+{
+  "songId": "gr-carlas-dreams-lacrimi-si-pumni-in-pereti",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Furia și dorul se bat în mine",
+      "pov": "POV: ai aflat adevărul la 3 noaptea",
+      "beat": "Urlă refrenul"
+    },
+    "pl": {
+      "lyrics": "Złość i tęsknota walczą we mnie",
+      "pov": "POV: poznałaś prawdę o 3 w nocy",
+      "beat": "Wykrzycz refren"
+    },
+    "tr": {
+      "lyrics": "Öfke ve özlem içimde savaşıyor",
+      "pov": "POV: gerçeği gece 3'te öğrendin",
+      "beat": "Nakaratı haykır"
+    },
+    "bg": {
+      "lyrics": "Гняв и копнеж се борят в мен",
+      "pov": "POV: научи истината в 3 през нощта",
+      "beat": "Изкрещи припева"
+    }
+  }
+}

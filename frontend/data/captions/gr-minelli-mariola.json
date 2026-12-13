@@ -1,0 +1,28 @@
+{
+  "songId": "gr-minelli-mariola",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Vine ea și toată sala se întoarce",
+      "pov": "POV: ești vedeta petrecerii în seara asta",
+      "beat": "Toată lumea în picioare"
+    },
+    "pl": {
+      "lyrics": "Wchodzi ona i cała sala się odwraca",
+      "pov": "POV: dziś wieczorem jesteś gwiazdą imprezy",
+      "beat": "Wszyscy na nogi"
+    },
+    "tr": {
+      "lyrics": "O geliyor ve bütün salon dönüp bakıyor",
+      "pov": "POV: bu gece partinin yıldızı sensin",
+      "beat": "Herkes ayağa"
+    },
+    "bg": {
+      "lyrics": "Тя идва и цялата зала се обръща",
+      "pov": "POV: тази вечер ти си звездата на купона",
+      "beat": "Всички на крака"
+    }
+  }
+}

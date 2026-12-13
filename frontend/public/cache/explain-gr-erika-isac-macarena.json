@@ -1,0 +1,53 @@
+{
+  "songId": "gr-erika-isac-macarena",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 51.55,
+      "end": 66.55,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 71% of it)."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 79% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "It comes back later + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 31.67,
+      "end": 46.67,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 93% of the song, easy to lip-sync."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 82% of the song."
+        }
+      ],
+      "summary": "Voice-forward + one of the loudest parts"
+    },
+    {
+      "rank": 3,
+      "start": 61.81,
+      "end": 76.81,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 96% of it)."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 42% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "It comes back later + energy jumps in"
+    }
+  ]
+}

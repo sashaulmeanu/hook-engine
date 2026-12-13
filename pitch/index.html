@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<title>Hook Engine · HACKSTAGE</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="data.js"></script>
+<style>
+  :root {
+    --ink: #0b0908;
+    --paper: #f3ead9;
+    --paper-2: #cfc3ad;
+    --red: #e4462b;
+    --blue: #4f7cff;
+    --gold: #f2b84b;
+    --display: "Iowan Old Style", "Palatino", Georgia, serif;
+    --mono: "SF Mono", "JetBrains Mono", Menlo, monospace;
+    --sans: "Avenir Next", "Helvetica Neue", sans-serif;
+    --beat: 0;
+    --level: 0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 100%; height: 100%; background: var(--ink); color: var(--paper); overflow: hidden; cursor: none; }
+  body.cursor { cursor: default; }
+
+  /* ---------- living background ---------- */
+  #bg { position: fixed; inset: 0; z-index: 0; }
+  .grain { position: fixed; inset: -50%; z-index: 1; pointer-events: none; opacity: .07;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+    animation: grain 1s steps(6) infinite; }
+  @keyframes grain { 0%{transform:translate(0,0)} 25%{transform:translate(-3%,2%)} 50%{transform:translate(2%,-3%)} 75%{transform:translate(-2%,-1%)} 100%{transform:translate(1%,3%)} }
+  .vignette { position: fixed; inset: 0; z-index: 1; pointer-events: none; background: radial-gradient(ellipse at center, transparent 45%, rgba(0,0,0,.75) 100%); }
+
+  /* ---------- stage ---------- */
+  #stage { position: fixed; inset: 0; z-index: 2; }
+  .slide { position: absolute; inset: 0; padding: 8vh 7vw; display: flex; flex-direction: column; justify-content: center;
+    opacity: 0; visibility: hidden; transition: opacity .7s ease, visibility 0s linear .7s; }
+  .slide.on { opacity: 1; visibility: visible; transition: opacity .7s ease; }
+
+  .kicker { font: 500 1.05vw/1 var(--mono); letter-spacing: .32em; text-transform: uppercase; color: var(--red); margin-bottom: 3vh; }
+  h1, h2 { font-family: var(--display); font-weight: 400; letter-spacing: -.02em; line-height: .95; }
+  h1 { font-size: 9.5vw; }
+  h2 { font-size: 5.6vw; max-width: 16ch; }
+  h2 em, h1 em { font-style: italic; color: var(--red); }
+  .lede { font: 400 1.9vw/1.35 var(--sans); color: var(--paper-2); max-width: 46ch; margin-top: 3.5vh; }
+  .lede b { color: var(--paper); font-weight: 600; }
+  .mono { font-family: var(--mono); }
+
+  /* word-by-word reveal */
+  .w { display: inline-block; opacity: 0; transform: translateY(.45em) rotate(2deg); filter: blur(8px); }
+  .on .w { animation: wIn .8s cubic-bezier(.2,.8,.2,1) forwards; animation-delay: calc(var(--i) * 70ms + 150ms); }
+  @keyframes wIn { to { opacity: 1; transform: none; filter: none; } }
+  .rise { opacity: 0; transform: translateY(30px); }
+  .on .rise { animation: rise .9s cubic-bezier(.2,.8,.2,1) forwards; animation-delay: var(--d, .6s); }
+  @keyframes rise { to { opacity: 1; transform: none; } }
+
+  /* ---------- cover ---------- */
+  .cover h1 { font-size: 13vw; transform: scale(calc(1 + var(--beat) * .025)); transform-origin: left center; }
+  .cover h1 .dot { display: inline-block; width: .16em; height: .16em; border-radius: 50%; background: var(--red); vertical-align: .62em; margin-right: .12em;
+    box-shadow: 0 0 calc(10px + var(--beat) * 60px) var(--red); }
+  .meta { position: absolute; left: 7vw; right: 7vw; bottom: 6vh; display: flex; justify-content: space-between; font: 500 .95vw/1 var(--mono); letter-spacing: .2em; text-transform: uppercase; color: var(--paper-2); }
+  .press { animation: blink 1.6s ease-in-out infinite; color: var(--paper); }
+  @keyframes blink { 50% { opacity: .25; } }
+
+  /* ---------- heatmap / proof ---------- */
+  .chart { position: relative; width: 100%; height: 38vh; margin-top: 5vh; }
+  .chart svg { width: 100%; height: 100%; overflow: visible; }
+  .chart .area { fill: url(#heatGrad); }
+  .chart .line { fill: none; stroke: var(--paper); stroke-width: 2; stroke-dasharray: 4000; stroke-dashoffset: 4000; }
+  .on .chart .line { animation: draw 2.6s ease forwards .4s; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  .chart .area { opacity: 0; } .on .chart .area { animation: fade 1.2s ease forwards 1.6s; }
+  @keyframes fade { to { opacity: 1; } }
+  .band { position: absolute; top: 0; bottom: 0; background: color-mix(in srgb, var(--blue) 26%, transparent); border-left: 2px solid var(--blue); border-right: 2px solid var(--blue); opacity: 0; }
+  .band span { position: absolute; top: -3.2vh; left: 0; font: 600 .9vw/1 var(--mono); letter-spacing: .15em; color: var(--blue); white-space: nowrap; }
+  .pick { position: absolute; top: -2vh; bottom: -2vh; border-left: 3px solid var(--red); opacity: 0; transform: translateY(-40px); }
+  .pick b { position: absolute; bottom: -4.6vh; left: -1.1vw; width: 2.2vw; height: 2.2vw; border-radius: 50%; background: var(--red); color: var(--ink); display: grid; place-items: center; font: 700 1vw/1 var(--mono); }
+  .pick.r1 { border-left-width: 5px; }
+  .s-proof.step1 .pick { animation: drop .7s cubic-bezier(.3,1.6,.5,1) forwards; animation-delay: calc(var(--k) * .35s); }
+  .s-proof.step2 .band { animation: fade .8s ease forwards; }
+  @keyframes drop { to { opacity: 1; transform: none; } }
+  .verdict { position: absolute; right: 7vw; top: 14vh; font: 400 9vw/1 var(--display); color: var(--red); transform: rotate(-8deg) scale(2.4); opacity: 0;
+    border: .5vw solid var(--red); padding: 1vh 2.4vw; border-radius: 1vw; }
+  .s-proof.step3 .verdict { animation: stamp .5s cubic-bezier(.2,1.8,.4,1) forwards; }
+  @keyframes stamp { to { transform: rotate(-8deg) scale(1); opacity: .95; } }
+  .legend { display: flex; gap: 3vw; margin-top: 7vh; font: 500 1vw/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--paper-2); }
+  .legend i { display: inline-block; width: 1.4vw; height: .9vw; margin-right: .6vw; vertical-align: middle; }
+
+  /* ---------- pipeline ---------- */
+  .pipe { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2vw; margin-top: 7vh; }
+  .stage-card { border-top: 2px solid var(--paper); padding-top: 2.4vh; opacity: 0; transform: translateY(40px); }
+  .on .stage-card { animation: rise .8s cubic-bezier(.2,.8,.2,1) forwards; animation-delay: calc(var(--k) * .28s + .5s); }
+  .stage-card .n { font: 500 1vw/1 var(--mono); color: var(--red); letter-spacing: .2em; }
+  .stage-card h3 { font: 400 2.7vw/1.05 var(--display); margin: 1.6vh 0 1.4vh; }
+  .stage-card p { font: 400 1.25vw/1.4 var(--sans); color: var(--paper-2); }
+  .mini { height: 9vh; margin-top: 2.5vh; overflow: hidden; display: flex; align-items: flex-end; gap: 3px; }
+  .mini i { flex: 1; background: var(--paper); opacity: .8; height: calc(var(--h) * 100%); transform-origin: bottom; transform: scaleY(min(1, calc(.3 + var(--level) * .8))); transition: transform .08s linear; }
+
+  /* ---------- numbers ---------- */
+  .big { display: flex; align-items: baseline; gap: 2vw; }
+  .big .num { font: 400 20vw/.85 var(--display); letter-spacing: -.04em; color: var(--paper); text-shadow: 0 0 calc(var(--beat) * 40px) rgba(228,70,43,.6); }
+  .big .num sup { font-size: .35em; color: var(--red); vertical-align: .9em; }
+  .big .of { font: 400 2.2vw/1.2 var(--sans); color: var(--paper-2); max-width: 18ch; }
+  .bars { margin-top: 5vh; display: grid; gap: 1.6vh; max-width: 70vw; }
+  .bar { display: grid; grid-template-columns: 22vw 1fr 6vw; align-items: center; gap: 1.5vw; font: 500 1.15vw/1 var(--mono); }
+  .bar .track { height: 2.6vh; background: rgba(243,234,217,.08); position: relative; overflow: hidden; }
+  .bar .fill { position: absolute; inset: 0 auto 0 0; width: 0; background: var(--paper-2); transition: width 1.6s cubic-bezier(.2,.8,.2,1); }
+  .bar.us .fill { background: var(--red); }
+  .bar .v { text-align: right; }
+  .bar.us { color: var(--paper); } .bar:not(.us) { color: var(--paper-2); }
+
+  /* ---------- chorus split ---------- */
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 5vw; margin-top: 6vh; }
+  .split .col { border-left: 3px solid var(--red); padding-left: 2vw; }
+  .split .col.alt { border-color: var(--blue); }
+  .split .k { font: 500 1vw/1 var(--mono); letter-spacing: .2em; text-transform: uppercase; color: var(--paper-2); }
+  .split .val { font: 400 10vw/1 var(--display); margin: 1.5vh 0; }
+  .split .col.alt .val { color: var(--blue); }
+  .split .col:not(.alt) .val { color: var(--red); }
+  .split p { font: 400 1.5vw/1.35 var(--sans); color: var(--paper-2); max-width: 30ch; }
+  .split p b { color: var(--paper); }
+  .dots { display: flex; flex-wrap: wrap; gap: .35vw; margin-top: 2.5vh; max-width: 34vw; }
+  .dots i { width: .9vw; height: .9vw; border-radius: 50%; background: rgba(243,234,217,.12); transform: scale(0); }
+  .on .dots i { animation: pop .3s ease forwards; animation-delay: calc(var(--k) * 12ms + .9s); }
+  .dots i.y { background: var(--red); } .col.alt .dots i.y { background: var(--blue); }
+  @keyframes pop { to { transform: scale(1); } }
+
+  /* ---------- clips ---------- */
+  .phones { display: flex; gap: 2.2vw; margin-top: 5vh; justify-content: flex-start; }
+  .phone { width: 14.5vw; aspect-ratio: 9/16; border-radius: 1.6vw; overflow: hidden; position: relative; background: #000;
+    box-shadow: 0 2vh 6vh rgba(0,0,0,.6), 0 0 0 2px rgba(243,234,217,.18); opacity: 0; transform: translateY(60px) rotate(var(--r)); }
+  .on .phone { animation: phoneIn 1s cubic-bezier(.2,.9,.2,1) forwards; animation-delay: calc(var(--k) * .18s + .4s); }
+  @keyframes phoneIn { to { opacity: 1; transform: translateY(calc(var(--beat) * -6px)) rotate(var(--r)); } }
+  .phone video { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .phone .lang { position: absolute; top: 1.2vh; left: 1vw; font: 700 .9vw/1 var(--mono); background: var(--paper); color: var(--ink); padding: .5vh .6vw; letter-spacing: .1em; }
+  .phone .none { position: absolute; inset: 0; display: grid; place-items: center; font: 500 .9vw/1.4 var(--mono); color: var(--paper-2); text-align: center; padding: 1vw; }
+
+  .render .phone { --r: 0deg !important; }
+  .render .phone video { visibility: hidden; }
+  .render .press, .render #prog { display: none; }
+  .render .on .phone { animation-name: phoneInR; }
+  @keyframes phoneInR { to { opacity: 1; transform: none; } }
+
+  /* ---------- live ---------- */
+  .url { font: 400 6vw/1 var(--display); margin-top: 4vh; color: var(--paper); }
+  .url span { color: var(--red); }
+  .cta { display: flex; gap: 3vw; margin-top: 6vh; }
+  .cta div { font: 500 1.3vw/1.4 var(--mono); color: var(--paper-2); border: 1px solid rgba(243,234,217,.3); padding: 2vh 1.6vw; }
+  .cta b { display: block; color: var(--paper); font: 400 2.2vw/1.1 var(--display); margin-bottom: .8vh; }
+
+  /* ---------- chrome ---------- */
+  #now { position: fixed; z-index: 5; right: 3vw; top: 3.5vh; font: 500 .85vw/1.4 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--paper-2); text-align: right; transition: opacity .6s; }
+  #now b { color: var(--paper); font-weight: 600; }
+  #now .eq { display: inline-flex; gap: 2px; height: .9vw; align-items: flex-end; margin-right: .6vw; vertical-align: middle; }
+  #now .eq i { width: 3px; background: var(--red); height: 30%; }
+  #prog { position: fixed; z-index: 5; left: 0; bottom: 0; height: 3px; background: var(--red); width: 0; transition: width .6s ease; }
+  #count { position: fixed; z-index: 5; left: 3vw; top: 3.5vh; font: 500 .85vw/1 var(--mono); letter-spacing: .2em; color: var(--paper-2); }
+  .src { position: absolute; left: 7vw; bottom: 5vh; font: 400 .85vw/1.4 var(--mono); color: rgba(243,234,217,.45); max-width: 80vw; }
+</style>
+</head>
+<body>
+<canvas id="bg"></canvas>
+<div class="grain"></div>
+<div class="vignette"></div>
+<div id="count"></div>
+<div id="now"></div>
+<div id="prog"></div>
+
+<main id="stage">
+
+  <!-- 1 · cover -->
+  <section class="slide cover" data-song="gr-inna-x-sean-paul-up">
+    <div class="kicker">HACKSTAGE · Global Records · 13.12.2026</div>
+    <h1><span class="dot"></span><span class="split-words">Hook Engine</span></h1>
+    <p class="lede rise" style="--d:1s">Cele <b>15 secunde</b> pe care fanii le dau înapoi, găsite doar din audio.</p>
+    <div class="meta"><span>Ascultați: propunerea #1 a modelului</span><span class="press">→ spațiu</span></div>
+  </section>
+
+  <!-- 2 · problem -->
+  <section class="slide" data-song="gr-minelli-bug-a-boo">
+    <div class="kicker">Problema</div>
+    <h2 class="split-words">La fiecare lansare, <em>cineva ghicește.</em></h2>
+    <p class="lede rise" style="--d:1.2s">Regula de azi: postezi refrenul, pe la 0:40. Pe cele 144 de piese din test, asta nimerește momentul fanilor în <b data-num="firstChorus" data-pct>51%</b> din cazuri. O dată din două, clipul promovează altă bucată decât cea care prinde.</p>
+  </section>
+
+  <!-- 3 · answer key -->
+  <section class="slide s-key" data-song="gr-carlas-dreams-secrete">
+    <div class="kicker">Cheia de răspuns</div>
+    <h2 class="split-words">Fanii au votat <em>deja.</em></h2>
+    <p class="lede rise" style="--d:1s">Graficul „Most replayed” de pe YouTube arată ce secunde dă lumea înapoi. Îl folosim doar ca să notăm modelul, <b>niciodată ca input</b>.</p>
+    <div class="chart" data-chart="gr-carlas-dreams-secrete" data-mode="key"></div>
+    <div class="legend rise" style="--d:2.4s"><span><i style="background:var(--paper)"></i>Cât de des e redat fiecare moment</span><span><i style="background:var(--blue)"></i>Vârful fanilor</span></div>
+  </section>
+
+  <!-- 4 · how -->
+  <section class="slide" data-song="gr-irina-rimes-beau">
+    <div class="kicker">Cum funcționează</div>
+    <h2 class="split-words">De la fișierul audio la <em>3 momente.</em></h2>
+    <div class="pipe">
+      <div class="stage-card" style="--k:0"><div class="n">01</div><h3>Audio</h3><p>Fișierul piesei, atât. Fără date de pe internet.</p><div class="mini" data-mini="12"></div></div>
+      <div class="stage-card" style="--k:1"><div class="n">02</div><h3>Ferestre de 15 s</h3><p>Energie, voce, repetiție, drop, poziție: la fiecare fereastră.</p><div class="mini" data-mini="18"></div></div>
+      <div class="stage-card" style="--k:2"><div class="n">03</div><h3>Model</h3><p>Învățat pe ce redau fanii. Testat pe piese pe care nu le-a văzut.</p><div class="mini" data-mini="24"></div></div>
+      <div class="stage-card" style="--k:3"><div class="n">04</div><h3>3 propuneri</h3><p>Trei momente de postat, în ordinea încrederii.</p><div class="mini" data-mini="3"></div></div>
+    </div>
+  </section>
+
+  <!-- 5 · proof (3 steps) -->
+  <section class="slide s-proof" data-song="gr-antonia-feat-erik-frank-matame" data-steps="3">
+    <div class="kicker">Pe o piesă din test</div>
+    <h2 class="split-words" style="font-size:4.4vw" data-title="gr-antonia-feat-erik-frank-matame"></h2>
+    <div class="chart" data-chart="gr-antonia-feat-erik-frank-matame" data-mode="proof"></div>
+    <div class="legend"><span><i style="background:var(--red)"></i>Propunerile noastre</span><span><i style="background:var(--blue)"></i>Vârful fanilor</span></div>
+    <div class="verdict">HIT</div>
+  </section>
+
+  <!-- 6 · numbers -->
+  <section class="slide" data-song="gr-gran-error-x-elvana-gjata-x-antonia-clap-clap" data-numbers>
+    <div class="kicker">Rezultate · 144 de piese, test onest</div>
+    <div class="big"><div class="num"><span data-count="hits3">111</span><sup>/144</sup></div><div class="of rise" style="--d:1.2s">piese în care unul din cele 3 momente propuse e chiar cel pe care îl redau fanii.</div></div>
+    <div class="bars">
+      <div class="bar us"><span>Hook Engine · top 3</span><div class="track"><div class="fill" data-w="top3"></div></div><span class="v" data-num="top3" data-pct></span></div>
+      <div class="bar us"><span>Hook Engine · #1</span><div class="track"><div class="fill" data-w="top1"></div></div><span class="v" data-num="top1" data-pct></span></div>
+      <div class="bar"><span>Refrenul la 0:40</span><div class="track"><div class="fill" data-w="firstChorus"></div></div><span class="v" data-num="firstChorus" data-pct></span></div>
+      <div class="bar"><span>Cea mai tare parte</span><div class="track"><div class="fill" data-w="heuristic"></div></div><span class="v" data-num="heuristic" data-pct></span></div>
+      <div class="bar"><span>La întâmplare</span><div class="track"><div class="fill" data-w="random"></div></div><span class="v" data-num="random" data-pct></span></div>
+    </div>
+    <div class="src">Împărțit pe piese, niciodată pe ferestre. Nimic reglat pe piesele de test. Hit = începe în marja de ~13 s a vârfului fanilor.</div>
+  </section>
+
+  <!-- 7 · chorus -->
+  <section class="slide" data-song="gr-inna-yalla">
+    <div class="kicker">Refrenul</div>
+    <h2 class="split-words" style="font-size:4.6vw;max-width:22ch">Când hitul e refrenul, <em>îl prindem.</em> Când nu e, tot îl căutăm.</h2>
+    <div class="split">
+      <div class="col">
+        <div class="k">Momentul fanilor = primul refren</div>
+        <div class="val"><span data-chorus="on">84</span><span style="font-size:.4em;color:var(--paper-2)">/85</span></div>
+        <p>piese prinse în top 3. Aproape <b>niciun refren viral ratat</b>.</p>
+        <div class="dots" data-dots="85" data-yes="84"></div>
+      </div>
+      <div class="col alt">
+        <div class="k">Momentul fanilor e în altă parte</div>
+        <div class="val"><span data-chorus="off">27</span><span style="font-size:.4em;color:var(--paper-2)">/59</span></div>
+        <p>piese găsite totuși, acolo unde „postează refrenul” <b>ratează din start</b>.</p>
+        <div class="dots" data-dots="59" data-yes="27"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 · clips -->
+  <section class="slide" data-song="gr-carlas-dreams-feat-inna-p-o-h-u-i" data-clips="gr-carlas-dreams-feat-inna-p-o-h-u-i">
+    <div class="kicker">Din moment în clip</div>
+    <h2 class="split-words" style="font-size:4.6vw">12 clipuri, <em>4 limbi</em>, gata de postat.</h2>
+    <div class="phones">
+      <div class="phone" style="--k:0;--r:-3deg"><video muted playsinline loop data-v="lyrics-ro"></video><span class="lang">RO</span></div>
+      <div class="phone" style="--k:1;--r:1.5deg"><video muted playsinline loop data-v="lyrics-pl"></video><span class="lang">PL</span></div>
+      <div class="phone" style="--k:2;--r:-1deg"><video muted playsinline loop data-v="pov-tr"></video><span class="lang">TR</span></div>
+      <div class="phone" style="--k:3;--r:3deg"><video muted playsinline loop data-v="beat-bg"></video><span class="lang">BG</span></div>
+    </div>
+  </section>
+
+  <!-- 9 · honesty -->
+  <section class="slide" data-song="gr-minelli-bug-a-boo">
+    <div class="kicker">Ce nu ascundem</div>
+    <h2 class="split-words">33 de ratări. <em>Le arătăm pe toate.</em></h2>
+    <p class="lede rise" style="--d:1.2s">Pe site, fiecare piesă are ștampila ei: HIT sau MISS. Acolo unde două încărcări YouTube ale aceleiași piese sunt de acord pe moment, prindem <b data-conf="top1">80%</b> din prima și <b data-conf="top3">100%</b> în top 3.</p>
+  </section>
+
+  <!-- 10 · live -->
+  <section class="slide" data-song="gr-inna-x-sean-paul-up">
+    <div class="kicker">Acum, live</div>
+    <h2 class="split-words">Dați-ne <em>o piesă.</em></h2>
+    <div class="cta rise" style="--d:1s">
+      <div><b>Try a song</b>Urcați un MP3 sau MP4. În câteva secunde: cele 3 momente.</div>
+      <div><b>Vote</b>Sala votează A / B / C. Apoi vedem ce au ales fanii.</div>
+      <div><b>Clips</b>Momentul ales devine 12 clipuri, în 4 limbi.</div>
+    </div>
+    <div class="url rise" style="--d:1.6s">localhost<span>:3000</span></div>
+  </section>
+
+  <!-- 11 · close -->
+  <section class="slide cover" data-song="gr-inna-yalla">
+    <div class="kicker">Hook Engine</div>
+    <h1 style="font-size:8.5vw"><span class="split-words">Postează momentul pe care</span> <em class="split-words">fanii îl dau înapoi.</em></h1>
+    <div class="meta"><span>Mulțumim · HACKSTAGE 2026</span><span>Global Records</span></div>
+  </section>
+
+</main>
+
+<script>
+(() => {
+  const P = window.PITCH;
+  const API = "http://localhost:8000";
+  const CLIPS = "http://localhost:3000/api/clips/file";
+  const slides = [...document.querySelectorAll(".slide")];
+  const RENDER = new URLSearchParams(location.search).has("render");   // frame-by-frame recording (pitch/record.mjs)
+  if (RENDER) document.body.classList.add("render");
+  const pct = (x) => Math.round(x * 100) + "%";
+
+  // ---------- real numbers from the snapshot (data.js, taken from the API) ----------
+  const B = P.baselines, T = P.backtest;
+  const vals = { top1: T.top1, top3: T.top3, firstChorus: B.firstChorus, heuristic: B.heuristic, random: B.random };
+  document.querySelectorAll("[data-num]").forEach((el) => { const v = vals[el.dataset.num]; if (v != null) el.textContent = pct(v); });
+  document.querySelectorAll("[data-w]").forEach((el) => { el.dataset.target = (vals[el.dataset.w] * 100).toFixed(1); });
+  const cf = B.confirmed && B.confirmed.confirmed;
+  if (cf) document.querySelectorAll("[data-conf]").forEach((el) => (el.textContent = pct(cf[el.dataset.conf])));
+  document.querySelectorAll("[data-chorus=on]").forEach((el) => (el.textContent = P.chorus.onChorusHit3));
+  document.querySelectorAll("[data-chorus=off]").forEach((el) => (el.textContent = P.chorus.offChorusHit3));
+
+  // ---------- word splitting ----------
+  document.querySelectorAll("[data-title]").forEach((el) => { const s = P.songs[el.dataset.title]; el.textContent = `${s.artist} — ${s.title}`; });
+  document.querySelectorAll(".split-words").forEach((el) => {
+    const walk = (node, acc) => {
+      [...node.childNodes].forEach((n) => {
+        if (n.nodeType === 3) {
+          const frag = document.createDocumentFragment();
+          n.textContent.split(/(\s+)/).forEach((t) => {
+            if (!t) return;
+            if (/^\s+$/.test(t)) { frag.append(" "); return; }
+            const s = document.createElement("span"); s.className = "w"; s.style.setProperty("--i", acc.i++); s.textContent = t; frag.append(s);
+          });
+          n.replaceWith(frag);
+        } else walk(n, acc);
+      });
+    };
+    walk(el, { i: 0 });
+  });
+  document.querySelectorAll("h1, h2").forEach((h) => { let i = 0; h.querySelectorAll(".w").forEach((w) => w.style.setProperty("--i", i++)); });
+
+  // ---------- charts from real fan graphs ----------
+  const W = 1000, H = 300;
+  document.querySelectorAll("[data-chart]").forEach((box) => {
+    const s = P.songs[box.dataset.chart]; const d = s.duration;
+    const pts = s.heatmap.map((p) => [(p.t / d) * W, H - p.v * H * 0.92]);
+    const line = "M" + pts.map((p) => p.map((x) => x.toFixed(1)).join(",")).join(" L");
+    box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">
+      <defs><linearGradient id="heatGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3ead9" stop-opacity=".35"/><stop offset="1" stop-color="#f3ead9" stop-opacity="0"/></linearGradient></defs>
+      <path class="area" d="${line} L${W},${H} L0,${H} Z"/><path class="line" d="${line}" vector-effect="non-scaling-stroke"/></svg>`;
+    const pk = s.replayPeak;
+    const band = document.createElement("div"); band.className = "band";
+    band.style.left = (pk.start / d) * 100 + "%"; band.style.width = ((pk.end - pk.start) / d) * 100 + "%";
+    band.innerHTML = `<span>VÂRFUL FANILOR · ${fmt(pk.start)}</span>`;
+    box.append(band);
+    if (box.dataset.mode === "key") { band.style.animation = "fade .8s ease forwards 2.8s"; }
+    if (box.dataset.mode === "proof") {
+      s.candidates.forEach((c, k) => {
+        const m = document.createElement("div"); m.className = "pick r" + c.rank; m.style.setProperty("--k", k);
+        m.style.left = (c.start / d) * 100 + "%"; m.innerHTML = `<b>${c.rank}</b>`; box.append(m);
+      });
+      const v = box.parentElement.querySelector(".verdict");
+      v.textContent = s.hitRank ? (s.hitRank === 1 ? "HIT #1" : "HIT #" + s.hitRank) : "MISS";
+    }
+  });
+  function fmt(t) { return Math.floor(t / 60) + ":" + String(Math.floor(t % 60)).padStart(2, "0"); }
+
+  // ---------- mini bars + dots ----------
+  document.querySelectorAll("[data-mini]").forEach((m) => { const n = +m.dataset.mini; for (let i = 0; i < n; i++) { const b = document.createElement("i"); b.style.setProperty("--h", (0.25 + Math.abs(Math.sin(i * 1.7 + n)) * 0.75).toFixed(2)); m.append(b); } });
+  document.querySelectorAll("[data-dots]").forEach((el) => { const n = +el.dataset.dots, y = +el.dataset.yes; for (let i = 0; i < n; i++) { const d = document.createElement("i"); if (i < y) d.className = "y"; d.style.setProperty("--k", i); el.append(d); } });
+
+  // ---------- audio: each slide plays the model's #1 pick of its song ----------
+  let ctx, analyser, freq, master;
+  const players = {};
+  function ensureAudio() {
+    if (ctx) return;
+    if (RENDER) {   // no sound in the page: the analyser replays features computed from the video's soundtrack
+      const F = window.__features, td = window.__features;
+      const idxNow = () => Math.max(0, Math.min(F.frames.length - 1, Math.round((performance.now() - window.__t0) / 1000 * F.fps)));
+      ctx = { state: "running", resume() {}, currentTime: 0 };
+      analyser = { fftSize: 512, frequencyBinCount: 256,
+        getByteFrequencyData(a) { const f = F.frames[idxNow()].f; for (let i = 0; i < a.length; i++) a[i] = f[i] || 0; },
+        getByteTimeDomainData(a) { const t = F.frames[idxNow()].t; for (let i = 0; i < a.length; i++) a[i] = t[Math.floor(i * t.length / a.length)]; } };
+      freq = new Uint8Array(256); master = { gain: { value: 1 } };
+      return;
+    }
+    ctx = new (window.AudioContext || window.webkitAudioContext)();
+    analyser = ctx.createAnalyser(); analyser.fftSize = 512; analyser.smoothingTimeConstant = 0.78;
+    freq = new Uint8Array(analyser.frequencyBinCount);
+    master = ctx.createGain(); master.gain.value = 0.9;
+    master.connect(analyser); analyser.connect(ctx.destination);
+  }
+  function player(id) {
+    if (players[id]) return players[id];
+    const s = P.songs[id]; const c = s.candidates[0];
+    const a = new Audio(); a.crossOrigin = "anonymous"; a.loop = true; a.preload = "auto";
+    a.src = `${API}/audio/${id}/window?start=${c.start}&end=${c.end}`;
+    const g = ctx.createGain(); g.gain.value = 0;
+    ctx.createMediaElementSource(a).connect(g); g.connect(master);
+    return (players[id] = { a, g, s, c });
+  }
+  let currentSong = null;
+  function playSong(id) {
+    if (!ctx || id === currentSong) return;
+    if (RENDER) {
+      currentSong = id; const s = P.songs[id], c = s.candidates[0];
+      document.getElementById("now").innerHTML = `<span class="eq"><i></i><i></i><i></i><i></i></span><b>${s.artist} — ${s.title}</b><br>propunerea #1 · ${fmt(c.start)}–${fmt(c.end)}`;
+      return;
+    }
+    const now = ctx.currentTime;
+    if (currentSong) { const o = players[currentSong]; o.g.gain.cancelScheduledValues(now); o.g.gain.setTargetAtTime(0, now, 0.35); setTimeout(() => { if (currentSong !== o.s.id) o.a.pause(); }, 2500); }
+    currentSong = id;
+    const p = player(id); p.a.currentTime = 0; p.a.play().catch(() => {});
+    p.g.gain.cancelScheduledValues(now); p.g.gain.setTargetAtTime(1, now + 0.15, 0.4);
+    const nowEl = document.getElementById("now");
+    nowEl.innerHTML = `<span class="eq"><i></i><i></i><i></i><i></i></span><b>${p.s.artist} — ${p.s.title}</b><br>propunerea #1 · ${fmt(p.c.start)}–${fmt(p.c.end)}`;
+  }
+
+  // ---------- background: reactive canvas ----------
+  const cv = document.getElementById("bg"), g2 = cv.getContext("2d");
+  const eqBars = () => document.querySelectorAll("#now .eq i");
+  let beat = 0, level = 0, lastBass = 0, hue = 0;
+  function resize() { cv.width = innerWidth * devicePixelRatio; cv.height = innerHeight * devicePixelRatio; }
+  addEventListener("resize", resize); resize();
+  const blobs = [ { x: .2, y: .3, r: .55, c: [228, 70, 43] }, { x: .8, y: .7, r: .5, c: [79, 124, 255] }, { x: .6, y: .2, r: .35, c: [242, 184, 75] } ];
+  function frame(t) {
+    let bass = 0, mid = 0, high = 0;
+    if (analyser) {
+      analyser.getByteFrequencyData(freq);
+      for (let i = 1; i < 8; i++) bass += freq[i]; bass /= 7 * 255;
+      for (let i = 8; i < 60; i++) mid += freq[i]; mid /= 52 * 255;
+      for (let i = 60; i < 160; i++) high += freq[i]; high /= 100 * 255;
+    }
+    if (bass - lastBass > 0.06 && bass > 0.45) beat = 1;
+    lastBass = bass * 0.6 + lastBass * 0.4;
+    beat *= 0.9; level = level * 0.8 + (mid * 1.3) * 0.2;
+    document.documentElement.style.setProperty("--beat", beat.toFixed(3));
+    document.documentElement.style.setProperty("--level", level.toFixed(3));
+    eqBars().forEach((b, i) => (b.style.height = (20 + Math.min(80, [bass, mid, high, mid][i] * 140)) + "%"));
+
+    const w = cv.width, h = cv.height, T = t / 1000;
+    g2.globalCompositeOperation = "source-over";
+    g2.fillStyle = "rgba(11,9,8,0.35)"; g2.fillRect(0, 0, w, h);
+    g2.globalCompositeOperation = "lighter";
+    blobs.forEach((b, i) => {
+      const x = (b.x + Math.sin(T * 0.13 + i * 2) * 0.08) * w, y = (b.y + Math.cos(T * 0.11 + i) * 0.08) * h;
+      const r = b.r * Math.max(w, h) * (0.8 + level * 0.6 + beat * 0.12);
+      const gr = g2.createRadialGradient(x, y, 0, x, y, r);
+      const a = 0.08 + level * 0.18 + beat * 0.06;
+      gr.addColorStop(0, `rgba(${b.c.join(",")},${a})`); gr.addColorStop(1, "rgba(0,0,0,0)");
+      g2.fillStyle = gr; g2.fillRect(0, 0, w, h);
+    });
+    // spectrum ribbon along the bottom
+    if (analyser) {
+      g2.globalCompositeOperation = "source-over";
+      const n = 96, bw = w / n;
+      for (let i = 0; i < n; i++) {
+        const v = freq[Math.floor(2 + i * 1.6)] / 255;
+        const bh = v * v * h * 0.22;
+        g2.fillStyle = `rgba(243,234,217,${0.05 + v * 0.18})`;
+        g2.fillRect(i * bw + 1, h - bh, bw - 2, bh);
+      }
+      // waveform line through the middle
+      const td = new Uint8Array(analyser.fftSize); analyser.getByteTimeDomainData(td);
+      g2.beginPath(); g2.lineWidth = 1.5 * devicePixelRatio; g2.strokeStyle = `rgba(228,70,43,${0.15 + beat * 0.4})`;
+      for (let i = 0; i < td.length; i++) { const x = (i / td.length) * w, y = h * 0.5 + ((td[i] - 128) / 128) * h * 0.18; i ? g2.lineTo(x, y) : g2.moveTo(x, y); }
+      g2.stroke();
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+
+  // ---------- navigation ----------
+  let idx = 0, step = 0;
+  const count = document.getElementById("count"), prog = document.getElementById("prog");
+  function show(i, st = 0) {
+    idx = Math.max(0, Math.min(slides.length - 1, i)); step = st;
+    slides.forEach((s, k) => {
+      const on = k === idx;
+      if (on && !s.classList.contains("on")) { s.classList.remove("on"); void s.offsetWidth; }
+      s.classList.toggle("on", on);
+      if (!on) { s.classList.remove("step1", "step2", "step3"); s.querySelectorAll("video").forEach((v) => v.pause()); }
+    });
+    const s = slides[idx];
+    for (let k = 1; k <= 3; k++) s.classList.toggle("step" + k, step >= k);
+    count.textContent = String(idx + 1).padStart(2, "0") + " / " + String(slides.length).padStart(2, "0");
+    prog.style.width = ((idx + 1) / slides.length) * 100 + "%";
+    if (ctx) playSong(s.dataset.song);
+    if (s.hasAttribute("data-numbers")) {
+      s.querySelectorAll(".fill").forEach((f) => { f.style.width = "0"; setTimeout(() => (f.style.width = f.dataset.target + "%"), 900); });
+      const c = s.querySelector("[data-count]"); const target = T.hits3; const t0 = performance.now();
+      const tick = (t) => { const k = Math.min(1, (t - t0) / 1800); c.textContent = Math.round(target * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(tick); };
+      requestAnimationFrame(tick);
+    }
+    if (s.dataset.clips && !RENDER) {
+      s.querySelectorAll("video").forEach((v) => {
+        if (!v.src) { v.src = `${CLIPS}/${s.dataset.clips}/${v.dataset.v}.mp4`; v.onerror = () => { v.parentElement.insertAdjacentHTML("beforeend", '<div class="none">clipul se încarcă de pe :3000</div>'); }; }
+        v.currentTime = 0; v.play().catch(() => {});
+      });
+    }
+  }
+  function next() {
+    ensureAudio(); if (ctx.state === "suspended") ctx.resume();
+    const s = slides[idx], steps = +(s.dataset.steps || 0);
+    if (step < steps) { step++; s.classList.add("step" + step); if (!currentSong) playSong(s.dataset.song); return; }
+    show(idx + 1);
+  }
+  function prev() { if (step > 0) { slides[idx].classList.remove("step" + step); step--; return; } show(idx - 1); }
+  addEventListener("keydown", (e) => {
+    if (["ArrowRight", "ArrowDown", " ", "PageDown", "Enter"].includes(e.key)) { e.preventDefault(); next(); }
+    else if (["ArrowLeft", "ArrowUp", "PageUp", "Backspace"].includes(e.key)) { e.preventDefault(); prev(); }
+    else if (e.key === "f") { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen(); }
+    else if (e.key === "m") { ensureAudio(); master.gain.value = master.gain.value > 0 ? 0 : 0.9; }
+    else if (e.key === "Home") show(0);
+  });
+  addEventListener("click", (e) => { (e.clientX < innerWidth * 0.25 ? prev : next)(); });
+  let hideT; addEventListener("mousemove", () => { document.body.classList.add("cursor"); clearTimeout(hideT); hideT = setTimeout(() => document.body.classList.remove("cursor"), 1500); });
+  show(0);
+  // the first key / click only starts the music on the cover (browsers need a gesture); the next one advances
+  let started = false;
+  const start = (e) => {
+    if (started || (e.type === "keydown" && ["f", "m"].includes(e.key))) return;
+    started = true; e.stopImmediatePropagation(); e.preventDefault();
+    ensureAudio(); ctx.resume(); playSong(slides[idx].dataset.song);
+  };
+  addEventListener("keydown", start, true); addEventListener("click", start, true);
+
+  // ---------- render mode (?render): fixed timeline, driven by pitch/record.mjs frame by frame ----------
+  if (RENDER) {
+    const DUR = [6, 7, 8.5, 7, 9.5, 8.5, 8.5, 9, 7, 6.5, 7];
+    const STEPS = { 4: [2.5, 4.5, 6.5] };
+    let at = 0; const starts = DUR.map((d) => { const t = at; at += d; return t; });
+    window.__plan = { total: at, slides: DUR.map((d, i) => ({ start: starts[i], end: starts[i] + d, song: slides[i].dataset.song, clips: slides[i].dataset.clips || null })) };
+    window.__phones = () => [...document.querySelectorAll(".phone")].map((p) => { const r = p.getBoundingClientRect(); return { x: r.left, y: r.top, w: r.width, h: r.height, v: p.querySelector("video").dataset.v }; });
+    window.__go = async () => {
+      window.__features = window.__features || await (await fetch(".render/features.json")).json();
+      started = true; ensureAudio();
+      window.__t0 = performance.now();
+      DUR.forEach((d, i) => {
+        setTimeout(() => show(i), starts[i] * 1000);
+        (STEPS[i] || []).forEach((st, k) => setTimeout(() => { step = k + 1; slides[i].classList.add("step" + (k + 1)); }, (starts[i] + st) * 1000));
+      });
+      return at;
+    };
+  }
+})();
+</script>
+</body>
+</html>

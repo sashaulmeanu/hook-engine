@@ -1,0 +1,148 @@
+{
+  "songId": "gr-dj-project-feat-andia-retrograd",
+  "markets": [
+    {
+      "code": "RO",
+      "name": "Romania",
+      "language": "ro",
+      "scriptLabel": "Romanian",
+      "fanVideos": 2,
+      "fanViews": 2604,
+      "formats": [
+        {
+          "format": "cover",
+          "views": 2604
+        }
+      ],
+      "topVideos": [
+        {
+          "title": "Cătălina Solomac-Retrograd(cover) | DJ PROJECT feat. Andia",
+          "channel": "Catalina Solomac",
+          "views": 2472,
+          "duration": 98,
+          "url": "https://www.youtube.com/watch?v=eoeoUV-e3q0"
+        },
+        {
+          "title": "Dj project & Andia-Retrograd  cover Adnana Geică",
+          "channel": "Adnana Denisa Geică",
+          "views": 132,
+          "duration": 205,
+          "url": "https://www.youtube.com/watch?v=akfXI4cHmrA"
+        }
+      ],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "fans in Romania mostly post cover clips",
+        "captionLanguage": "ro",
+        "hashtags": [
+          "#retrograd",
+          "#djproject"
+        ]
+      }
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "language": "pl",
+      "scriptLabel": "Polish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Poland yet; fans elsewhere mostly post live / reaction clips",
+        "captionLanguage": "pl",
+        "hashtags": [
+          "#retrograd",
+          "#djproject"
+        ]
+      }
+    },
+    {
+      "code": "TR",
+      "name": "Turkey",
+      "language": "tr",
+      "scriptLabel": "Turkish",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Turkey yet; fans elsewhere mostly post live / reaction clips",
+        "captionLanguage": "tr",
+        "hashtags": [
+          "#retrograd",
+          "#djproject"
+        ]
+      }
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "language": "bg",
+      "scriptLabel": "Cyrillic (BG / RU / UA)",
+      "fanVideos": 0,
+      "fanViews": 0,
+      "formats": [],
+      "topVideos": [],
+      "recommendation": {
+        "template": "lyrics",
+        "why": "no local fan clips found for Bulgaria yet; fans elsewhere mostly post live / reaction clips",
+        "captionLanguage": "bg",
+        "hashtags": [
+          "#retrograd",
+          "#djproject"
+        ]
+      }
+    }
+  ],
+  "global": {
+    "fanVideos": 22,
+    "fanViews": 1848673,
+    "formats": [
+      {
+        "format": "live / reaction",
+        "views": 458757
+      },
+      {
+        "format": "cover",
+        "views": 200923
+      },
+      {
+        "format": "lip-sync / edit",
+        "views": 159229
+      },
+      {
+        "format": "challenge",
+        "views": 640
+      }
+    ],
+    "topVideos": [
+      {
+        "title": "Retrograd - DJ Project, Andia   (versuri)",
+        "channel": "Koichi",
+        "views": 1169302,
+        "duration": 221,
+        "url": "https://www.youtube.com/watch?v=9axI77qkdJc"
+      },
+      {
+        "title": "DJ Project feat. Andia - Retrograd ⚡️ Live Session x GlobalREC.",
+        "channel": "Global Records",
+        "views": 457547,
+        "duration": 220,
+        "url": "https://www.youtube.com/watch?v=U-rnmj2Hmr8"
+      },
+      {
+        "title": "DJ Project feat. Andia - Retrograd (Arty Violin Club Edit) | Online Video",
+        "channel": "Arty Violin",
+        "views": 144720,
+        "duration": 249,
+        "url": "https://www.youtube.com/watch?v=kQXEye7c8ms"
+      }
+    ]
+  },
+  "unattributed": 20,
+  "note": "Market = letters in the fan video's title; Cyrillic covers BG, RU and UA."
+}

@@ -2,27 +2,27 @@
   "songId": "gr-minelli-rampampam",
   "source": "claude",
   "model": "claude-opus-5-5",
-  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "generatedAt": "2026-12-13T01:21:42Z",
   "captions": {
     "ro": {
-      "lyrics": "Rampampam, refrenul care nu te lasă",
-      "pov": "POV: inima bate rampampam",
-      "beat": "Rampampam, toată lumea pe ritm"
+      "lyrics": "Când pleci cu capul sus și inima liberă",
+      "pov": "POV: i-ai spus adio și te simți mai bine ca oricând",
+      "beat": "Sari și cântă tare"
     },
     "pl": {
-      "lyrics": "Rampampam, refren, który nie puszcza",
-      "pov": "POV: serce bije rampampam",
-      "beat": "Rampampam, wszyscy w rytm"
+      "lyrics": "Gdy odchodzisz z podniesioną głową i wolnym sercem",
+      "pov": "POV: pożegnałaś go i czujesz się lepiej niż kiedykolwiek",
+      "beat": "Skacz i śpiewaj głośno"
     },
     "tr": {
-      "lyrics": "Rampampam, seni bırakmayan nakarat",
-      "pov": "POV: kalbin rampampam atıyor",
-      "beat": "Rampampam, herkes ritme"
+      "lyrics": "Başın dik ve kalbin özgür giderken",
+      "pov": "POV: ona veda ettin ve hiç olmadığı kadar iyisin",
+      "beat": "Zıpla ve yüksek sesle söyle"
     },
     "bg": {
-      "lyrics": "Рампампам, припевът, който не пуска",
-      "pov": "POV: сърцето бие рампампам",
-      "beat": "Рампампам, всички в ритъм"
+      "lyrics": "Когато си тръгваш с вдигната глава и свободно сърце",
+      "pov": "POV: каза му сбогом и се чувстваш по-добре от всякога",
+      "beat": "Скачай и пей силно"
     }
   }
 }

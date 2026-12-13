@@ -1,0 +1,49 @@
+{
+  "songId": "gr-inna-10-minutes",
+  "source": "YouTube search (metadata only)",
+  "fetchedAt": "2026-12-12T17:43:53Z",
+  "items": [
+    {
+      "videoId": "SegGSWIN5cE",
+      "title": "Cristiano Ronaldo \\\\ Inna 10 minutes- my second Video of 2011",
+      "channel": "lasdivina1",
+      "views": 11066,
+      "duration": 80,
+      "url": "https://www.youtube.com/watch?v=SegGSWIN5cE"
+    },
+    {
+      "videoId": "LKSK82WnxOM",
+      "title": "Inna - 10 minutes - Guitar Chords - Petros",
+      "channel": "Petros Kyriakides",
+      "views": 3668,
+      "duration": 79,
+      "url": "https://www.youtube.com/watch?v=LKSK82WnxOM"
+    },
+    {
+      "videoId": "2l9melwDWqw",
+      "title": "INNA   10 Minutes piano synthesia",
+      "channel": "Sergio Midi Piano",
+      "views": 891,
+      "duration": 77,
+      "url": "https://www.youtube.com/watch?v=2l9melwDWqw"
+    },
+    {
+      "videoId": "m8HUwZihEiA",
+      "title": "Inna- 10 minutes",
+      "channel": "x0mgitsamberx",
+      "views": 286,
+      "duration": 40,
+      "url": "https://www.youtube.com/watch?v=m8HUwZihEiA"
+    }
+  ],
+  "summary": {
+    "formats": [
+      {
+        "format": "cover",
+        "views": 4559
+      }
+    ],
+    "suggestedTemplate": "lyrics",
+    "hashtags": []
+  }
+}

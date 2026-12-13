@@ -1,0 +1,49 @@
+{
+  "songId": "gr-alina-tu-esti-vara-mea",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 33.04,
+      "end": 48.04,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 94% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 85% of the song, easy to lip-sync."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "One of the loudest parts + voice-forward"
+    },
+    {
+      "rank": 2,
+      "start": 54.66,
+      "end": 69.66,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 3,
+      "start": 69.06,
+      "end": 84.06,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 96% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    }
+  ]
+}

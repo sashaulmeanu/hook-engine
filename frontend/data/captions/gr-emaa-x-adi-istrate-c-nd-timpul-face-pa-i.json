@@ -1,0 +1,28 @@
+{
+  "songId": "gr-emaa-x-adi-istrate-c-nd-timpul-face-pa-i",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Clipele trec, dar noi rămânem",
+      "pov": "POV: răsfoiești poze vechi cu el",
+      "beat": "Ascult-o cu ochii închiși"
+    },
+    "pl": {
+      "lyrics": "Chwile mijają, ale my zostajemy",
+      "pov": "POV: przeglądasz stare zdjęcia z nim",
+      "beat": "Słuchaj z zamkniętymi oczami"
+    },
+    "tr": {
+      "lyrics": "Anlar geçiyor ama biz kalıyoruz",
+      "pov": "POV: onunla eski fotoğraflara bakıyorsun",
+      "beat": "Gözlerini kapatıp dinle"
+    },
+    "bg": {
+      "lyrics": "Мигове минават, но ние оставаме",
+      "pov": "POV: разглеждаш стари снимки с него",
+      "beat": "Слушай със затворени очи"
+    }
+  }
+}

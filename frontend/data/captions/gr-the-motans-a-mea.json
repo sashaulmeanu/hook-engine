@@ -1,0 +1,28 @@
+{
+  "songId": "gr-the-motans-a-mea",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Te-aș recunoaște din orice mulțime",
+      "pov": "POV: ai curaj, în sfârșit, să-i spui tot",
+      "beat": "Cântă-i-o cuiva drag"
+    },
+    "pl": {
+      "lyrics": "Rozpoznałbym cię w każdym tłumie",
+      "pov": "POV: w końcu masz odwagę wszystko wyznać",
+      "beat": "Zaśpiewaj ją komuś bliskiemu"
+    },
+    "tr": {
+      "lyrics": "Seni her kalabalıkta tanırdım",
+      "pov": "POV: sonunda her şeyi söyleme cesaretin var",
+      "beat": "Sevdiğin birine söyle"
+    },
+    "bg": {
+      "lyrics": "Бих те познал във всяка тълпа",
+      "pov": "POV: най-сетне смееш да кажеш всичко",
+      "beat": "Изпей я на някой любим"
+    }
+  }
+}

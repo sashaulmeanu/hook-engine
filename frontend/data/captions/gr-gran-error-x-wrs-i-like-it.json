@@ -1,0 +1,28 @@
+{
+  "songId": "gr-gran-error-x-wrs-i-like-it",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Când îți place, nu mai stai pe gânduri",
+      "pov": "POV: ai găsit vibe-ul perfect",
+      "beat": "Dă-i drumul"
+    },
+    "pl": {
+      "lyrics": "Kiedy ci się podoba, nie zastanawiasz się",
+      "pov": "POV: złapałaś idealny klimat",
+      "beat": "Odpal to"
+    },
+    "tr": {
+      "lyrics": "Hoşuna gidince hiç düşünmezsin",
+      "pov": "POV: mükemmel havayı yakaladın",
+      "beat": "Başlat gitsin"
+    },
+    "bg": {
+      "lyrics": "Когато ти харесва, не се колебаеш",
+      "pov": "POV: хвана перфектния вайб",
+      "beat": "Пусни го"
+    }
+  }
+}

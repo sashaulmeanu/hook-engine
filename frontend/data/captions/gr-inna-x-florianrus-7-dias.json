@@ -2,27 +2,27 @@
   "songId": "gr-inna-x-florianrus-7-dias",
   "source": "claude",
   "model": "claude-opus-5-5",
-  "generatedAt": "2026-12-12T17:17:13.642864Z",
+  "generatedAt": "2026-12-13T01:21:42Z",
   "captions": {
     "ro": {
-      "lyrics": "Șapte zile, același refren în cap",
-      "pov": "POV: o săptămână doar cu piesa asta",
-      "beat": "Șapte zile de dans"
+      "lyrics": "O săptămână de vis care trece prea repede",
+      "pov": "POV: ultima zi de vacanță cu el",
+      "beat": "Dansează pe nisip"
     },
     "pl": {
-      "lyrics": "Siedem dni z tym samym refrenem",
-      "pov": "POV: tydzień tylko z tą piosenką",
-      "beat": "Siedem dni tańca"
+      "lyrics": "Wymarzony tydzień, który mija za szybko",
+      "pov": "POV: ostatni dzień wakacji z nim",
+      "beat": "Tańcz na piasku"
     },
     "tr": {
-      "lyrics": "Yedi gün aynı nakarat",
-      "pov": "POV: bir hafta sadece bu şarkı",
-      "beat": "Yedi gün dans"
+      "lyrics": "Çok çabuk geçen rüya gibi bir hafta",
+      "pov": "POV: onunla tatilin son günü",
+      "beat": "Kumda dans et"
     },
     "bg": {
-      "lyrics": "Седем дни със същия припев",
-      "pov": "POV: седмица само с тази песен",
-      "beat": "Седем дни танци"
+      "lyrics": "Мечтана седмица, която минава твърде бързо",
+      "pov": "POV: последният ден от ваканцията с него",
+      "beat": "Танцувай на пясъка"
     }
   }
 }

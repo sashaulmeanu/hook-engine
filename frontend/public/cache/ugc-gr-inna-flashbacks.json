@@ -25,6 +25,10 @@
       {
         "format": "dance",
         "views": 5846
+      },
+      {
+        "format": "fitness",
+        "views": 1422
       }
     ],
     "suggestedTemplate": "beat",

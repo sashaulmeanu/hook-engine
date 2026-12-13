@@ -1,0 +1,28 @@
+{
+  "songId": "gr-carlas-dreams-anti-csd",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Facem totul altfel, după regulile noastre",
+      "pov": "POV: tu și gașca voastră contra tuturor",
+      "beat": "Strigă și sari"
+    },
+    "pl": {
+      "lyrics": "Robimy wszystko po swojemu",
+      "pov": "POV: ty i twoja ekipa przeciwko wszystkim",
+      "beat": "Krzycz i skacz"
+    },
+    "tr": {
+      "lyrics": "Her şeyi kendi kurallarımızla yapıyoruz",
+      "pov": "POV: ekibinle herkese karşısınız",
+      "beat": "Bağır ve zıpla"
+    },
+    "bg": {
+      "lyrics": "Правим всичко по нашите правила",
+      "pov": "POV: ти и бандата срещу целия свят",
+      "beat": "Викай и скачай"
+    }
+  }
+}

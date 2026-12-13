@@ -1,0 +1,53 @@
+{
+  "songId": "gr-antonia-ploi-de-tequila",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 29.75,
+      "end": 44.74,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    },
+    {
+      "rank": 2,
+      "start": 38.45,
+      "end": 53.45,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 96% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 95% of the song."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    },
+    {
+      "rank": 3,
+      "start": 21.08,
+      "end": 36.08,
+      "reasons": [
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 92% of the song, easy to lip-sync."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "Voice-forward + starts on a section change"
+    }
+  ]
+}

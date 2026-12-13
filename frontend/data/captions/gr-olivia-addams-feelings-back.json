@@ -1,0 +1,28 @@
+{
+  "songId": "gr-olivia-addams-feelings-back",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Credeam că am uitat, dar tot simt",
+      "pov": "POV: fostul îți scrie fix când ți-a trecut",
+      "beat": "Dă-i drumul tare"
+    },
+    "pl": {
+      "lyrics": "Myślałam, że zapomniałam, a wciąż czuję",
+      "pov": "POV: były pisze akurat, gdy ci przeszło",
+      "beat": "Puść to głośno"
+    },
+    "tr": {
+      "lyrics": "Unuttum sanıyordum ama hâlâ hissediyorum",
+      "pov": "POV: eski sevgilin tam unuttuğunda yazıyor",
+      "beat": "Sesini aç"
+    },
+    "bg": {
+      "lyrics": "Мислех, че съм забравила, но още чувствам",
+      "pov": "POV: бившият пише точно когато ти мина",
+      "beat": "Пусни я силно"
+    }
+  }
+}

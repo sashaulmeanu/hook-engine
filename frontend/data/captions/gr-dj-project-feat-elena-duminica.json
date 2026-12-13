@@ -1,0 +1,28 @@
+{
+  "songId": "gr-dj-project-feat-elena-duminica",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Zile lente, cafea și nimic de făcut",
+      "pov": "POV: ai oprit alarma și zâmbești",
+      "beat": "Leagănă-te ușor"
+    },
+    "pl": {
+      "lyrics": "Leniwe dni, kawa i nic do zrobienia",
+      "pov": "POV: wyłączyłaś budzik i się uśmiechasz",
+      "beat": "Kołysz się powoli"
+    },
+    "tr": {
+      "lyrics": "Yavaş günler, kahve ve yapacak hiçbir şey",
+      "pov": "POV: alarmı kapattın ve gülümsüyorsun",
+      "beat": "Yavaşça sallan"
+    },
+    "bg": {
+      "lyrics": "Бавни дни, кафе и нищо за правене",
+      "pov": "POV: спря алармата и се усмихваш",
+      "beat": "Полюшвай се леко"
+    }
+  }
+}

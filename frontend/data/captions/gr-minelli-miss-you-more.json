@@ -1,0 +1,28 @@
+{
+  "songId": "gr-minelli-miss-you-more",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Fiecare zi fără tine e mai lungă",
+      "pov": "POV: recitești mesajele vechi la 3 noaptea",
+      "beat": "Ascult-o cu căștile"
+    },
+    "pl": {
+      "lyrics": "Każdy dzień bez ciebie jest dłuższy",
+      "pov": "POV: czytasz stare wiadomości o 3 w nocy",
+      "beat": "Słuchaj w słuchawkach"
+    },
+    "tr": {
+      "lyrics": "Sensiz her gün daha uzun",
+      "pov": "POV: gece 3'te eski mesajları okuyorsun",
+      "beat": "Kulaklıkla dinle"
+    },
+    "bg": {
+      "lyrics": "Всеки ден без теб е по-дълъг",
+      "pov": "POV: препрочиташ стари съобщения в 3 нощем",
+      "beat": "Слушай я със слушалки"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "songId": "gr-irina-rimes-feat-killa-fonic-bandana",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Vară, asfalt fierbinte și zero griji",
+      "pov": "POV: ieși cu gașca până dimineața",
+      "beat": "Mișcă-te pe beat"
+    },
+    "pl": {
+      "lyrics": "Lato, gorący asfalt i zero zmartwień",
+      "pov": "POV: wychodzisz z ekipą do rana",
+      "beat": "Rusz się do bitu"
+    },
+    "tr": {
+      "lyrics": "Yaz, sıcak asfalt ve sıfır dert",
+      "pov": "POV: ekiple sabaha kadar dışarıdasın",
+      "beat": "Ritme göre hareket et"
+    },
+    "bg": {
+      "lyrics": "Лято, горещ асфалт и нула грижи",
+      "pov": "POV: излизаш с компанията до сутринта",
+      "beat": "Движи се в ритъм"
+    }
+  }
+}

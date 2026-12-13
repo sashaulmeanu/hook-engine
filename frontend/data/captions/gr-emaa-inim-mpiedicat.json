@@ -1,0 +1,28 @@
+{
+  "songId": "gr-emaa-inim-mpiedicat",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Am căzut din nou, dar măcar am iubit",
+      "pov": "POV: te îndrăgostești când nu trebuia",
+      "beat": "Ascult-o până la capăt"
+    },
+    "pl": {
+      "lyrics": "Znów upadłam, ale przynajmniej kochałam",
+      "pov": "POV: zakochujesz się w złym momencie",
+      "beat": "Posłuchaj do końca"
+    },
+    "tr": {
+      "lyrics": "Yine düştüm ama en azından sevdim",
+      "pov": "POV: tam da yanlış zamanda âşık oluyorsun",
+      "beat": "Sonuna kadar dinle"
+    },
+    "bg": {
+      "lyrics": "Пак паднах, но поне обичах",
+      "pov": "POV: влюбваш се точно когато не трябва",
+      "beat": "Изслушай я докрай"
+    }
+  }
+}

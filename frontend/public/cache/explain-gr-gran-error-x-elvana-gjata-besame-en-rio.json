@@ -1,0 +1,49 @@
+{
+  "songId": "gr-gran-error-x-elvana-gjata-besame-en-rio",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 32.41,
+      "end": 47.41,
+      "reasons": [
+        {
+          "key": "first-chorus",
+          "text": "It is the first time the song's most repeated part arrives, so by the end listeners already know it."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 96% of the song."
+        },
+        {
+          "key": "vocal",
+          "text": "Voice-forward: more singing than 99% of the song, easy to lip-sync."
+        }
+      ],
+      "summary": "First time the hook arrives + one of the loudest parts"
+    },
+    {
+      "rank": 2,
+      "start": 40.03,
+      "end": 55.03,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 88% of it)."
+        }
+      ],
+      "summary": "It comes back later"
+    },
+    {
+      "rank": 3,
+      "start": 49.55,
+      "end": 64.55,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    }
+  ]
+}

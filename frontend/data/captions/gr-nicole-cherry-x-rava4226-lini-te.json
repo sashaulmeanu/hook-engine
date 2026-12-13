@@ -1,0 +1,28 @@
+{
+  "songId": "gr-nicole-cherry-x-rava4226-lini-te",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:14Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Când gândurile tac, în sfârșit respir",
+      "pov": "POV: în sfârșit, nimeni nu te mai sună",
+      "beat": "Închide ochii și ascultă"
+    },
+    "pl": {
+      "lyrics": "Gdy myśli milkną, w końcu oddycham",
+      "pov": "POV: w końcu nikt do ciebie nie dzwoni",
+      "beat": "Zamknij oczy i słuchaj"
+    },
+    "tr": {
+      "lyrics": "Düşünceler susunca nihayet nefes alıyorum",
+      "pov": "POV: sonunda kimse seni aramıyor",
+      "beat": "Gözlerini kapat ve dinle"
+    },
+    "bg": {
+      "lyrics": "Когато мислите млъкнат, най-сетне дишам",
+      "pov": "POV: най-сетне никой не ти звъни",
+      "beat": "Затвори очи и слушай"
+    }
+  }
+}

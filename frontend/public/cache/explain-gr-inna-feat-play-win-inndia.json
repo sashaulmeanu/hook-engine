@@ -1,0 +1,45 @@
+{
+  "songId": "gr-inna-feat-play-win-inndia",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 49.88,
+      "end": 64.88,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 86% of the song."
+        }
+      ],
+      "summary": "One of the loudest parts"
+    },
+    {
+      "rank": 2,
+      "start": 61.6,
+      "end": 76.6,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 100% of it)."
+        },
+        {
+          "key": "clean-start",
+          "text": "It starts right on a section change, so the clip opens cleanly instead of mid-phrase."
+        }
+      ],
+      "summary": "It comes back later + starts on a section change"
+    },
+    {
+      "rank": 3,
+      "start": 40.66,
+      "end": 55.66,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    }
+  ]
+}

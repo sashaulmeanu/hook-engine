@@ -1,0 +1,28 @@
+{
+  "songId": "gr-alina-tu-esti-vara-mea",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:39Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Cu tine, fiecare zi e plină de soare",
+      "pov": "POV: plimbare pe plajă la apus cu el",
+      "beat": "Simte căldura ritmului"
+    },
+    "pl": {
+      "lyrics": "Z tobą każdy dzień jest pełen słońca",
+      "pov": "POV: spacer z nim po plaży o zachodzie",
+      "beat": "Poczuj ciepło rytmu"
+    },
+    "tr": {
+      "lyrics": "Seninle her gün güneş dolu",
+      "pov": "POV: gün batımında onunla sahilde yürüyüş",
+      "beat": "Ritmin sıcaklığını hisset"
+    },
+    "bg": {
+      "lyrics": "С теб всеки ден е пълен със слънце",
+      "pov": "POV: разходка с него по плажа при залез",
+      "beat": "Почувствай топлия ритъм"
+    }
+  }
+}

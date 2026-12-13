@@ -1,0 +1,28 @@
+{
+  "songId": "gr-irina-rimes-ce-s-a-intamplat-cu-noi",
+  "source": "claude",
+  "model": "claude-opus-5-5",
+  "generatedAt": "2026-12-13T01:23:00.859045Z",
+  "captions": {
+    "ro": {
+      "lyrics": "Eram totul, acum suntem străini",
+      "pov": "POV: îi vezi story-ul și nu mai reacționezi",
+      "beat": "Ascult-o până la capăt"
+    },
+    "pl": {
+      "lyrics": "Byliśmy wszystkim, teraz jesteśmy obcy",
+      "pov": "POV: widzisz jego relację i już nie reagujesz",
+      "beat": "Posłuchaj do końca"
+    },
+    "tr": {
+      "lyrics": "Her şeydik, şimdi yabancıyız",
+      "pov": "POV: hikâyesini görüp artık tepki vermiyorsun",
+      "beat": "Sonuna kadar dinle"
+    },
+    "bg": {
+      "lyrics": "Бяхме всичко, сега сме непознати",
+      "pov": "POV: виждаш сторито му и вече не реагираш",
+      "beat": "Изслушай я докрай"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "songId": "gr-roxen-fool",
+  "windows": [
+    {
+      "rank": 1,
+      "start": 37.29,
+      "end": 52.29,
+      "reasons": [
+        {
+          "key": "repeat",
+          "text": "This part comes back later in the song (more repeated than 97% of it)."
+        },
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 87% of the song."
+        },
+        {
+          "key": "lift",
+          "text": "The energy jumps 62% as it starts: a drop or a chorus coming in."
+        }
+      ],
+      "summary": "It comes back later + one of the loudest parts"
+    },
+    {
+      "rank": 2,
+      "start": 45.23,
+      "end": 60.23,
+      "reasons": [
+        {
+          "key": "loud",
+          "text": "One of the fullest-sounding parts: louder than 75% of the song."
+        }
+      ],
+      "summary": "One of the loudest parts"
+    },
+    {
+      "rank": 3,
+      "start": 55.12,
+      "end": 70.12,
+      "reasons": [
+        {
+          "key": "balance",
+          "text": "No single extreme here: the best overall mix of loudness, repetition and a clean start."
+        }
+      ],
+      "summary": "Best overall balance"
+    }
+  ]
+}

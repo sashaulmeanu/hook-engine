@@ -1,0 +1,435 @@
+{
+ "declared": "13 Dec, before running: see engine/validate.py docstring",
+ "official": {
+  "n": 144,
+  "top1": {
+   "k": 74,
+   "n": 144,
+   "rate": 0.5139,
+   "ci95": [
+    0.433,
+    0.5941
+   ]
+  },
+  "top3": {
+   "rate": 0.7569,
+   "ci95": [
+    0.6808,
+    0.8197
+   ]
+  },
+  "firstChorus": 0.4722,
+  "random": 0.1331
+ },
+ "repeatedCV": {
+  "seeds": 10,
+  "folds": 5,
+  "current": {
+   "top1": {
+    "mean": 0.5021,
+    "sd": 0.022,
+    "min": 0.4722,
+    "max": 0.5417
+   },
+   "top3": {
+    "mean": 0.7125,
+    "sd": 0.0075,
+    "min": 0.7014,
+    "max": 0.7222
+   },
+   "strictTop1": {
+    "mean": 0.434,
+    "sd": 0.0205,
+    "min": 0.4028,
+    "max": 0.4653
+   },
+   "chosen": [
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "context, no position/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "structure only/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "structure only/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "structure only/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base/peak/λ0.0/full",
+    "base/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "structure only/peak/λ0.0/full",
+    "base/peak/λ0.0/full",
+    "structure only/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base/peak/λ0.0/full",
+    "base/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full",
+    "base/peak/λ0.0/full",
+    "base+context/peak/λ0.0/full"
+   ]
+  },
+  "expanded": {
+   "top1": {
+    "mean": 0.5264,
+    "sd": 0.0149,
+    "min": 0.5069,
+    "max": 0.5486
+   },
+   "top3": {
+    "mean": 0.6993,
+    "sd": 0.0135,
+    "min": 0.6875,
+    "max": 0.7222
+   },
+   "strictTop1": {
+    "mean": 0.4715,
+    "sd": 0.0129,
+    "min": 0.4444,
+    "max": 0.4861
+   },
+   "chosen": [
+    "base+context/peak/λ0.5/full",
+    "context, no position/peak/λ2.0/first",
+    "context, no position/peak/λ2.0/first",
+    "context, no position/peak/λ1.0/first",
+    "base+context/peak/λ2.0/first",
+    "context, no position/peak/λ2.0/first",
+    "base+context/peak/λ0.0/full",
+    "structure only/peak/λ2.0/first",
+    "context, no position/peak/λ2.0/full",
+    "base+context/peak/λ2.0/first",
+    "base+context/peak/λ2.0/first",
+    "context, no position/peak/λ2.0/first",
+    "base+context/peak/λ2.0/first",
+    "context, no position/peak/λ2.0/first",
+    "base+context/peak/λ2.0/full",
+    "structure only/peak/λ2.0/full",
+    "base+context/peak/λ0.5/full",
+    "base+context/peak/λ2.0/first",
+    "context, no position/peak/λ2.0/first",
+    "structure only/peak/λ2.0/full",
+    "base+context/peak/λ1.0/first",
+    "structure only/peak/λ2.0/first",
+    "context, no position/peak/λ2.0/first",
+    "base+context/peak/λ0.5/full",
+    "base+context/peak/λ0.0/full",
+    "context, no position/peak/λ2.0/full",
+    "base+context/peak/λ0.5/first",
+    "context, no position/peak/λ2.0/first",
+    "context, no position/peak/λ2.0/full",
+    "context, no position/peak/λ2.0/full",
+    "context, no position/peak/λ2.0/first",
+    "base+context/peak/λ0.5/full",
+    "base+context/peak/λ1.0/first",
+    "base/peak/λ2.0/first",
+    "base+context/peak/λ1.0/first",
+    "context, no position/peak/λ2.0/first",
+    "structure only/peak/λ2.0/first",
+    "base+context/peak/λ1.0/first",
+    "context, no position/peak/λ2.0/first",
+    "base+context/peak/λ0.0/full",
+    "structure only/peak/λ2.0/first",
+    "context, no position/peak/λ1.0/full",
+    "base+context/peak/λ0.5/first",
+    "base+context/peak/λ2.0/first",
+    "base+context/peak/λ0.5/full",
+    "context, no position/peak/λ1.0/first",
+    "context, no position/peak/λ2.0/first",
+    "context, no position/peak/λ2.0/first",
+    "base/peak/λ0.5/full",
+    "base+context/peak/λ2.0/first"
+   ]
+  }
+ },
+ "tests": {
+  "current": {
+   "all": {
+    "top1": {
+     "k": 68,
+     "n": 144,
+     "rate": 0.4722,
+     "ci95": [
+      0.3925,
+      0.5534
+     ]
+    },
+    "top3": {
+     "k": 104,
+     "n": 144,
+     "rate": 0.7222,
+     "ci95": [
+      0.644,
+      0.7889
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 68,
+     "n": 144,
+     "rate": 0.4722,
+     "ci95": [
+      0.3925,
+      0.5534
+     ]
+    },
+    "randomTop1": 0.1331,
+    "vsFirstChorus": {
+     "onlyFirst": 17,
+     "onlySecond": 17,
+     "p": 1.0
+    },
+    "vsRandom": {
+     "expectedRandomHits": 19.2,
+     "hits": 68,
+     "p": 6e-23
+    },
+    "positionOnlyTop3": {
+     "k": 108,
+     "n": 144,
+     "rate": 0.75,
+     "ci95": [
+      0.6734,
+      0.8136
+     ]
+    },
+    "top3VsPositionOnlyTop3": {
+     "onlyFirst": 13,
+     "onlySecond": 17,
+     "p": 0.584665
+    }
+   },
+   "confirmed": {
+    "top1": {
+     "k": 21,
+     "n": 30,
+     "rate": 0.7,
+     "ci95": [
+      0.5212,
+      0.8334
+     ]
+    },
+    "top3": {
+     "k": 28,
+     "n": 30,
+     "rate": 0.9333,
+     "ci95": [
+      0.7868,
+      0.9815
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 16,
+     "n": 30,
+     "rate": 0.5333,
+     "ci95": [
+      0.3614,
+      0.6977
+     ]
+    },
+    "randomTop1": 0.1332,
+    "vsFirstChorus": {
+     "onlyFirst": 6,
+     "onlySecond": 1,
+     "p": 0.125
+    },
+    "vsRandom": {
+     "expectedRandomHits": 4.0,
+     "hits": 21,
+     "p": 1.56e-12
+    },
+    "positionOnlyTop3": {
+     "k": 23,
+     "n": 30,
+     "rate": 0.7667,
+     "ci95": [
+      0.5907,
+      0.8821
+     ]
+    },
+    "top3VsPositionOnlyTop3": {
+     "onlyFirst": 5,
+     "onlySecond": 0,
+     "p": 0.0625
+    }
+   }
+  },
+  "expanded": {
+   "all": {
+    "top1": {
+     "k": 76,
+     "n": 144,
+     "rate": 0.5278,
+     "ci95": [
+      0.4466,
+      0.6075
+     ]
+    },
+    "top3": {
+     "k": 104,
+     "n": 144,
+     "rate": 0.7222,
+     "ci95": [
+      0.644,
+      0.7889
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 68,
+     "n": 144,
+     "rate": 0.4722,
+     "ci95": [
+      0.3925,
+      0.5534
+     ]
+    },
+    "randomTop1": 0.1331,
+    "vsFirstChorus": {
+     "onlyFirst": 15,
+     "onlySecond": 7,
+     "p": 0.133801
+    },
+    "vsRandom": {
+     "expectedRandomHits": 19.2,
+     "hits": 76,
+     "p": 1.63e-29
+    },
+    "positionOnlyTop3": {
+     "k": 108,
+     "n": 144,
+     "rate": 0.75,
+     "ci95": [
+      0.6734,
+      0.8136
+     ]
+    },
+    "top3VsPositionOnlyTop3": {
+     "onlyFirst": 13,
+     "onlySecond": 17,
+     "p": 0.584665
+    }
+   },
+   "confirmed": {
+    "top1": {
+     "k": 20,
+     "n": 30,
+     "rate": 0.6667,
+     "ci95": [
+      0.4878,
+      0.8077
+     ]
+    },
+    "top3": {
+     "k": 28,
+     "n": 30,
+     "rate": 0.9333,
+     "ci95": [
+      0.7868,
+      0.9815
+     ]
+    },
+    "firstChorusTop1": {
+     "k": 16,
+     "n": 30,
+     "rate": 0.5333,
+     "ci95": [
+      0.3614,
+      0.6977
+     ]
+    },
+    "randomTop1": 0.1332,
+    "vsFirstChorus": {
+     "onlyFirst": 4,
+     "onlySecond": 0,
+     "p": 0.125
+    },
+    "vsRandom": {
+     "expectedRandomHits": 4.0,
+     "hits": 20,
+     "p": 2.18e-11
+    },
+    "positionOnlyTop3": {
+     "k": 23,
+     "n": 30,
+     "rate": 0.7667,
+     "ci95": [
+      0.5907,
+      0.8821
+     ]
+    },
+    "top3VsPositionOnlyTop3": {
+     "onlyFirst": 5,
+     "onlySecond": 0,
+     "p": 0.0625
+    }
+   }
+  }
+ },
+ "expandedVsCurrent": {
+  "perSeedTop1Gain": [
+   0.0556,
+   0.0139,
+   0.0486,
+   -0.0139,
+   0.0139,
+   0.0,
+   0.0486,
+   0.0139,
+   0.0278,
+   0.0347
+  ],
+  "seed0": {
+   "onlyFirst": 12,
+   "onlySecond": 4,
+   "p": 0.076813
+  }
+ },
+ "learningCurve": {
+  "trainingSongs->top1": {
+   "29": 0.4597,
+   "58": 0.4931,
+   "86": 0.5181,
+   "115": 0.525
+  },
+  "note": "fixed base features, peak target, 5 seeds"
+ },
+ "labelNoise": {
+  "songsWithSecondUpload": 53,
+  "uploadsAgree": {
+   "k": 30,
+   "n": 53,
+   "rate": 0.566,
+   "ci95": [
+    0.4327,
+    0.6905
+   ]
+  },
+  "confirmed": 30
+ }
+}
